@@ -5,13 +5,19 @@ Erfassung siehe [Erfassung](Erfassung.md), für Notizen und Anbindungen
 [Sports verwenden](Sports-verwenden.md).
 
 Öffne in **Einstellungen → Sports** unter **Arbeitsmappen-Anleitung** die Schaltfläche **Anleitung öffnen** und wähle dann einen
-Ausgangspunkt als XLSX oder ODS. Ist Obsidian auf Deutsch eingestellt, lädt Sports die deutschen XLSX-Vorlagen herunter. ODS-Vorlagen sind derzeit auf Englisch:
+Ausgangspunkt. Wähle in den Einstellungen unter **Sprache und Berechnungsgrad** die Sprache und
+Berechnungsart. Darunter lädst du die passende leere Vorlage oder das Beispiel
+als XLSX herunter.
 
 | Option | Inhalt | Wähle sie, wenn |
 | --- | --- | --- |
-| **Leere Vorlage XLSX** (`Training-Vorlage.xlsx`) | Sechs Blätter mit einem allgemeinen Trainingstagebuch-Layout aus drei Gruppen; Trainingsdaten und Formeln geleert | du die Arbeitsmappe selbst oder mit einem Chatbot ausfüllen willst |
-| **Leere Vorlage ODS** (`Training-Vorlage.ods`) | Alle sechs Blätter, Tabellen und Formatierungen; Trainingsdaten und Formeln geleert | du LibreOffice Calc oder ODS bevorzugst |
-| **Beispiel-Arbeitsmappe** (`Training-Beispiel.xlsx` oder `Training-Beispiel.ods`) | Ein ausgefüllter 12-Wochen-Plan mit Bibliothek, Übungsgewichten und Bewertung | du das Format kennenlernen oder ein funktionierendes Beispiel anpassen willst |
+| **Leere Vorlage** (`Training-Vorlage.xlsx`) | Leerer Plan, verknüpftes Trainingstagebuch und Katalogbibliothek | du die empfohlene Vorbereitung per Webseite oder CLI nutzt |
+| **Beispiel-Arbeitsmappe** (`Training-Beispiel.xlsx`) | Per CLI vorbereiteter 12-Wochen-Plan mit leeren Ergebnissen | du ein fertiges Beispiel anpassen willst |
+| **Direkt-Vorlage** (`Training-Vorlage-Direkt.xlsx`) | Leerer Plan mit direkter Formelextraktion | du vollständig in der Tabelle arbeiten willst |
+| **Direkt-Beispiel** (`Training-Beispiel-Direkt.xlsx`) | Derselbe Plan mit direkter Formelextraktion | du die Alternative ohne CLI-Vorbereitung ausprobieren willst |
+
+Die bisherigen ODS-Downloads behalten ihr bisheriges Layout. Die beiden Wege
+unten beziehen sich auf die neuen XLSX-Downloads.
 
 Diese Anleitung gilt für beide Dateien. Passe Ziele, Übungen, Zeitplan, Ausrüstung und
 Trainingsumfang an, bevor du hochlädst und synchronisierst. Das Beispiel ist keine persönliche
@@ -36,57 +42,28 @@ Alles, was du selbst schreibst – Ziele, Übungen, Titel, Vorgaben, Notizen –
 
 ## Leere Vorlage ausfüllen
 
-Behalte standardmäßig alle Blätter, Abschnittsbezeichnungen, Überschriftenzeilen, nativen Excel-Tabellen, Formatierungen und
-Eingabehilfen. Nicht genutzte **Datenzellen** dürfen leer bleiben. Leere keine ganzen Abschnitte
-und entferne keine Überschriften, um eine Funktion abzuschalten. Ändere die Struktur nur, wenn es ausdrücklich gewünscht ist.
+1. Passe in Strategie den Plannamen, die Zeitzone und das Startdatum an einem
+   Montag an. Ziele und Bausteine sind optional. Für wiederverwendbare Titel
+   füllst du bei einem Baustein ID, Name, Titel und Vorgabe gemeinsam aus.
+2. Nutze die zwölf Trainingswochen-Zeilen in ihrer Reihenfolge. Trage
+   Wochennummer, Phase und Fokus ein; Start folgt dem Startdatum des Plans.
+   Übungszeilen kommen in A, B, T1 und T2. Trainingstagebuch behält sein kompaktes
+   Layout und die verknüpften Plan- und Titelfelder. Leere Pläne erzeugen keine
+   datierten Einheiten. Eigene datierte Zeilen kannst du auch direkt eintragen.
+3. Jede Übung bekommt eine echte eigene Zeile, etwa
+   `A) Klimmzug: 4 x 6`. Aufwärmen, Pausen und sonstiger Text gehören in Notizen.
+   Ergebnisfelder bleiben bis zum Training leer. Die Bibliothek gibt ihre Einheit vor.
+4. Wähle die Vorbereitung per Webseite/CLI oder die unten erklärte Direkt-Datei.
+   Fülle Bewertung nicht zusätzlich von Hand. Nach Planänderungen bereitest du
+   die empfohlene Datei erneut vor; Ergebnis- und Gewichtsänderungen werden direkt berechnet.
+5. Wiederkehrende Aktivitäten kommen in Wochenplan, ohne zusätzliche Kopien in
+   Trainingstagebuch. Die leere Vorlage hat keine vorgegebenen Aktivitäten oder Ausrüstung.
+6. Neu berechnen, speichern und prüfen; anschließend hochladen und Jetzt synchronisieren wählen.
 
-1. Trage in **Strategie → Plan** eine stabile Plan-ID, deinen Plannamen, die Zeitzone und
-   ein Startdatum an einem Montag ein. Lass Formatversion auf 1. Fülle Ziele, Bausteine und Trainingswochen
-   für den vereinbarten Plan aus und behalte ihre IDs und Verknüpfungen. Schreibe die Daten direkt unter
-   die jeweilige Überschrift; Leerzeilen beenden Tabellen in Strategie. Behalte die Bezeichnungen in Planübersicht
-   und die Fragen in Planrückblick, auch bevor Training erfasst wurde.
-2. Trage in **Trainingstagebuch** datierte Einheiten mit gut lesbarem Plan, Titel und geplanten
-   Minuten ein. Baustein verweist auf eine ID in Bausteine. Schreibe ausdrückliche Übungsziele wie
-   `A) Kniebeuge mit Band: 3 x 10` in Plan. Jede Übung kommt in eine eigene echte Zeile,
-   und ihr Gruppenname passt zu ihren Eingabespalten. Zeit, Aufwärmen, Pausen und
-   andere Anweisungen stehen in eigenen Zeilen, nie vor oder nach einer Dosierung in derselben
-   Zeile. Ein optischer Zeilenumbruch in der Zelle ist kein Zeilenwechsel. Für künftige Ergebnisse lässt du
-   die nummerierten Wiederholungs- und Zeitzellen bis zum Training leer; die Zielwerte kommen aus Plan.
-   Du kannst Zielwerte auch dort vorausfüllen und sie vor dem Setzen von Einheit erledigt durch die tatsächlichen Werte
-   ersetzen. Behandle geplante Zielwerte nie als erledigte Ergebnisse.
-   Vergib stabile Einheit-IDs, wenn ein Datum und ein Baustein mehrere Einheiten enthalten.
-3. Trage in **Wochenplan** Aktivitäten ein, die als wiederkehrender Stundenplan geführt werden, etwa
-   einen wöchentlichen Lauf, den Garmin aufzeichnet. Lege diese Aktivitäten **nicht** zusätzlich als datierte
-   Zeilen in Trainingstagebuch an. Trainingstagebuch ist für die getrennten manuellen Workouts, die du dort planst und
-   erfasst. Braucht ein Workout manuelle Satzergebnisse, gehört es nach Trainingstagebuch statt nach Wochenplan;
-   dass es sich im Kalender wiederholt, macht ein manuelles Workout noch nicht zu einer Zeile in Wochenplan.
-   Aktivität schaltet einen Eintrag ein; verwende positive Minuten oder Start- und Endzeit. Erfasst mit
-   nennt die tatsächliche Aufzeichnungsquelle (zum Beispiel Garmin), keine Aufforderung,
-   Termine nach Trainingstagebuch zu kopieren. Aktiviere **Zeitplan anzeigen**, um den
-   Stundenplan neben den getrennten manuellen Workouts zu sehen. Wochenplan liefert keine manuellen
-   Ergebnisse, keine Bewertungszeilen in Trainingstagebuch und keine Statistik zu erfasster Leistung.
-4. Ergänze in **Übungsbibliothek** Übungen, Einheiten und Ausrüstung. Verwende Minuten für Läufe
-   (20 Minuten, nicht 1200 Sekunden) und Sekunden für kurze Halteübungen. Intensitätsbewertungen und
-   Zuwachs je kg sind für die Erfassung optional, aber nötig, wenn die vereinbarte
-   Bewertungsmethode sie verwendet. Erfinde keinen gemessenen Widerstand für Bänder. Beschreibe
-   das Band in den Notizen der Ausrüstung und in der Vorgabe; Gewicht nimmt nur zusätzliche kg auf.
-5. Vereinbare die Bewertung, bevor du die Arbeitsmappe ausfüllst. Falls gewünscht, fülle in Bewertung
-   Übungsziele, Formeln und Zusammenfassungen je Einheit aus, dazu in Trainingstagebuch die geplante
-   Intensität. Datum und Trainingseinheit in Bewertung müssen zu Datum und genauem Titel in Trainingstagebuch passen, nicht zu Baustein.
-   Verwende die Berechnungsgrundlage unten nur, wenn diese Methode gewählt wurde;
-   kennzeichne vorläufige Bewertungen als Planungsschätzungen. Ist die Bewertung abgelehnt oder offen,
-   behalte ihre Struktur und vermerke, dass sie noch nicht eingerichtet ist.
-6. Speichere die berechneten Formelergebnisse, prüfe die Arbeitsmappe wie unten beschrieben, lade sie
-   hoch, stelle die Blattzuordnung ein und wähle **Jetzt synchronisieren**.
-
-Die leere Vorlage behält sechs Blätter, darunter Satzspalten für A/B/C,
-Cal-Intervals, Übungsbibliothek, Bewertung, Planübersicht und Planrückblick. Diese Bezeichnungen
-und Berechnungsfelder sind Struktur, keine vorgeschriebenen Übungen. Trainingsdaten und
-alle Zellformeln und gespeicherten Ergebnisse sind leer; die Layoutvorgaben bleiben anpassbar.
-Trage Daten und Vorgaben direkt ein. Baue nur die Berechnungen, die vereinbart wurden.
-Die Formelbeispiele weiter unten beschreiben das ausgefüllte Beispiel, keine Formeln,
-die in dieser Vorlage schon stehen. Die ODS-Vorlage hat dasselbe vollständige Layout mit sechs Blättern.
-Andere Erfassungslayouts für einen gewünschten Umbau findest du unter [Erfassung](Erfassung.md).
+Beide XLSX-Vorlagen behalten sechs Blätter, verknüpfte Eingabeplätze und eine
+kuratierte Bibliothek. Behalte Abschnittsnamen, Überschriften, native Tabellen
+und Formeln. Nicht genutzte Daten bleiben leer. ODS-Downloads behalten ihr
+bisheriges Layout und ihre bisherige Berechnung.
 
 ## Optionale Abschnitte und Blätter
 
@@ -158,7 +135,9 @@ den Umfang; in Woche 12 wird getestet. Die Felder für Zusatzgewicht beginnen le
 
 Der Plan-Text für A/B in Trainingstagebuch verweist auf die Blöcke der jeweiligen Woche in **Strategie!H:I**.
 Ändere diese Blöcke, um den gemeinsamen Übungstext zu ändern. Aufwärm- und Pausenhinweise
-bleiben in Trainingstagebuch. Diese Textverweise ändern weder Satzeingaben noch Zielwerte in Bewertung.
+bleiben in Trainingstagebuch. Im empfohlenen Weg bereitest du die Mappe nach
+einer Änderung dieser Vorgaben erneut vor. Direkt-Dateien aktualisieren die
+Zielwerte in Bewertung sofort; erfasste Satzeingaben bleiben unverändert.
 
 ## Farbschlüssel der Beispiel-Arbeitsmappe
 
@@ -174,8 +153,7 @@ Eingabe- und Referenzbereiche wechseln die Zeilenfarbe, damit du einer Einheit
 In **Trainingstagebuch** sind tatsächliche Minuten, Einheit erledigt, die Eingaben der Übungsgruppen, Cal-Intervals, Notizen,
 Notizthema und die Anstrengung bearbeitbar. Datum, Plan, Titel und geplante Minuten bleiben
 neutral. In **Wochenplan** sind Start- und Endzeit, Aktivität, Erfasst mit und Notizen
-grün; die berechnete Spalte Minuten bleibt neutral. Die Zellen `Max. Sätze` und
-`Max. Wiederholungen` in Strategie und alle Überschriften bleiben neutral.
+grün; die berechnete Spalte Minuten und alle Überschriften bleiben neutral.
 
 ## Regeln der Arbeitsmappe einhalten
 
@@ -204,7 +182,7 @@ Lass Daten ungenutzter Abschnitte leer; entferne Struktur nur auf Wunsch:
 
 | Abschnitt | Überschriften |
 | --- | --- |
-| Plan | `Formatversion`, `Plan-ID`, `Planname`, `Zeitzone`, `Startdatum`, `Max. Sätze`, `Max. Wiederholungen` |
+| Plan | `Formatversion`, `Plan-ID`, `Planname`, `Zeitzone`, `Startdatum`, `HF-Zonengrenzen (bpm)` |
 | Ziele | `Ziel-ID`, `Titel`, `Zielwert`, `Ausgangswert`, `Prüfung`, `Kategorie`, `Garmin-Typen` |
 | Bausteine | `Baustein-ID`, `Name`, `Titel`, `Trainingsvorgabe`, `Ziel-IDs` |
 | Trainingswochen | `Woche`, `Beginn`, `Phase`, `Schwerpunkt`, `Wochenziele`, `Steigern wenn`, `Minuten`, `A`, `B`, `T1`, `T2` |
@@ -223,10 +201,6 @@ ist Zone 1, 120–139 ist Zone 2 und so weiter. Fehlen erfasste Zonenzeiten, sch
 Sports die Zone aus der durchschnittlichen Herzfrequenz je Trainingseinheit.
 Damit lassen sich keine Zeiten je Zone rekonstruieren. Erfasste Zonenzeiten haben
 Vorrang; ein leeres Feld zeigt nur erfasste Zonen.
-
-Die Zellen `Max. Sätze` und `Max. Wiederholungen` im Beispiel beschreiben nur dessen Layout.
-Sie legen keine Übungszahl fest, verlangen kein A/B/C/Cal-Intervals und begrenzen keine Satzzahlen.
-Eine Änderung dieser Zellen verändert die Größe der Arbeitsmappe nicht.
 
 **Ziele:** Verwende `Aufbauziel` für Fähigkeiten, die du erreichen willst (in den Notizen „Entwicklung“), oder `Erhaltungsziel` für Fähigkeiten,
 die du erhalten willst („Erhaltung“). Ausgangswerte und Ergebnisse müssen echte Angaben sein; erfinde keine
@@ -397,139 +371,82 @@ Abschnitte vor versehentlichen Änderungen; Pläne änderst du in der Arbeitsmap
 
 ## Bewertung und Übungsbibliothek
 
-Wie diese Werte dargestellt werden, erklärt [Trainingsdiagramme](Sports-verwenden.md#trainingsdiagramme).
+Die empfohlenen XLSX-Dateien werden mit der Katalog-Webseite oder CLI vorbereitet.
+Dabei wird der Plan aus Trainingstagebuch gelesen, über genaue Bibliotheks-IDs
+zugeordnet und Bewertung gefüllt. Nach Änderungen an Übungen, Sätzen oder Zielen
+bereitest du die Mappe erneut vor. Ergebnisse, Gewichte und Bibliotheksfaktoren
+werden weiterhin direkt in der Tabelle berechnet.
 
-Das Beispiel enthält ein Formelblatt **Bewertung**. Behalte die drei Importzuordnungen
-auf Strategie, Trainingstagebuch und Wochenplan. Das ausgefüllte Beispiel verwendet eine Bewertungstabelle
-für Übungsziele, Ergebnisse, Intensität und Leistung. Bewertung wird zusammen mit Trainingstagebuch
-automatisch gelesen; behalte seinen Blattnamen.
+Die Direkt-Dateien übernehmen Planänderungen innerhalb der Tabelle. Sie nutzen
+dieselbe Bibliothek und dieselben Bewertungsregeln wie das CLI-Beispiel. Ihr
+Layout unterstützt 48 Einheiten, die Plätze A–E mit jeweils bis zu fünf Sätzen
+und ein festes Workout mit vier Stationen. Behalte die reservierten
+Bewertungszeilen in ihrer Reihenfolge. Eingeklappte Spalten derselben Übungszeile
+enthalten die Leseschritte; lasse diese Formeln stehen. Vor dem Synchronisieren
+neu berechnen und speichern. Bei Abweichungen bleibt die CLI die Referenz.
 
-**Schlüssel in Bewertung:** Datum und Trainingseinheit müssen zu Datum und genauem **Titel** einer datierten Zeile in Trainingstagebuch
-passen. Trainingseinheit ist nicht die Baustein-ID und nicht die Einheit-ID. Wiederhole Datum und Titel
-für die Übungszeilen; die Zusammenfassung in P:S steht nur in der ersten Zeile
-jeder Einheit. Verschiedene Einheiten am selben Tag brauchen für diese Zuordnung
-verschiedene Titel. Geplante Intensität in Trainingstagebuch muss auf den Zusammenfassungswert in Bewertung verweisen.
+Jedes Datum hat sechs feste Berechnungsplätze (A–E und das feste Workout),
+gefolgt von einer Leerzeile. Nicht genutzte Plätze bleiben leer.
 
-Ergebnis verweist auf die ausdrücklichen Done- und Ergebnisfelder in Trainingstagebuch. Die Leistung je Übung
-ist Ergebnis / Ziel × 100. Die erste Zeile jeder Einheit enthält ihre geplante
-Intensität, den Median der Leistung, Erfasste Messwerte und Geplante Messwerte. Die Abdeckung
-macht Teilergebnisse sichtbar. Cal-Intervals belegt eine Zeile pro Einheit, bewertet
-erledigte Runden und verwendet für die Intensität die gemeinsame Definition aus Übungsbibliothek.
+Bewertung enthält die Übungsberechnung in **A:Q** und daneben die
+Einheitenübersicht in **S:X**, mit einer Zeile pro Einheit. In **C** steht die
+genaue Übungs-ID, in **D:G** stehen Einheit, Sätze, Menge und Gesamtziel.
+**H:I** zeigen Ergebnis und Übungsleistung. **J:O** enthalten Schwierigkeit, kg,
+Gewichtsfaktor, Intensität mit Last, Satzgewichtung und Beitrag. Die
+Einheitenübersicht liefert geplante Intensität, Median der Leistung und
+erfasste/geplante Messwerte. Trainingstagebuch verweist auf diese Zusammenfassung.
+Datum und Titel bleiben mit Trainingstagebuch verbunden.
 
-Das Beispiel berechnet die **geplante Intensität** aus Übungsannahmen und geplantem
-Umfang, gerundet auf eine Nachkommastelle auf einer Skala von **0–10** (0 bedeutet keine geplante Belastung,
-10 die höchste geplante Belastung). Trage optional danach ein **Anstrengung** (1–5) ein,
-um festzuhalten, wie anstrengend es sich angefühlt hat, oder lass es leer. Keine der beiden Bewertungen beeinflusst
-die Leistungsberechnung. Ein Wert aus Dauer × RPE ist weder nötig noch wird er abgeleitet.
-Erweiterst du das Workout-Layout, passe in Bewertung die Verweise auf die Ist-Zellen,
-die ausdrücklichen Zielwerte und die Median- und Zählbereiche in Trainingstagebuch für diese Einheit an.
-Berechne und speichere die Arbeitsmappe vor dem Synchronisieren neu.
+Übungsleistung ist Ergebnis ÷ Ziel × 100, gerundet auf eine Nachkommastelle.
+Ein Ergebnis zählt erst, wenn Einheit erledigt gesetzt und mindestens ein
+Ergebnis eingetragen ist. Null zählt als Ergebnis; leer bleibt unerfasst.
+Anstrengung ist eine getrennte, freiwillige Einschätzung nach dem Training.
 
 ### Übungsbibliothek und Zusatzlast
 
-**Übungsbibliothek** enthält die Referenzdaten. Behalte diesen Blattnamen: Es wird zusammen
-mit Strategie oder Trainingstagebuch automatisch importiert.
+Die Bibliothek enthält die kuratierte Katalogauswahl des Beispiels, nicht den
+gesamten Katalog. Die Haupttabelle nutzt **A:H**: Übung, Einheit, genaue ID,
+Kraftrichtung, numerische Schwierigkeit, Gewichtsfaktor, primäre und sekundäre
+Muskeln. IDs bleiben beim Übersetzen von Namen erhalten. Unbekannte oder
+mehrdeutige Zuordnungen müssen geklärt werden; es wird nicht geraten. Eigene
+Übungen können eindeutige lokale IDs verwenden.
 
-Behalte Abschnittsbezeichnungen und Überschriftenzeilen; schreibe Einträge darunter. Im
-unveränderten XLSX-Layout steht die Abschnittsbezeichnung Ausrüstung in **A60**, die Überschriften in
-**A61:D61**, und der erste Ausrüstungseintrag gehört nach **A62:D62**.
-Bei Widerstandsbändern lässt du Minimale kg und Maximale kg leer, sofern du keinen sinnvoll
-gemessenen Bereich hast. Beschreibe Band und Widerstand in Notizen und nenne es in der
-Vorgabe. Gewicht ist für zusätzliche Kilogramm; Bänder brauchen keinen Gewichtswert.
-Grundintensität und Zuwachs je kg dürfen leer bleiben, wenn du keine Bewertung nutzt.
+Feste Workouts stehen in **L1:S3**, Stationen in **L6:T11**, Ausrüstung in
+**L14:P16** und Ressourcen in **V1:Y3**. Das Beispiel verwendet
+**workout_fixed_1** für Cal-Intervals. Behalte diese ID beim Ersetzen der vier
+Stationen. Im Plan kannst du sie direkt verwenden: `workout_fixed_1: 5 Runden`.
 
-| Tabelle | Überschriften |
-| --- | --- |
-| Übungsauswahl | `Gruppe`, `Übung`, `Einheit`, `Grundintensität (0–10)`, `Zuwachs je kg`, `Übungs-ID` |
-| Ausrüstung | `Ausrüstung`, `Minimale kg`, `Maximale kg`, `Notizen` |
-
-Das Arsenal in XLSX belegt **Übungsbibliothek!A2:F58**. Einheiten stehen in **C**, die Grundintensität in
-**D** und der Zuwachs pro kg in **E**. Der Zuwachs ist ein anpassbarer relativer Faktor:
-4 % bedeutet, dass jedes zusätzliche kg die Bewertung der Übung um 4 % ihrer Grundbewertung erhöht.
-Die vorgegebenen Werte sind Planungsschätzungen, keine gemessenen physiologischen Effekte.
-Zug- und Muscle-up-Übungen beginnen bei 4 %/kg, aufrechte Übergangsübungen mit Band
-und Pistol-Varianten bei 3 %/kg, Liegestütze, Kniebeugen und Dips bei 2 %/kg.
-Pike-Liegestütze, Handstand/HSPU, Übungen an der niedrigen Stange, Arbeit kopfüber und Mobilität
-lassen dieses Feld leer. Ein leerer Wert lässt die Grundintensität unverändert.
-Die Werte schreiben keine Gewichtsweste vor: Nur Einträge in Gewicht in Trainingstagebuch fügen geplantes Gewicht hinzu.
-Training mit und ohne Gewicht teilt sich denselben Übungseintrag; es gibt keine eigenen
-Westen-Varianten. Die Definition von Cal-Intervals liefert ihre eigenen Arbeitssekunden.
-
-**Übungsauswahl:** eine Übung pro Zeile, eindeutig im ganzen Arsenal. Wiederhole die
-Gruppe in jeder Zeile oder lass Gruppe leer, um die vorherige Gruppe zu übernehmen. Beginne
-mit einer nicht leeren Gruppe. **Setze nie ein Komma oder einen Doppelpunkt in einen Übungsnamen.** Diese
-Zeichen trennen Einträge und Vorgaben im Blocktext des Beispiels.
-Schreibe `Hoher Zug (Brust zur Stange)`, nicht `Hoher Zug, Brust zur Stange`.
-Halte die Dosierung aus dem Namen heraus: hier `Pike-Liegestütz` und im Wochenblock
-`Pike-Liegestütz: 3 x 5`. Kommas sind zwischen Übungen in Blockvorgaben erlaubt
-und in `Ziel-IDs` als Trenner erforderlich.
-Das Arsenal wird als Referenz importiert; es schreibt freie Vorgaben nicht um
-und prüft sie nicht. Passenden Text aktualisierst du selbst.
-Die ältere Tabelle `Übungen` wird nicht unterstützt.
-
-**Übungs-ID:** Vergib in Spalte F eine eindeutige, sprachunabhängige ID wie `pull_up`. Behalte sie bei Umbenennungen und Übersetzungen bei; Varianten bekommen eigene IDs. Sports löst Übungsnamen über diese Bibliothek auf. Fehlende oder mehrdeutige Zuordnungen erscheinen nicht als Zieltrend. Die leere Vorlage enthält keine erfundenen Übungen oder Ergebnisse.
+Schwierigkeit und Gewichtsfaktor sind bearbeitbare Planungsannahmen, keine
+Messungen der körperlichen Beanspruchung. Einheiten und Zählweisen je Seite
+kommen aus der Bibliothek. Ergänze keine erfundenen Zahlen, nur um einen
+Unbekannt-Hinweis loszuwerden.
 
 ### Übungsgewichte
 
-Jeder Abschnitt in Trainingstagebuch (**A**, **B**, **C** oder eine eigene Übungsgruppe) kann nach seinen Satzfeldern eine
-Unterspalte **Gewicht** haben. Trage Kilogramm ein oder lass sie leer.
-Der Wert gilt für jeden Satz dieses Abschnitts; null bedeutet ausdrücklich Körpergewicht.
-Ein eigenes Blatt für Lasten gibt es nicht. Behalte **Gewicht** unter seiner Gruppenüberschrift, damit
-Sports es der passenden Übung im Plan zuordnen kann.
-
-Das Beispiel hat keine voreingestellten Zusatzlasten. Cal-Intervals bleibt ohne Gewicht.
-Trage das tatsächlich verwendete Gewicht ein, bevor du
-**Einheit erledigt** setzt. Bis zum Erledigen erscheinen die kg nur als geplantes Gewicht;
-ein erledigter Abschnitt erfasst das eingetragene Gewicht zusammen mit seinen Satzergebnissen.
-
-Bewertung liest Gewicht direkt aus Trainingstagebuch: **M, S, Y, AE, AK** für die Gruppen A–E
-im ausgefüllten Beispiel. Übungsbibliothek liefert Übungsbewertungen und den Zuwachs pro kg.
+Nutze das Gewichtsfeld neben den Sätzen: positive kg für Zusatzlast, negative
+kg für geschätzte Unterstützung und null für ausdrücklich ununterstützte Arbeit.
+Unbekannte Last bleibt leer. Notizen können das Band oder eine Unterstützung
+beschreiben. Eine leere Last erzeugt keinen erfassten Nullwert; die geplante
+Bewertung kann mit der unbelasteten Grundschwierigkeit rechnen. Cal-Intervals
+bleibt ungewichtet.
 
 ### Einheiten für Dauer
 
-Verwende für Zielwert und Ergebnis dieselbe sichtbare Einheit. Handstand-Gehen verwendet Meter,
-zeitbasierte Übungen Sekunden oder Minuten. Zahlen und Eingaben im Uhrzeitformat beschreibt
-[Dauer und Last](Erfassung.md#dauer-und-last).
+Trage Ergebnisse als Zahlen in der Bibliothekseinheit ein: Wiederholungen,
+Sekunden, Meter oder Runden. Bei Sekunden steht beispielsweise `120` für zwei
+Minuten. Jede Übung bekommt eine Planzeile, etwa `A) Klimmzug: 4 x 6`.
+Unterschiedliche Satzvorgaben können als `A) Klimmzug: 8/6/4` stehen. Ein festes
+Workout erhält eine eigene Zeile ohne Platzbuchstaben. Widersprüchliche
+Einheitenzusätze und nicht unterstützte Planzeilen müssen korrigiert werden.
 
 ### Formel für lastangepasste Intensität
 
-```text
-loaded_intensity_i = MIN(10, base_intensity_i × (1 + planned_kg_i × growth_per_kg_i))
-set_weight_i = prescribed_sets_i
-circuit_set_weight = rounds × station_count
-circuit_intensity = SUM(station_intensity × work_seconds) / SUM(work_seconds)
-session_intensity = ROUND(SUM(loaded_intensity_i × set_weight_i)
-                          / SUM(set_weight_i), 1)
-```
-
-Eine Grundbewertung von 5 mit 2 %/kg wird zum Beispiel **bei 6 kg zu 5,6**. Bleibt Gewicht leer,
-sind die geplanten kg 0 und die Grundbewertung bleibt unverändert. Bewertungen werden vor dem
-Mitteln auf 10 begrenzt. Das ausgefüllte Beispiel gewichtet die Bewertungen nach vorgegebenen Sätzen. Wiederholungen, Meter
-und Sekunden bleiben getrennte Zielwerte; keiner wird in eine andere Einheit umgerechnet.
-
-In der Bewertungstabelle stehen in **C:F** Übung, Einheit, Sätze und Menge pro Satz,
-in **G:I** Ziel, Ergebnis und Übungsleistung, in **J:M** Grundintensität,
-geplante kg, Zuwachs und lastangepasste Intensität. **N:O** enthalten Satzgewichtung und Beitrag.
-**P:S** enthalten die Zusammenfassung der Einheit in ihrer ersten Zeile. Zum Beispiel:
-
-```excel
-=MIN(10,J5*(1+K5*L5))
-```
-
-**Bewertung!P3** fasst die Zeilen der Einheit zusammen; **Trainingstagebuch!AO3** verweist auf dieses Ergebnis:
-
-```excel
-=IF(COUNT(O3:O7)<>COUNT(N3:N7),"",ROUND(SUM(O3:O7)/SUM(N3:N7),1))
-```
-
-Eine Änderung des Plantexts ändert Sätze und Mengen in Bewertung nicht. Ändere sie zusammen
-mit den Leistungszielen. **Übungsbibliothek!A65:F70** definiert Cal-Intervals einmal:
-vier Übungen, jede mit anpassbaren Arbeits- und Pausensekunden. Anfangs sind es
-30 Sekunden Arbeit + 20 Sekunden Pause. Die Intensität einer Station wird nach ihrem Anteil an der
-Arbeitszeit gewichtet; die geplanten Runden vervielfachen die Zahl der Stationssätze. Pausen zählen nicht.
-Fehlende oder doppelte Übungszuordnungen und ungültige Eingaben
-lassen die Intensität offen. Leistung aus Wiederholungen und Zeit sowie gefühlte Anstrengung bleiben
-getrennt; zusätzliche kg erscheinen als eigene Vergleichsgröße und werden nicht zu Wiederholungen addiert.
+Zusatzlast multipliziert die Grundschwierigkeit mit `1 + kg × Faktor`.
+Unterstützung teilt sie durch `1 + ABS(kg) × Faktor`. Jeder Wert wird auf 10
+begrenzt. Die Intensität einer Einheit ist das nach Sätzen gewichtete Mittel,
+gerundet auf eine Nachkommastelle. Workout-Runden vervielfachen die Stationszahl.
+Die Stationsintensität wird nach Arbeitszeit gewichtet, ohne Pausen. Fehlende
+Bewertungsdaten lassen den Wert offen.
 
 ### Rückblick am Planende
 
@@ -549,12 +466,8 @@ bleibt der Rückblick in den archivierten Notizen. Das letzte erledigte Training
 
 ## ODS-Importe
 
-ODS verwendet dieselben Blattzuordnungen und Erfassungslayouts wie XLSX. Speichere in LibreOffice
-Calc eine Kopie als `.ods`, berechne neu und speichere, und aktualisiere dann den Cloud-Link
-zur Arbeitsmappe im Plugin. Sports importiert gespeicherte Zellwerte einschließlich Formelergebnissen;
-Formeln werden nicht ausgewertet. Prüfe berechnete Intensität und Done-Werte nach der
-Umwandlung. Wähle in den Einstellungen **XLSX herunterladen** oder **ODS herunterladen**. Beide beginnen am nächsten Montag.
-Beide Ausgangspunkte verwenden für **Einheit erledigt** eine manuelle Auswahl WAHR/FALSCH. Im
-ausgefüllten Beispiel verwenden Notizthema, Weight-Felder, Übungsbibliothek, Bewertung und Cal-Intervals in
-beiden Formaten dieselbe Struktur. Beide leeren Vorlagen behalten alle sechs Blätter
-mit ihren Tabellen, Formatierungen und Eingabehilfen; Trainingsdaten und Zellformeln sind geleert.
+ODS behält das bisherige Download-Layout und Berechnungsverfahren. Die neuen
+CLI- und Direkt-Varianten werden als XLSX angeboten. Sports importiert bei beiden
+Formaten gespeicherte Werte und wertet keine Formeln aus. Wenn du XLSX in
+LibreOffice in ODS umwandelst, berechne neu und prüfe die berechneten Bewertungen
+vor dem Import. Die bisherigen ODS-Downloads beginnen weiterhin am nächsten Montag.

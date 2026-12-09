@@ -8,9 +8,9 @@ training needs to change. For initial setup and sheet definitions, use the
 
 1. Open the session's row in **Daily**. After training, replace prefilled set values
    with what you did and clear unused sets.
-2. Enter actual minutes and any notes. If you used added weight, update the
-   section's **Weight** to the kilograms actually used; blank means no weight
-   entry and zero explicitly means bodyweight.
+2. Enter actual minutes and notes. Update **Weight**: positive kg for added load,
+   zero for unassisted bodyweight, negative kg for assistance, or blank if unknown.
+   Optional assistance details belong in Notes.
 3. Select TRUE under **Session done**. FALSE or blank leaves the set inputs
    unrecorded. Positive Cal-Intervals rounds are recorded with Session done;
    zero or blank means that circuit was not done.
@@ -93,8 +93,6 @@ Circuit: 4 rounds
 Group names, exercise names, units, and set counts are configurable. Compound
 instructions stay readable as text. Prefer the row-based format for changing
 per-set targets or recording multiple metrics instead of encoding these in prose.
-Example metadata `max_sets` and `max_reps` are descriptive; they do not impose
-import limits or automatically resize a workbook.
 
 ### One row per set or measurement
 
