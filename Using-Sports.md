@@ -5,7 +5,7 @@ in the workbook, and write personal commentary outside generated sections.
 
 The dashboard shows Monday through Sunday. Use the arrows to move by a week,
 **Today** to return to today, and a day in the strip to jump to its sessions.
-**This week**, **Stats**, **Log**, and **Plans**
+**This week**, **Overview**, **Log**, and **Plans**
 open the weekly note, trends, training log, and plans. The gear opens Sports settings;
 Finish, restore, and guide commands are available through the command palette.
 
@@ -33,7 +33,9 @@ Sports saves its language per vault. Changing Obsidian’s language does not ren
 
 ## Your notes
 
-Use your homepage embed or dashboard for recent progress and upcoming training, Log for past training days, and Stats for trends. Plans and Strategy stay under Structure. Stats links to Sheet and Watch charts through its **related** property.
+Use your homepage embed or dashboard for recent progress and upcoming training, Log for past training days, and Analytics for trends. The four Analytics notes share navigation and a date-range selector. **Training plan** uses the start date from Strategy through today, including watch activities in that period. Sync the workbook after changing its start date. Plans and Strategy stay under Structure.
+
+Workbook workout tiles show the training block and status in one compact header. Expand **Exercises**, **Results**, or **Context**; opening one closes the others. Results keeps the Plan/Result graph, while Context contains the related routine links and session notes. The dashboard and both homepage widgets share this layout.
 
 The default notes folder is `Sports/`. Files are created as their source data becomes available.
 
@@ -42,15 +44,15 @@ After reflecting on a week, tick **reviewed** in the weekly note's properties. T
 | Path | Contents |
 | --- | --- |
 | `Structure/Sports.base` (existing browser) | Sortable Weeks and Routines views over note properties |
-| `Analytics/Activity.md` | Daily heatmap of recorded training minutes |
-| `Analytics/Stats.md` | Source totals and training trends |
+| `Analytics/Heatmap.md` | Calendar and daily sport lines with selected-day workouts |
+| `Analytics/Overview.md` | Combined weekly volume and sport composition |
 | `Journal/Weeks/YYYY-MM-DD.md` | Primary weekly planning, results, and review |
 | `Structure/Plans.md` | Goals, weekly progression, and upcoming sessions |
 | `Structure/Strategy.md` | Program structure and recurring schedule |
 | `Log.md` | Training entries: select the date for its day note, or the training name for its routine |
 | `Journal/Days/YYYY-MM-DD.md` | Session details, sets, recordings, and personal reflections |
-| `Analytics/Sheet.md` | Planned intensity, performance, and felt-effort trends |
-| `Analytics/Watch.md` | Watch volume, running, and swimming graphs |
+| `Analytics/Strength.md` | Pull, Push and Static progress cards; strength volume and prescription comparisons |
+| `Analytics/Endurance.md` | Recorded endurance volume, running pace and swimming pace |
 | `Goals/<goal_id>.md` | Goal targets, mapped results, matching activities, and reviews |
 | `Routines/` | Routine explanations, exercises, and progressions; linked from Plans and Log |
 
@@ -64,16 +66,18 @@ Imported training is managed by Sports. Write personal observations in the refle
 
 You can rename or move managed notes within this vault. Delete an optional generated note to stop updating it; **Settings → Sports → Advanced → Recreate missing notes** restores deleted pages. Routines appear only when represented in your plan or imported training. Older notes are retained with your writing when their routine leaves the plan.
 
-Overview, Calendar, the routines index, and the separate days index are no longer generated. An unchanged Overview with no personal writing is removed; customized copies are archived. Other existing managed copies are preserved in `Archive/Previous pages/`, including personal writing. Strategy and detailed chart pages remain available.
+The earlier root-level `Overview.md`, Calendar, routines index and separate days index are no longer generated. The current overview is `Analytics/Overview.md`. An unchanged Overview with no personal writing is removed; customized copies are archived. Other existing managed copies are preserved in `Archive/Previous pages/`, including personal writing. Strategy and detailed chart pages remain available.
 
 ## Properties and tags
 
-The dashboard and your homepage embed provide navigation. Stats and guides use **related** properties for connected notes; Plans links to routines and dated sessions. Keep links where they describe a relationship: goal links in routine
+When Sports loads, it folds the native Properties section once in Sports notes restored with the workspace. You can expand it normally; Sports leaves subsequent choices alone for the session.
+
+The dashboard and your homepage embed provide navigation. Overview and guides use **related** properties for connected notes; Plans links to routines and dated sessions. Keep links where they describe a relationship: goal links in routine
 properties, a weekly-note link on each day, and dated links in logs and plans.
 
 | Note | Managed properties | Source |
 | --- | --- | --- |
-| `Analytics/Stats.md` | `related` (Sheet and Watch links) | Detailed chart pages |
+| `Analytics/Overview.md` | `related` (Strength, Endurance and Heatmap links) | Detailed chart pages |
 | `Goals/<goal_id>.md` | `goal_id`, `category`, `garmin_types` | Goals table and resolved source mappings |
 | `Routines/<name>.md` | `targets` (list of goal links) | Part/goal relationships; running and swimming goal mappings |
 | `Journal/Days/YYYY-MM-DD.md` | `date`, `week` (weekly-note link) | Entry date and its Monday-start week |
@@ -106,7 +110,7 @@ Unrelated custom properties are preserved.
 | `sports/planning` | Plans, Strategy, routines, weeks |
 | `sports/goals` | Plans, goals, routines |
 | `sports/training` | Log, days, weeks |
-| `sports/analytics` | Stats, Sheet, Watch |
+| `sports/analytics` | Overview, Heatmap, Strength, Endurance |
 | `sports/guide` | All four guides |
 | `sports/running`, `sports/swimming` | Matching routines and goals with those resolved Garmin types |
 
@@ -127,7 +131,7 @@ a base are still replaced on sync. Edit the workbook to change those values.
 
 ### Embed training in another note
 
-Use the full widget for today, upcoming sessions, and **This week**, **Stats**, and **Log** links:
+Use the full widget for today, upcoming sessions, and **This week**, **Overview**, and **Log** links:
 
 ````markdown
 ```sports-dashboard
@@ -155,41 +159,49 @@ Reps/rounds share a count axis; time uses min:ss. A third unit type gets a separ
 Exercise order stays unchanged within each plot; heights across different units are not comparable. Row-based tracking uses the configured aggregation
 (total by default); individual set values remain available. Partial totals are labelled.
 
-**Stats** shows weekly minutes as stacked workbook/watch bars, a donut of minutes
-by sport, and felt effort against available watch HR zones. A/B/T/X are grouped
-as Strength & technique. Clear duplicate recordings are excluded from volume
-totals; ambiguous matches stay separate.
-**Activity** is a separate daily heatmap note with a 0–90+ minute tone scale.
-Empty squares mean no recorded minutes, not confirmed rest. Goal pages show
-comparable completed exercise results, resolved through Library Exercise IDs.
-Select measurements and added loads separately; missing or ambiguous exercise
-matches are omitted rather than presented as progress.
-**Analytics/Watch** shows recorded volume, running and swimming pace, heart
-rate, and available zone data. Watch recordings never complete manual sessions.
+**Overview** combines recorded workbook minutes and unmatched watch minutes in
+weekly sport stacks and a sport-share donut. A/B/T/X count as Strength & technique.
+A watch recording is excluded from minute totals only when one positive-duration
+workbook entry and one recording clearly match on date and recognized sport.
+Ambiguous matches stay separate. Source accounting and effort/HR comparisons are
+available in collapsed sections.
 
-The example's Scoring sheet supplies planned intensity (0–10), performance (%),
-and metric coverage. Optional Effort rating (1–5) records how hard training felt.
-See [Scoring and Library](Workbook.md#scoring-and-library) for calculation inputs.
+**Heatmap** links a daily calendar to sport lines and a selected-day workout
+breakdown. Empty calendar cells mean no recorded minutes, not confirmed rest.
 
-Sheet shows three time-series charts, all with dates on the horizontal axis:
+**Strength** starts with Pull, Push and Static cards. The Library's catalogue
+reference supplies force; local exercises need an explicit force. Unknown forces
+and catalogue stretching/cardio exercises do not contribute strength evidence.
+Muscle references are available for later body-region breakdowns.
 
-1. Performance × intensity and planned intensity on one shared scale.
-   Displayed performance = session intensity × actual performance / 100. At
-   100% the lines coincide; at 80% the performance point is 20% lower. Values
-   above 100% can extend above 10; the display expands without clipping.
-2. Felt effort (left 0–5 axis, recorded ratings 1–5) and intensity (right 0–10).
-3. Actual daily performance only, on a fixed 0–200% scale: 0% at the bottom,
-   100% in the center, and 200% at the top. There is no expected-performance
-   series. Values above 200% are marked at the top with actual values in point
-   labels. With no results, the axes remain visible without data points.
+Each exercise compares its best completed rep set (or Static hold time) per training day at the same
+variation, unit and recorded added load. Missing load differs from zero. The
+median of the latest three comparable days is compared with the preceding three;
+with only four or five dates, two days are compared with two. A 5% tolerance is a
+display heuristic, not a validated physiological strength-loss threshold.
+Conflicting exercise directions give Mixed. Changed or ambiguous loads, results
+older than 28 days and insufficient observations leave the conclusion open.
+Lower prescribed reps do not automatically imply strength loss. Expand a card
+for the contributing values, sample counts, recorded load and latest day note.
 
-Performance is scaled per session before taking the daily median. Other series
-use the median of available session values per date. Intensity
-can appear before performance or effort is recorded. Missing values are not
-recorded zeros. Session coverage and felt-effort ratings remain in dated day notes, reached from Log.
-The separate axes compare trends across different units, not equal values.
-A score measures target attainment, not absolute training quality. Keep
-commentary outside protected generated sections.
+Garmin Cal-Intervals remains in strength volume even when imported as HIIT/cardio.
+Recorded minutes and heart rate alone do not supply rep-based strength progress.
+Exercise difficulties are not ranked or converted into invented strength scores.
+
+Strength's collapsed **Prescription comparisons** uses workbook scores. At 100%,
+the scored exercise amount matches its prescription; missing results are omitted.
+Session scores and daily summaries use medians, not percentages of goal completion.
+The secondary scaled chart plots performance × planned intensity / 100, so the
+lines coincide at 100%. Felt effort uses a separate 1–5 scale from planned
+intensity's 0–10 scale. The raw comparison uses a 0–200% axis; higher values remain
+in point labels. Goal pages keep exercise-specific measurements separate by ID,
+unit and load. Missing or ambiguous exercise matches are omitted.
+
+**Endurance** shows suitable recorded endurance activities and their running and
+swimming pace/HR trends. Faster pace is higher on the pace axis; HR zones use a
+separate axis. Lines connect available measurements. Watch recordings do not
+complete manual workbook sessions. See [Scoring and Library](Workbook.md#scoring-and-library)
+for workbook calculation inputs.
 
 Charts render locally in Reading view or Live Preview with Sports enabled.
 Source mode shows readable code blocks; no external chart service is used.
@@ -238,7 +250,6 @@ Exact Strategy goal IDs in descriptions also work without a label: `swimming` or
 ### Compact sport pages
 
 Routine and goal pages use compact tables. **Recurring schedule** lists each calendar series once with its weekdays, time and recurrence. **Dated sessions** contains one-off events, moved occurrences, and recorded sessions; a linked Garmin recording stays on its planned event’s row. Unrecorded recurring occurrences are not repeated as dated rows. Weekly and daily notes retain their workout tiles.
-
 
 ## Garmin activity sync
 

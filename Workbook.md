@@ -9,13 +9,18 @@ recording, see [Tracking](Tracking.md); for note navigation and integrations, se
 [Using Sports](Using-Sports.md).
 
 In **Settings → Sports**, open **Workbook guide → Open guide**, then choose a
-starting point in XLSX or ODS:
+starting point. Choose **Language and calculation mode**, then download either the
+blank template or example as XLSX. The calculation mode selects the matching pair.
 
 | Option | Contents | Choose it when |
 | --- | --- | --- |
-| **Blank XLSX template** (`Training-Template.xlsx`) | Six sheets with a generic three-group Daily layout; training data and formulas cleared | You want to fill the workbook yourself or with a chatbot |
-| **Blank ODS template** (`Training-Template.ods`) | All six sheets, tables and formatting; training data and formulas cleared | You prefer LibreOffice Calc or ODS |
-| **Example workbook** (`Training-Example`) | A filled 12-week plan, library, exercise weights, and scoring | You want to learn the format or adapt a working example |
+| **Blank template** (`Training-Template.xlsx`) | Empty plan, linked Daily layout and catalogue Library | Prepare with the website or CLI; recommended |
+| **Example workbook** (`Training-Example.xlsx`) | CLI-prepared 12-week plan with empty results | Adapt a completed example |
+| **Standalone template** (`Training-Template-Standalone.xlsx`) | Empty plan with live formula extraction | Work entirely in the spreadsheet |
+| **Standalone example** (`Training-Example-Standalone.xlsx`) | The same plan with live formula extraction | Try the alternative without CLI preparation |
+
+The existing ODS downloads retain their previous layout. The two routes below
+describe the new XLSX downloads.
 
 Use this guide with either file. Adapt goals, exercises, schedule, equipment and
 training volume before uploading and syncing. The example is not a personalized
@@ -35,59 +40,26 @@ formulas unchanged (see [Weekly](#weekly) and [End-of-plan recap](#end-of-plan-r
 
 ## Fill the blank template
 
-Keep all sheets, section labels, header rows, native Excel tables, formatting and
-input controls by default. Unused **data cells** may remain blank. Do not clear
-whole sections or remove their headers to disable a feature. Remove or redesign
-structure only when the user explicitly requests it.
+1. In Strategy, edit the plan name, timezone and Monday start date. Goals and
+   Parts are optional. If you use Parts for reusable titles, fill their ID,
+   name, title and prescription together.
+2. Use the twelve Week plans rows in order. Enter week number, Phase and Focus;
+   Start follows the plan's start date. Write exercise lines in A, B, T1 and T2.
+   Daily retains its compact layout and linked plan/title fields. Empty plans
+   do not create dated sessions. You can also enter a custom dated Daily session.
+3. Keep each exercise on its own actual line, for example
+   `A) Pull-up: 4 x 6`. Use Notes for warm-ups, rests and other prose. Result
+   fields stay empty until training. Use the Library's unit for entered results.
+4. Choose website/CLI preparation or the Standalone formulas described below.
+   Do not fill Scoring a second time manually. Reprepare the preferred file
+   after a plan change; ordinary result and weight edits recalculate directly.
+5. Add any recurring activities in Recurring, without duplicating them in Daily.
+   The blank template has no preset recurring activities or equipment.
+6. Recalculate, save and verify the file, then upload it and select Sync now.
 
-1. In **Strategy → Plan**, set a stable plan_id, your plan_name, timezone and
-   Monday start_date. Keep schema_version at 1. Fill Goals, Parts and Week plans
-   for the agreed plan, retaining their IDs and links. Put data directly below
-   each header; blank rows end Strategy tables. Preserve Plan summary's labels
-   and Plan recap's prompts, even before any training has been recorded.
-2. In **Daily**, enter dated sessions with readable Plan, Title and planned
-   minutes. Block links to a Parts ID. Write explicit exercise targets such as
-   `A) Band squat: 3 x 10` in Plan. Put each exercise on its own actual line,
-   with group names matching its input columns. Put time, warm-up, rest and
-   other instructions on separate lines, never before/after a dose on the same
-   line. Visual cell wrapping is not a line break. For blank future results, leave
-   the numbered rep/time cells empty until training; targets still come from Plan.
-   Alternatively prefill targets there and replace them with actuals before
-   selecting Session done. Never treat planned targets as completed results.
-   Add stable Session IDs if a date and block contain multiple sessions.
-3. In **Recurring**, enter activities managed as a repeating timetable, such as
-   a weekly run recorded by Garmin. Do **not** expand those activities into dated
-   Daily rows. Daily is for the separate manual workouts you plan and record
-   there. If a workout needs manual set results, choose Daily instead of Recurring;
-   repeating on the calendar alone does not make a manual workout a Recurring row.
-   Activity enables an entry; use positive Minutes or start/end times. Recorded by
-   identifies the actual recording source (for example Garmin), not a request to
-   copy events into Daily. Enable **Show schedule** to display the
-   timetable alongside the separate manual workouts. Recurring supplies no manual
-   results, Daily scoring rows or recorded-performance statistics.
-4. In **Library**, add exercises, units and equipment. Use minutes for runs
-   (20 minutes, not 1200 seconds) and seconds for short holds. Intensity ratings and
-   Growth per kg are optional for tracking, but required inputs where the agreed
-   scoring method uses them. Do not invent measured resistance for bands. Describe
-   the band in Equipment Notes and the prescription; Weight accepts added kg only.
-5. Agree on scoring before filling the workbook. If requested, populate Scoring's
-   exercise targets, formulas and per-session summaries, and Daily's planned
-   intensity. Scoring Date/Session must match Daily Date/exact Title, not Block.
-   Use the calculation reference below only when the user chooses
-   that method; label provisional ratings as planning estimates. If scoring is
-   declined or still undecided, keep its structure and say it remains unconfigured.
-6. Save calculated formula results, verify the workbook as described below, then
-   upload it, configure the sheet mappings and select **Sync now**.
-
-The blank template retains six sheets, including A/B/C set columns,
-Cal-Intervals, Library, Scoring, Plan summary and Plan recap. These labels
-and calculation slots are structure, not prescribed exercises. Training data and
-all cell formulas/cached results are empty; layout defaults remain editable.
-Enter dates and prescriptions directly. Build only the calculations agreed with
-the user. The later formula examples describe the filled example, not formulas
-already present in this template. The ODS template has the same full six-sheet
-layout. See [Tracking.md](Tracking.md) for alternative tracking layouts when a
-user requests a redesign.
+Both XLSX templates retain six sheets, linked input slots and a curated Library.
+Keep the section labels, headers, native tables and formulas. Leave unused data
+cells blank. ODS downloads retain their previous layout and calculation method.
 
 ## Optional sections and sheets
 
@@ -159,7 +131,9 @@ volume; week 12 records tests. Added Weight fields start blank.
 
 Daily's A/B plan text references that week's blocks in **Strategy!H:I**.
 Edit those blocks to change the shared exercise text. Warm-up and rest instructions
-remain in Daily. These text links do not change set inputs or Scoring targets.
+remain in Daily. In the preferred route, prepare the workbook again after changing
+these prescriptions. Standalone files update Scoring targets directly; recorded
+set inputs remain unchanged.
 
 ## Example workbook color key
 
@@ -175,8 +149,7 @@ across the sheet. Colors are cues, not access restrictions.
 In **Daily**, actual minutes, Session done, exercise-group entries, Cal-Intervals, Notes,
 Notes topic, and effort inputs are editable. Dates, plans, titles and planned minutes stay
 neutral. In **Recurring**, start/end times, activity, recorded-by and notes are
-green; the calculated Minutes column stays neutral. Strategy's `max_sets` and
-`max_reps` cells and all headings stay neutral.
+green; the calculated Minutes column and all headings stay neutral.
 
 ## Keep the workbook contract
 
@@ -205,7 +178,7 @@ Leave unused section data empty; remove structure only at the user’s request:
 
 | Section | Headers |
 | --- | --- |
-| Plan | `schema_version`, `plan_id`, `plan_name`, `timezone`, `start_date`, `max_sets`, `max_reps` |
+| Plan | `schema_version`, `plan_id`, `plan_name`, `timezone`, `start_date`, `hr_zone_boundaries` |
 | Goals | `goal_id`, `title`, `benchmark`, `baseline`, `test`, `category`, `garmin_types` |
 | Parts | `part_id`, `name`, `title`, `prescription`, `goal_ids` |
 | Week plans | `Week`, `Start`, `Phase`, `Focus`, `Targets`, `Advance when`, `Minutes`, `A`, `B`, `T1`, `T2` |
@@ -224,10 +197,6 @@ for example `120 140 160 180`. A cutoff starts the next zone: below 120 is zone 
 the zone from each workout's average heart rate. This does not recover time spent
 in each zone. Available recorded zone times take priority; leave the field blank
 to show only recorded zones.
-
-The example's `max_sets` and `max_reps` cells describe its example layout only.
-They do not impose an exercise count, require A/B/C/Cal-Intervals, or limit set counts.
-Changing these cells does not automatically resize the workbook.
 
 **Goals:** use `milestone` for skills to achieve or `maintenance` for abilities to
 maintain. Baselines and results must reflect actual information; do not invent
@@ -394,139 +363,75 @@ sections against accidental edits; change plans in the workbook instead.
 
 ## Scoring and Library
 
-[Training charts](Using-Sports.md#training-charts) explains how these values are displayed.
+The recommended XLSX files are prepared with the catalogue website or CLI.
+It reads the Daily plan, resolves exact Library IDs and fills Scoring. After
+changing exercises, sets or targets, prepare that workbook again. Results,
+signed weights and Library coefficients still recalculate in the spreadsheet.
 
-The example includes a **Scoring** formula sheet. Keep the plugin's three import
-mappings on Strategy, Daily, and Recurring. The filled example uses one Scoring
-table for exercise targets, results, intensity and performance. Scoring is read
-automatically alongside Daily; keep its tab name.
+The Standalone files read plan changes inside the spreadsheet. They use the
+same Library and scoring rules as the CLI example. Their current layout supports
+48 sessions, slots A–E with up to five sets each, and one four-station workout.
+Keep the reserved Scoring rows in order. Collapsed columns on the same exercise
+row contain the reading steps; leave these formulas intact. Recalculate and save
+before syncing. The CLI is the reference when the two routes disagree.
 
-**Scoring session key:** Date and Session must match a dated Daily row’s Date
-and exact **Title**. Session is not the Block/Parts ID or Session ID. Repeat that
-date/title for its exercise rows; place the P:S summary on only the first row of
-each session. Different sessions on the same date need distinct titles for this
-summary lookup. Daily Planned intensity must link to its Scoring summary value.
+Each date has six fixed calculation slots (A–E and the fixed workout), followed
+by one blank spacer row. Unused slots stay empty.
 
-Result links to explicit Done and result fields in Daily. Exercise performance
-is result / target × 100. The first row of each session contains its planned
-intensity, median Performance, Scored metrics and Planned metrics. Coverage
-makes partial results visible. Cal-Intervals occupies one row per session, scoring
-completed rounds and using its shared Library definition for intensity.
+Scoring has exercise calculations in **A:Q** and a separate session summary in
+**S:X**, one row per session. **C** contains the exact exercise ID; **D:G** contain
+unit, sets, amount and total target. **H:I** show result and exercise performance.
+**J:O** contain difficulty, kg, weight factor, loaded intensity, set weight and
+contribution. The session summary supplies planned intensity, median performance
+and scored/planned metric counts. Daily links to that summary. Session dates and
+titles stay linked to Daily.
 
-The example calculates **Planned intensity** from exercise assumptions and planned
-volume, rounded to one decimal on a **0–10** scale (0 means no planned demand,
-10 means highest planned demand). Optionally enter **Effort rating** (1–5)
-afterward to record how hard it felt, or leave it blank. Neither rating affects
-the performance calculation. No duration × RPE score is required or inferred.
-When extending the workout layout, update Scoring's actual-cell references,
-explicit targets, and the Daily median/count ranges for that session.
-Recalculate and save the workbook before syncing.
+Exercise performance is result ÷ target × 100, rounded to one decimal. A result
+counts only after Session done is selected and at least one result is recorded.
+An entered zero counts; an empty result stays unrecorded. Effort rating is a
+separate optional report of how training felt.
 
 ### Exercise library and added load
 
-**Library** holds the reference data. Keep this tab name: it is imported
-automatically alongside Strategy or Daily.
+Library includes the example's curated catalogue selection. It is not the whole
+catalogue. The main table uses **A:H**: exercise, unit, exact ID, force, numerical
+difficulty, weight factor, primary muscles and secondary muscles. Keep IDs stable
+when translating names. Unknown or ambiguous references need correction; they
+are never guessed. Custom exercises can use unique local IDs.
 
-Preserve section labels and header rows; write entries underneath them. In the
-unchanged XLSX layout, Equipment is the section label at **A60**, headers are
-**A61:D61**, and the first equipment entry belongs in **A62:D62**.
-For resistance bands, leave Min kg and Max kg blank unless you have a meaningful
-measured range. Describe the band/resistance in Notes and name it in the workout
-prescription. Weight is for added kilograms; bands do not require a weight value.
-Base intensity and Growth per kg may stay blank when you are not using scoring.
+Fixed workouts are at **L1:S3**, stations at **L6:T11**, equipment at **L14:P16**
+and resources at **V1:Y3**. The example uses **workout_fixed_1** for Cal-Intervals.
+Keep that ID when replacing its four station definitions. In a plan, the ID can
+be used directly: `workout_fixed_1: 5 rounds`.
 
-| Table | Headers |
-| --- | --- |
-| Exercise arsenal | `Group`, `Exercise`, `Unit`, `Base intensity (0–10)`, `Growth per kg`, `Exercise ID` |
-| Equipment | `Equipment`, `Min kg`, `Max kg`, `Notes` |
-
-The XLSX arsenal occupies **Library!A2:F58**. Units are in **C**, base intensity in
-**D**, and growth per kg in **E**. Growth is an editable relative multiplier:
-4% means each added kg increases the exercise rating by 4% of its base rating.
-The seeded rates are planning estimates, not measured physiological effects.
-Pulling and muscle-up exercises start at 4%/kg; upright band transition drills
-and pistol variations at 3%/kg; push-ups, squats and dips at 2%/kg.
-Pike push-ups, handstands/HSPU, low-bar drills, inverted work and mobility
-leave this field blank. A blank rate leaves the base intensity unchanged.
-Rates do not prescribe vest use: only Daily Weight entries add planned weight.
-Weighted and unweighted work share the same exercise entry; there are no separate
-vest variants. The Cal-Intervals definition supplies its own work seconds.
-
-**Exercise arsenal:** one exercise per row, unique across the arsenal. Repeat the
-group on each row, or leave Group blank to inherit the preceding group. Start
-with a nonempty group. **Never put a comma or colon in an exercise name.** These
-characters separate items and prescriptions in the example's block text.
-Use `High pull (chest-to-bar intent)`, not `High pull, chest-to-bar`.
-Keep dosage outside the arsenal name: write `Pike push-up` here and
-`Pike push-up: 3 x 5` in the weekly block. Commas are allowed between exercises
-in block prescriptions, and are required as separators in `goal_ids`.
-The arsenal is imported as reference information; it does not automatically
-rewrite or validate the free-text prescriptions. Update matching text yourself.
-The legacy `Exercises` table is not supported.
-
-**Exercise ID:** give each exercise a unique, language-independent ID in column F, such as `pull_up`. Keep it when renaming or translating an exercise; variants need distinct IDs. Sports resolves exercise names through this library. Missing or ambiguous matches are omitted from goal trends. The blank template contains no invented exercise data or results.
+Difficulty and weight factor are editable planning assumptions. They are not
+measurements of physiological demand. Units and per-side conventions come from
+Library. Do not assign numerical metadata to an exercise just to remove an
+unknown marker.
 
 ### Exercise weights
 
-Each Daily section (**A**, **B**, **C**, or a custom exercise group) can have a
-**Weight** subcolumn after its set fields. Enter kilograms, or leave it blank.
-The value applies to every set in that section; zero explicitly means bodyweight.
-There is no separate Loads sheet. Keep **Weight** beneath its group heading so
-Sports can associate it with the matching exercise in Plan.
-
-The example has no preset added loads. Cal-Intervals remains unweighted.
-Enter the weight you actually use before
-selecting **Session done**. Until completion, kg appears only as planned weight;
-a completed section records the entered weight alongside its set results.
-
-Scoring reads Weight directly from Daily: **M, S, Y, AE, AK** for groups A–E
-in the filled example. Library supplies exercise ratings and growth per kg.
+Use the Weight cell beside each slot's sets: positive kg for added load,
+negative kg for estimated assistance and zero for explicitly unassisted work.
+Leave unknown load blank. Notes can describe a band or other assistance. Blank
+load does not create an actual zero-weight record; planned scoring can use the
+unweighted baseline. Cal-Intervals remains unweighted.
 
 ### Duration units
 
-Use the same visible unit for each target and result. Handstand walking uses metres;
-timed practice uses seconds or minutes. See [Duration and load conventions](Tracking.md#duration-and-load-conventions)
-for numeric and clock-style inputs.
+Enter numeric results in the Library unit: repetitions, seconds, metres or
+rounds. For example, enter `120` for two minutes when the Library unit is seconds.
+Use one plan line per exercise, such as `A) Pull-up: 4 x 6`. Variable targets can
+use `A) Pull-up: 8/6/4`. A fixed workout uses its own line without a slot letter.
+Contradictory unit suffixes and unsupported plan lines must be corrected.
 
 ### Load-adjusted intensity formula
 
-```text
-loaded_intensity_i = MIN(10, base_intensity_i × (1 + planned_kg_i × growth_per_kg_i))
-set_weight_i = prescribed_sets_i
-circuit_set_weight = rounds × station_count
-circuit_intensity = SUM(station_intensity × work_seconds) / SUM(work_seconds)
-session_intensity = ROUND(SUM(loaded_intensity_i × set_weight_i)
-                          / SUM(set_weight_i), 1)
-```
-
-For example, a base rating of 5 at 2%/kg becomes **5.6 at 6 kg**. With Weight left blank,
-planned kg is 0 and the base rating is unchanged. Ratings are capped at 10 before
-averaging. The filled example weights ratings by prescribed sets. Reps, metres,
-and seconds remain separate targets; none is converted into another unit.
-
-In the Scoring table, **C:F** holds exercise, unit, sets and amount per set;
-**G:I** holds target, result and exercise performance; **J:M** holds base intensity,
-planned kg, growth and loaded intensity. **N:O** holds set weight and contribution.
-**P:S** contains the session summary on its first row. For example:
-
-```excel
-=MIN(10,J5*(1+K5*L5))
-```
-
-**Scoring!P3** combines its session rows; **Daily!AO3** links to that result:
-
-```excel
-=IF(COUNT(O3:O7)<>COUNT(N3:N7),"",ROUND(SUM(O3:O7)/SUM(N3:N7),1))
-```
-
-Changing plan prose does not rewrite Scoring’s sets or amounts. Update them and
-the performance targets together. **Library!A65:F70** defines Cal-Intervals once:
-four exercises, each with editable work and rest seconds. The initial timing is
-30 seconds work + 20 seconds rest. Station intensity is weighted by its share of
-work time; planned rounds multiply the number of station sets. Rest is excluded.
-Missing or duplicate exercise matches and invalid inputs
-leave intensity unavailable. Rep/time performance and felt effort remain
-separate; added kg is shown as its own comparison metric, not added to reps.
+Added load multiplies the base difficulty by `1 + kg × factor`. Assistance
+divides it by `1 + ABS(kg) × factor`. Each result is capped at 10. Session
+intensity is the set-weighted mean, rounded to one decimal. Workout rounds
+multiply the station count; station intensity is weighted by work time, excluding
+rest. Missing scoring metadata leaves the score unavailable.
 
 ### End-of-plan recap
 
@@ -545,12 +450,8 @@ a popup automatically.
 
 ## ODS imports
 
-ODS uses the same sheet mappings and training layouts as XLSX. In LibreOffice
-Calc, save a copy as `.ods`, recalculate and save, then update the plugin’s cloud
-workbook link. Sports imports saved cell values, including formula results; it
-does not evaluate formulas. Verify calculated intensity and Done values after
-conversion. Choose **Download XLSX** or **Download ODS** in settings. Both start next Monday.
-Both starting points use a manual TRUE/FALSE **Session done** dropdown. In the
-filled example, Notes topics, Weight fields, Library, Scoring and Cal-Intervals use the
-same structure in both formats. Both blank templates keep all six sheets and
-their tables, formatting and controls, with training data and cell formulas cleared.
+ODS retains the previous downloadable layout and calculation method. The new
+CLI and standalone variants are provided as XLSX. Sports imports saved values
+from either format; it does not evaluate formulas. If you convert an XLSX to ODS
+in LibreOffice, recalculate and verify the calculated scores before importing it.
+The existing ODS downloads still start next Monday.

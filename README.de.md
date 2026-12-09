@@ -77,8 +77,8 @@ spätere Änderungen nutzen dieselben Felder.
 1. Öffne **Einstellungen → Sports → Quellen → Arbeitsmappe → Einrichtung → Anleitung öffnen**. Lies
    [Arbeitsmappe.md](de/Arbeitsmappe.md), bevor du eine Datei anpasst; **Anleitung öffnen** zeigt sie auf
    [sports.trainvent.com/de/docs](https://sports.trainvent.com/de/docs/), **Herunterladen** speichert sie als Datei.
-2. Wähle unter **Einrichtung** die **Leere Vorlage**, um deinen eigenen Plan zu bauen, oder die **Beispiel-Arbeitsmappe**, um
-   von einem ausgefüllten Plan zu lernen. Beide gibt es als **XLSX herunterladen** und **ODS herunterladen**.
+2. Wähle unter **Einrichtung → Sprache und Berechnungsgrad** die Sprache und Berechnungsart.
+   Lade dann die **Leere Vorlage** oder die **Beispiel-Arbeitsmappe** als XLSX herunter.
 3. Fülle die Datei mithilfe der Anleitung aus oder passe sie an deine Ziele, deine verfügbare Zeit, deine Ausrüstung
    und deine Sportarten an. Das kannst du selbst tun oder Datei und Anleitung
    deinem Chatbot geben. Lass künftige Ergebnisse leer.
@@ -125,16 +125,23 @@ Die Anleitungen stehen auch auf [sports.trainvent.com/de/docs](https://sports.tr
 Arbeitsmappen-Anleitung in den Einstellungen oder jede Anleitung über die Befehlspalette. Anleitungsnotizen aus früheren
 Versionen bleiben als deine eigenen Notizen im Vault; Sports aktualisiert sie nicht mehr.
 
-| Ausgangspunkt | XLSX | ODS |
-| --- | --- | --- |
-| Leere Vorlage | [Training-Vorlage.xlsx](templates/Training-Vorlage.xlsx) | [Training-Vorlage.ods](templates/Training-Vorlage.ods) |
-| Ausgefülltes Beispiel | [Training-Beispiel.xlsx](templates/Training-Beispiel.xlsx) | [Training-Beispiel.ods](templates/Training-Beispiel.ods) |
+| Ausgangspunkt | XLSX |
+| --- | --- |
+| Vorlage für Webseite/CLI — empfohlen | [Training-Vorlage.xlsx](templates/Training-Vorlage.xlsx) |
+| Fertiges CLI-Beispiel | [Training-Beispiel.xlsx](templates/Training-Beispiel.xlsx) |
+| Vorlage mit direkter Berechnung in der Tabelle | [Training-Vorlage-Direkt.xlsx](templates/Training-Vorlage-Direkt.xlsx) |
+| Derselbe Beispielplan mit direkter Berechnung | [Training-Beispiel-Direkt.xlsx](templates/Training-Beispiel-Direkt.xlsx) |
 
-Beide leeren Formate behalten alle sechs Blätter, Tabellen und Formatierungen; Trainingsdaten
-und Zellformeln sind geleert. Das ausgefüllte Beispiel enthält einen 12-Wochen-Plan für Calisthenics
-und Bewegung, fünf Übungsgruppen, Cal-Intervals und satzbasierte Intensitätsberechnungen. Die deutschen XLSX-Dateien
-verwenden deutsche Blattnamen, Abschnittstitel, Spaltenüberschriften und Auswahlwerte. Sports erkennt auch die englischen Entsprechungen.
-Passe das Beispiel vor dem Training an deine Bedürfnisse an.
+Beide Wege nutzen dieselbe Bibliothek und dieselben Bewertungsregeln. Bereite die
+empfohlene Mappe nach Änderungen am Übungsplan erneut vor. Die Direkt-Variante
+übernimmt Planänderungen in der Tabelle und unterstützt 48 Einheiten, fünf
+Übungsplätze mit je fünf Sätzen und ein festes Workout. Einheiten kommen aus der
+Bibliothek. Beide Vorlagen haben leere Trainingseingaben und die Katalogauswahl
+des Beispiels. Die Beispiele enthalten einen 12-Wochen-Plan mit leeren
+Ergebnisfeldern. Vor dem Synchronisieren neu berechnen und speichern.
+
+Die bisherige [ODS-Vorlage](templates/Training-Vorlage.ods) und das
+[ODS-Beispiel](templates/Training-Beispiel.ods) behalten ihr bisheriges Layout.
 
 ## Optionale Verbindungen
 

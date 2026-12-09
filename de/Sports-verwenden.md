@@ -5,7 +5,7 @@ in die Arbeitsmappe ein und schreibe eigene Kommentare außerhalb der erstellten
 
 Das Dashboard zeigt Montag bis Sonntag. Mit den Pfeilen wechselst du wochenweise,
 **Heute** springt zurück zu heute, und ein Tag in der Leiste zeigt seine Einheiten.
-**Diese Woche**, **Statistik**, **Protokoll** und **Pläne**
+**Diese Woche**, **Überblick**, **Protokoll** und **Pläne**
 öffnen die Wochennotiz, die Trends, das Trainingsprotokoll und die Pläne. Das Zahnrad öffnet die Sports-Einstellungen.
 Abschließen, Wiederherstellen und die Anleitungen erreichst du über die Befehlspalette.
 
@@ -33,7 +33,9 @@ Sports speichert seine Sprache pro Vault. Ein Sprachwechsel in Obsidian benennt 
 
 ## Deine Notizen
 
-Nutze die Einbettung auf deiner Startseite oder das Dashboard für aktuelle Fortschritte und anstehendes Training, das Protokoll für vergangene Trainingstage und die Statistik für Trends. Pläne und Strategie liegen unter Struktur. Die Statistik verlinkt über ihre Eigenschaft **related** auf die Diagramme aus Tabelle und Armbanduhr.
+Nutze die Einbettung auf deiner Startseite oder das Dashboard für aktuelle Fortschritte und anstehendes Training, das Protokoll für vergangene Trainingstage und die Auswertung für Trends. Die vier Auswertungsnotizen teilen sich Navigation und Zeitraumwahl. **Trainingsplan** verwendet das Startdatum aus Strategie bis heute, einschließlich der Uhrenaktivitäten in diesem Zeitraum. Synchronisiere die Arbeitsmappe nach einer Änderung des Startdatums. Pläne und Strategie liegen unter Struktur.
+
+Trainingskacheln aus der Arbeitsmappe zeigen Trainingsblock und Status in einer kompakten Zeile. Öffne **Übungen**, **Ergebnisse** oder **Context**; dabei schließen sich die anderen Bereiche. Ergebnisse enthält weiterhin das Plan-/Ergebnisdiagramm, Context die verknüpften Routinen und Einheitsnotizen. Das Dashboard und beide Startseiten-Widgets verwenden dieselbe Darstellung.
 
 Der Standard-Notizordner ist `Sports/`. Dateien entstehen, sobald ihre Quelldaten vorliegen. Ordner- und Notiznamen folgen der Sprache von Obsidian. Wechselst du die Sprache, verschiebt Sports Notizen an ihrem Standardort an den neuen Standardort. Notizen, die du selbst verschoben hast, bleiben, wo sie sind.
 
@@ -42,15 +44,15 @@ Nachdem du über eine Woche nachgedacht hast, hake **reviewed** in den Eigenscha
 | Pfad | Inhalt |
 | --- | --- |
 | `Struktur/Sports.base` (vorhandene Übersicht) | Sortierbare Ansichten für Wochen und Routinen über Notizeigenschaften |
-| `Auswertung/Aktivität.md` | Tägliche Heatmap der erfassten Trainingsminuten |
-| `Auswertung/Statistik.md` | Summen je Quelle und Trainingstrends |
+| `Auswertung/Heatmap.md` | Kalender und tägliche Sportlinien mit Details zum gewählten Tag |
+| `Auswertung/Überblick.md` | Gemeinsamer Wochenumfang und Sportanteile |
 | `Journal/Wochen/JJJJ-MM-TT.md` | Wichtigste Notiz für Wochenplanung, Ergebnisse und Rückblick |
 | `Struktur/Pläne.md` | Ziele, wöchentliche Steigerung und anstehende Einheiten |
 | `Struktur/Strategie.md` | Programmaufbau und wiederkehrender Zeitplan |
 | `Protokoll.md` | Trainingseinträge: Wähle das Datum für die Tagesnotiz oder den Trainingsnamen für die Routine |
 | `Journal/Tage/JJJJ-MM-TT.md` | Details der Einheiten, Sätze, Aufzeichnungen und eigene Reflexion |
-| `Auswertung/Tabelle.md` | Trends für geplante Intensität, Leistung und gefühlte Anstrengung |
-| `Auswertung/Armbanduhr.md` | Uhr-Umfang sowie Lauf- und Schwimmdiagramme |
+| `Auswertung/Kraft.md` | Fortschrittskarten für Zug, Drücken und Statisch; Kraftumfang und Vorgabenvergleich |
+| `Auswertung/Ausdauer.md` | Erfasster Ausdauerumfang sowie Lauf- und Schwimmpace |
 | `Ziele/<goal_id>.md` | Zielwerte, zugeordnete Ergebnisse, passende Aktivitäten und Rückblicke |
 | `Routinen/` | Erklärungen, Übungen und Steigerungen je Routine; verlinkt aus Plänen und Protokoll |
 
@@ -64,16 +66,18 @@ Das importierte Training verwaltet Sports. Schreibe eigene Beobachtungen in die 
 
 Du kannst verwaltete Notizen innerhalb des Vaults umbenennen oder verschieben. Lösche eine optionale erstellte Notiz, damit sie nicht mehr aktualisiert wird; **Einstellungen → Sports → Erweitert → Fehlende Notizen neu erstellen** stellt gelöschte Seiten wieder her. Routinen erscheinen nur, wenn sie in deinem Plan oder im importierten Training vorkommen. Ältere Notizen bleiben mit deinem Text erhalten, wenn ihre Routine den Plan verlässt.
 
-Übersicht, Kalender, der Routinen-Index und der separate Tagesindex werden nicht mehr erstellt. Eine unveränderte Übersicht ohne eigenen Text wird entfernt; angepasste Kopien werden archiviert. Andere vorhandene Kopien bleiben in `Archive/Previous pages/` erhalten, einschließlich deines Textes. Strategie und die ausführlichen Diagrammseiten bleiben verfügbar.
+Die frühere Übersicht im Wurzelordner, der Kalender, der Routinen-Index und der separate Tagesindex werden nicht mehr erstellt. Die aktuelle Übersichtsseite ist `Auswertung/Überblick.md`. Eine unveränderte Übersicht ohne eigenen Text wird entfernt; angepasste Kopien werden archiviert. Andere vorhandene Kopien bleiben in `Archive/Previous pages/` erhalten, einschließlich deines Textes. Strategie und die ausführlichen Diagrammseiten bleiben verfügbar.
 
 ## Eigenschaften und Tags
 
-Das Dashboard und die Einbettung auf deiner Startseite dienen der Navigation. Statistik und Anleitungen verweisen über die Eigenschaft **related** auf zugehörige Notizen; die Pläne verlinken Routinen und datierte Einheiten. Links stehen dort, wo sie eine Beziehung beschreiben: Ziel-Links in den Eigenschaften
+Beim Laden klappt Sports den normalen Eigenschaftenbereich einmal in Sports-Notizen ein, die mit dem Arbeitsbereich wiederhergestellt werden. Du kannst ihn wie gewohnt öffnen; spätere Entscheidungen bleiben für die Sitzung unberührt.
+
+Das Dashboard und die Einbettung auf deiner Startseite dienen der Navigation. Überblick und Anleitungen verweisen über die Eigenschaft **related** auf zugehörige Notizen; die Pläne verlinken Routinen und datierte Einheiten. Links stehen dort, wo sie eine Beziehung beschreiben: Ziel-Links in den Eigenschaften
 der Routinen, ein Link zur Wochennotiz an jedem Tag und datierte Links in Protokoll und Plänen.
 
 | Notiz | Verwaltete Eigenschaften | Quelle |
 | --- | --- | --- |
-| `Auswertung/Statistik.md` | `related` (Links zu Tabelle und Armbanduhr) | Ausführliche Diagrammseiten |
+| `Auswertung/Überblick.md` | `related` (Links zu Kraft, Ausdauer und Heatmap) | Ausführliche Diagrammseiten |
 | `Ziele/<goal_id>.md` | `goal_id`, `category`, `garmin_types` | Tabelle Goals und aufgelöste Quellenzuordnung |
 | `Routinen/<Name>.md` | `targets` (Liste von Ziel-Links) | Beziehungen zwischen Teilen und Zielen; Lauf- und Schwimmziele |
 | `Journal/Tage/JJJJ-MM-TT.md` | `date`, `week` (Link zur Wochennotiz) | Datum des Eintrags und seine Woche ab Montag |
@@ -106,7 +110,7 @@ Andere eigene Eigenschaften bleiben erhalten. Eigenschaftsnamen und Tags bleiben
 | `sports/planning` | Pläne, Strategie, Routinen, Wochen |
 | `sports/goals` | Pläne, Ziele, Routinen |
 | `sports/training` | Protokoll, Tage, Wochen |
-| `sports/analytics` | Statistik, Tabelle, Armbanduhr |
+| `sports/analytics` | Überblick, Heatmap, Kraft, Ausdauer |
 | `sports/guide` | Alle vier Anleitungen |
 | `sports/running`, `sports/swimming` | Passende Routinen und Ziele mit diesen aufgelösten Garmin-Typen |
 
@@ -127,7 +131,7 @@ eine Base werden bei der Synchronisierung trotzdem ersetzt. Ändere diese Werte 
 
 ### Training in eine andere Notiz einbetten
 
-Das vollständige Widget zeigt heute, anstehende Einheiten und Links zu **Diese Woche**, **Statistik** und **Protokoll**:
+Das vollständige Widget zeigt heute, anstehende Einheiten und Links zu **Diese Woche**, **Überblick** und **Protokoll**:
 
 ````markdown
 ```sports-dashboard
@@ -155,41 +159,52 @@ Wiederholungen und Runden teilen sich eine Zählachse; Zeit wird als min:ss ange
 Die Reihenfolge der Übungen bleibt in jedem Diagramm erhalten; Höhen verschiedener Einheiten sind nicht vergleichbar. Zeilenbasierte Erfassung verwendet die eingestellte Zusammenfassung
 (standardmäßig die Summe); einzelne Satzwerte bleiben verfügbar. Teilsummen sind gekennzeichnet.
 
-**Statistik** zeigt Wochenminuten als gestapelte Balken aus Arbeitsmappe und Uhr,
-den Minutenanteil je Sport als Ring und die gefühlte Anstrengung mit verfügbaren
-HF-Zonen. A/B/T/X zählen gemeinsam als Kraft und Technik. Eindeutig doppelte
-Aufzeichnungen werden für die Minutensummen ausgeschlossen; mehrdeutige bleiben getrennt.
-**Aktivität** ist eine eigene Notiz mit täglicher Heatmap und einer Skala von 0 bis
-90+ Minuten. Ein leeres Feld bedeutet keine erfassten Minuten, nicht bestätigte Ruhe.
-Zielseiten zeigen vergleichbare erledigte Übungsergebnisse über die Übungs-ID aus
-der Bibliothek. Wähle Messgrößen und Zusatzlasten getrennt; fehlende oder mehrdeutige
-Übungen werden nicht als Fortschritt ausgegeben.
-**Auswertung/Armbanduhr** zeigt aufgezeichneten Umfang, Lauf- und Schwimmpace, Herzfrequenz
-und vorhandene Zonendaten. Uhr-Aufzeichnungen erledigen nie manuelle Einheiten.
+**Überblick** kombiniert erfasste Minuten aus Arbeitsmappe und nicht eindeutig
+zugeordneten Uhr-Aufzeichnungen in Wochenbalken nach Sport und einem Anteilsring.
+A/B/T/X zählen als Kraft und Technik. Eine Uhr-Aufzeichnung wird nur dann aus den
+zusätzlichen Minuten entfernt, wenn je ein Eintrag mit positiver Dauer anhand von
+Datum und erkannter Sportart eindeutig zusammenpasst. Mehrdeutige Zuordnungen
+bleiben getrennt. Quellen und Anstrengungs-/HF-Vergleiche sind eingeklappt verfügbar.
 
-Das Blatt Bewertung im Beispiel liefert geplante Intensität (0–10), Leistung (%)
-und Abdeckung der Messgrößen. Die optionale Spalte Anstrengung (1–5) hält fest, wie anstrengend sich das Training angefühlt hat.
-Die Berechnungsgrundlagen findest du unter [Bewertung und Übungsbibliothek](Arbeitsmappe.md#bewertung-und-übungsbibliothek).
+**Heatmap** verbindet den Tageskalender mit Sportlinien und den Einheiten des
+gewählten Tages. Leere Felder bedeuten keine erfassten Minuten, nicht bestätigte Ruhe.
 
-Die Tabelle zeigt drei Zeitreihen, alle mit dem Datum auf der waagrechten Achse:
+**Kraft** beginnt mit Karten für Zug, Drücken und Statisch. Die Katalogreferenz in
+der Bibliothek liefert die Zuordnung; lokale Übungen benötigen eine explizite
+Kraftrichtung. Unbekannte Zuordnungen sowie Dehn- und Ausdauerübungen aus dem
+Katalog liefern keine Kraftnachweise. Muskelangaben bleiben für eine spätere
+Aufteilung nach Körperregion erhalten.
 
-1. Leistung × Intensität und geplante Intensität auf einer gemeinsamen Skala.
-   Angezeigte Leistung = Intensität der Einheit × tatsächliche Leistung / 100. Bei
-   100 % liegen die Linien übereinander; bei 80 % liegt der Leistungspunkt 20 % tiefer. Werte
-   über 100 % können über 10 hinausgehen; die Darstellung wächst mit, ohne abzuschneiden.
-2. Gefühlte Anstrengung (linke Achse 0–5, erfasste Bewertungen 1–5) und Intensität (rechte Achse 0–10).
-3. Nur die tatsächliche Tagesleistung auf einer festen Skala von 0–200 %: 0 % unten,
-   100 % in der Mitte und 200 % oben. Eine Reihe für erwartete Leistung gibt es nicht.
-   Werte über 200 % werden oben markiert; die tatsächlichen Werte stehen in der
-   Punktbeschriftung. Ohne Ergebnisse bleiben die Achsen ohne Datenpunkte sichtbar.
+Verglichen wird der beste erledigte Wiederholungssatz (bei Statisch die Haltezeit) je Trainingstag bei gleicher
+Übungsvariante, Einheit und erfasstem Zusatzgewicht. Fehlendes Gewicht unterscheidet
+sich von null. Der Median der letzten drei vergleichbaren Tage wird mit den drei
+vorherigen verglichen; bei nur vier oder fünf Datenpunkten werden zwei mit zwei
+verglichen. Die Toleranz von 5 % ist eine Darstellungsregel, keine wissenschaftlich
+bestätigte Schwelle für körperlichen Kraftverlust. Widersprüchliche Übungstrends
+bleiben Gemischt. Geänderte oder uneindeutige Gewichte, über 28 Tage alte Ergebnisse
+und zu wenige Beobachtungen lassen den Schluss offen. Weniger vorgegebene
+Wiederholungen bedeuten nicht automatisch Kraftverlust. Aufgeklappt zeigen die Karten
+Werte, Anzahl der Tage, erfasstes Gewicht und den Link zur letzten Tagesnotiz.
 
-Die Leistung wird je Einheit skaliert, bevor der Tagesmedian gebildet wird. Die anderen Reihen
-verwenden den Median der vorhandenen Werte je Tag. Die Intensität
-kann erscheinen, bevor Leistung oder Anstrengung erfasst sind. Fehlende Werte sind keine
-erfassten Nullen. Abdeckung und gefühlte Anstrengung je Einheit stehen in den Tagesnotizen, die du über das Protokoll erreichst.
-Die getrennten Achsen vergleichen Trends verschiedener Einheiten, keine gleichen Werte.
-Eine Bewertung misst, wie gut ein Ziel erreicht wurde, nicht die absolute Trainingsqualität. Schreibe
-Kommentare außerhalb der geschützten erstellten Abschnitte.
+Garmin-Cal-Intervals zählen auch mit dem importierten Typ HIIT/Cardio zum
+Kraftumfang. Minuten und Herzfrequenz allein liefern keinen wiederholungsbasierten
+Kraftfortschritt. Übungsschwierigkeiten werden nicht in erfundene Kraftwerte umgerechnet.
+
+Der eingeklappte **Vergleich mit der Vorgabe** verwendet Arbeitsmappenwerte. Bei
+100 % entspricht der bewertete Übungsumfang der Vorgabe; fehlende Ergebnisse werden
+ausgelassen. Einheits- und Tageswerte sind Medianwerte, keine Prozente der
+persönlichen Zielerreichung. Das skalierte Vergleichsdiagramm zeigt Leistung ×
+geplante Intensität / 100; bei 100 % stimmen die Linien überein. Gefühlte Anstrengung
+hat eine eigene Skala von 1–5, geplante Intensität von 0–10. Der rohe Vergleich nutzt
+eine Achse von 0–200 %; höhere Werte bleiben in der Punktbeschriftung. Zielseiten
+trennen Übungsmessungen nach ID, Einheit und Gewicht. Fehlende oder mehrdeutige
+Übungszuordnungen werden ausgelassen.
+
+**Ausdauer** zeigt passende erfasste Ausdauereinheiten sowie Lauf- und Schwimmpace
+mit HF-Trends. Schnelleres Tempo liegt auf der Pace-Achse höher; HF-Zonen haben eine
+eigene Achse. Linien verbinden vorhandene Messwerte. Uhr-Aufzeichnungen erledigen
+keine manuellen Arbeitsmappeneinheiten. Berechnungsgrundlagen stehen unter
+[Bewertung und Übungsbibliothek](Arbeitsmappe.md#bewertung-und-übungsbibliothek).
 
 Diagramme werden lokal in der Leseansicht oder in Live Preview gezeichnet, solange Sports aktiviert ist.
 Der Quellmodus zeigt lesbare Codeblöcke; ein externer Diagrammdienst wird nicht verwendet.
@@ -239,7 +254,6 @@ Genaue Ziel-IDs aus Strategie funktionieren in der Beschreibung auch ohne Bezeic
 ### Kompakte Sportseiten
 
 Routinen- und Zielseiten verwenden kompakte Tabellen. **Wiederkehrender Zeitplan** führt jede Kalenderserie einmal mit Wochentagen, Uhrzeit und Wiederholung auf. Die datierten Tabellen enthalten einmalige Termine, verschobene Vorkommen und aufgezeichnete Einheiten; eine verknüpfte Garmin-Aufzeichnung bleibt in der Zeile ihres geplanten Termins. Nicht aufgezeichnete Vorkommen einer Serie werden nicht als eigene Zeilen wiederholt. Wochen- und Tagesnotizen behalten ihre Workout-Kacheln.
-
 
 ## Garmin-Aktivitäten synchronisieren
 

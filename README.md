@@ -77,8 +77,8 @@ use the same controls.
 1. Open **Settings → Sports → Sources → Workbook → Setup → Open guide**. Read
    [Workbook.md](Workbook.md) before adapting a file; **Open guide** shows it on
    [sports.trainvent.com/docs](https://sports.trainvent.com/docs/), and **Download** saves it as a file.
-2. Under **Setup**, choose **Blank template** to build your own plan or **Example workbook** to
-   learn from a filled plan. Both offer **Download XLSX** and **Download ODS**.
+2. Under **Setup**, choose **Language and calculation mode**, then download the XLSX
+   **Blank template** to build your own plan or **Example workbook** to learn from a filled plan.
 3. Use the guide to fill or adapt the file to your goals, availability, equipment,
    and preferred activities. You can do this yourself or give the file and guide
    to your chatbot. Keep future results blank.
@@ -126,16 +126,22 @@ The guides are also on [sports.trainvent.com/docs](https://sports.trainvent.com/
 workbook guide in settings or any guide from the command palette. Guide notes from earlier versions
 stay in your vault as your own notes; Sports no longer updates them.
 
-| Starting point | XLSX | ODS |
-| --- | --- | --- |
-| Blank template | [Training-Template.xlsx](templates/Training-Template.xlsx) | [Training-Template.ods](templates/Training-Template.ods) |
-| Filled example | [Training-Example.xlsx](templates/Training-Example.xlsx) | [Training-Example.ods](templates/Training-Example.ods) |
+| Starting point | XLSX |
+| --- | --- |
+| Template for website/CLI preparation — recommended | [Training-Template.xlsx](templates/Training-Template.xlsx) |
+| Ready-made CLI example | [Training-Example.xlsx](templates/Training-Example.xlsx) |
+| Template with live spreadsheet extraction | [Training-Template-Standalone.xlsx](templates/Training-Template-Standalone.xlsx) |
+| Same example with live spreadsheet extraction | [Training-Example-Standalone.xlsx](templates/Training-Example-Standalone.xlsx) |
 
-Both blank formats retain all six sheets, tables, and formatting, with training
-data and cell formulas cleared. The filled example includes a 12-week calisthenics
-and movement plan, five exercise groups, Cal-Intervals, and set-based intensity
-calculations. Daily A/B plan text links to the weekly Strategy blocks. Both
-formats contain the same data. Adapt the example to your needs before training.
+Both routes share Library data and scoring rules. Reprepare the preferred workbook
+after changing its exercise plan. The standalone workbook updates from the plan
+inside the spreadsheet and supports 48 sessions, five exercise slots with five
+sets each, and one fixed workout. Units come from Library. Both templates have
+empty training inputs and include the example's catalogue selection; examples
+contain a 12-week plan with empty result fields. Recalculate and save before syncing.
+
+The existing [ODS template](templates/Training-Template.ods) and
+[ODS example](templates/Training-Example.ods) retain their previous layout.
 
 ## Optional connections
 

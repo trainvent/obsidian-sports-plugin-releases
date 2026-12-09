@@ -11,9 +11,9 @@ Inhalte wie Übungen, Titel, Vorgaben und Notizen schreibst du in jeder Sprache.
 
 1. Öffne die Zeile der Einheit in **Trainingstagebuch**. Ersetze nach dem Training die vorausgefüllten Satzwerte
    durch das, was du gemacht hast, und leere nicht genutzte Sätze.
-2. Trage die tatsächlichen Minuten und eventuelle Notizen ein. Hast du mit Zusatzgewicht trainiert, ändere
-   **Gewicht** des Abschnitts auf die tatsächlich verwendeten Kilogramm; leer bedeutet keine
-   Gewichtsangabe, null bedeutet ausdrücklich Körpergewicht.
+2. Trage tatsächliche Minuten und Notizen ein. Unter **Gewicht** stehen positive kg für Zusatzlast,
+   null für Körpergewicht ohne Unterstützung, negative kg für Unterstützung oder leer für unbekannte kg.
+   Optionale Angaben zur Unterstützung gehören in Notizen.
 3. Wähle WAHR unter **Einheit erledigt**. FALSCH oder leer lässt die Satzeingaben
    unerfasst. Positive Runden bei Cal-Intervals werden mit Einheit erledigt erfasst;
    null oder leer bedeutet, dass der Zirkel nicht gemacht wurde.
@@ -96,8 +96,6 @@ Circuit: 4 Runden
 Gruppennamen, Übungsnamen, Einheiten und Satzzahlen sind frei wählbar. Für Zeiten erkennt Sports `s`, `Sek.`, `Sekunden`, `min` und `Minuten`,
 für Runden `Runden` oder `Runden`. Zusammengesetzte Anweisungen bleiben als Text lesbar. Für wechselnde
 Zielwerte je Satz oder mehrere Messgrößen ist das zeilenbasierte Format besser, statt sie in Fließtext zu kodieren.
-Die Metadaten `Max. Sätze` und `Max. Wiederholungen` im Beispiel sind beschreibend; sie begrenzen den Import nicht
-und verändern die Größe der Arbeitsmappe nicht.
 
 ### Eine Zeile pro Satz oder Messwert
 
