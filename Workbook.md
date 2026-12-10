@@ -1,6 +1,6 @@
 # Adapting the Sports workbook
 
-German XLSX templates translate sheet names, section titles, column headings and standard choices.
+German XLSX and ODS templates translate sheet names, section titles, column headings and standard choices.
 Sports accepts either language regardless of the Obsidian UI language. Internal table names,
 user IDs and Garmin type keys stay stable. This guide uses the English labels.
 
@@ -10,7 +10,7 @@ recording, see [Tracking](Tracking.md); for note navigation and integrations, se
 
 In **Settings → Sports**, open **Workbook guide → Open guide**, then choose a
 starting point. Choose **Language and calculation mode**, then download either the
-blank template or example as XLSX. The calculation mode selects the matching pair.
+blank template or example as XLSX or ODS. The calculation mode selects the matching pair.
 
 | Option | Contents | Choose it when |
 | --- | --- | --- |
@@ -19,8 +19,12 @@ blank template or example as XLSX. The calculation mode selects the matching pai
 | **Standalone template** (`Training-Template-Standalone.xlsx`) | Empty plan with live formula extraction | Work entirely in the spreadsheet |
 | **Standalone example** (`Training-Example-Standalone.xlsx`) | The same plan with live formula extraction | Try the alternative without CLI preparation |
 
-The existing ODS downloads retain their previous layout. The two routes below
-describe the new XLSX downloads.
+All four options are available as XLSX and ODS, in English and German.
+Choose **Partial** for website/CLI preparation or **Maximum** for live calculations
+inside the spreadsheet. Use ODS with LibreOffice Calc.
+The latest XLSX files have the updated layout, zero-weight defaults and technique
+plan below. ODS downloads retain their earlier layout and defaults; existing ODS
+workbooks remain supported.
 
 Use this guide with either file. Adapt goals, exercises, schedule, equipment and
 training volume before uploading and syncing. The example is not a personalized
@@ -57,9 +61,9 @@ formulas unchanged (see [Weekly](#weekly) and [End-of-plan recap](#end-of-plan-r
    The blank template has no preset recurring activities or equipment.
 6. Recalculate, save and verify the file, then upload it and select Sync now.
 
-Both XLSX templates retain six sheets, linked input slots and a curated Library.
+Both formats retain six sheets, linked input slots and a curated Library.
 Keep the section labels, headers, native tables and formulas. Leave unused data
-cells blank. ODS downloads retain their previous layout and calculation method.
+cells blank.
 
 ## Optional sections and sheets
 
@@ -77,7 +81,7 @@ input. Do not silently choose a reduced workbook.
 | Recurring | Keep weekdays and headers; leave Activity empty only when no schedule is agreed | Fill the repeating activities and identify where results are recorded |
 | Scoring | Keep title, headers, native table and any supplied settings area | Add agreed calculations and cached results; no fabricated actual performance |
 | Library | Keep exercise/equipment/interval headers | Add references actually used, with ratings only when scoring needs them |
-| Daily Weight | Leave blank for unweighted sections | Enter kg for the section and update it to the weight used before completing the session |
+| Daily Weight | In XLSX, keep the default 0 kg when no weight is added | Enter kg for the section and update it to the weight used before completing the session |
 
 Unused Cal-Intervals or set inputs can remain blank without erasing their headers.
 If removal or a new tracking layout is requested, check formulas, table ranges,
@@ -106,7 +110,7 @@ features are still missing.
 Compare every supplied sheet with the original, including all Strategy sections,
 Scoring's headers and tables, Library sections and Daily Weight fields. Preserve native Excel
 tables and their header ranges, not just visible text. Write beneath headers;
-for example Equipment's first entry is Library!A62, not A61.
+equipment entries belong beneath the Equipment column headings, not in the title or header row.
 
 Verify dates and stable session/part references, the agreed recurring schedule,
 equipment and planned intensity/scoring coverage. Check that Recurring activities
@@ -126,8 +130,10 @@ alone does not establish that the requested workbook is complete.
 ## Reading the filled example
 
 The filled example has three weekly strength/movement sessions and optional
-easy technique practice. Friday includes Cal-Intervals. Weeks 4 and 8 reduce
-volume; week 12 records tests. Added Weight fields start blank.
+easy technique practice. In the XLSX example, every T session combines technique
+and five rounds of Cal-Intervals, including deload weeks. Weeks 4 and 8 reduce
+volume; week 12 records tests. XLSX Weight fields default to 0 kg; change them for
+added load or assistance, or clear them when the load is unknown.
 
 Daily's A/B plan text references that week's blocks in **Strategy!H:I**.
 Edit those blocks to change the shared exercise text. Warm-up and rest instructions
@@ -237,8 +243,8 @@ when using that example. Enter explicit Start dates in the formula-free template
 `Minutes` is the manual training
 budget; recurring tracker activities are separate. `A` and `B` contain strength
 prescriptions; `T1` and `T2` hold the two weekly technique variants, both linked to
-Part T. X identifies the separate Cal-Intervals block, whose fixed circuit lives
-in Library. These columns feed Daily Plan formulas. Changing block names or adding
+Part T, including Cal-Intervals in the current XLSX example. X identifies the fixed
+Cal-Intervals circuit in Library; it need not be scheduled as a separate session. These columns feed Daily Plan formulas. Changing block names or adding
 other block columns requires adapting the Daily formulas as well. The plugin
 imports A, B, T1 and T2 as weekly prescriptions. Keep a full description in
 Parts and Daily Plan for any other blocks.
@@ -265,22 +271,27 @@ notes. Keep the weekly schedule in Recurring only. For legacy workbooks with a `
 
 ## Daily
 
-The supplied workbooks use one row per manual session and two header rows.
-The filled example has groups A–E; the blank template starts with A/B/C.
+The current XLSX workbooks use one row per manual session and three header rows:
+the full-width Training log title, the exercise groups and the column labels.
+Existing workbooks with two header rows remain supported.
+XLSX titles span their tables; cells align at the top left. Data rows share a
+height within each table, while title and column-header rows fit their own text.
+The current downloads use groups A–E in both the blank template and the example.
+Older templates may show only A/B/C.
 These group names, Cal-Intervals, and five numbered set fields are examples, not required
 exercise names or limits. Keep this layout when filling the template; see
 [Tracking](Tracking.md#alternative-daily-layouts) when redesigning it.
 
-| Field | Filled example columns | Blank template columns |
-| --- | --- | --- |
-| Date, Block, Plan, Title, Planned minutes, Actual minutes | A–F | A–F |
-| Session done | G | G |
-| A/B/C set inputs 1–5 | H–L, N–R, T–X | H–L, N–R, T–X |
-| D/E set inputs 1–5 | Z–AD, AF–AJ | Add groups if needed |
-| Weight per group | M, S, Y, AE, AK | M, S, Y |
-| Cal-Intervals rounds | AL | Z |
-| Notes, Notes topic | AM–AN | AA–AB |
-| Planned intensity, Effort rating | AO–AP | AC–AD |
+| Field | Current download columns |
+| --- | --- |
+| Date, Block, Plan, Title, Planned minutes, Actual minutes | A–F |
+| Session done | G |
+| A/B/C set inputs 1–5 | H–L, N–R, T–X |
+| D/E set inputs 1–5 | Z–AD, AF–AJ |
+| Weight per group | M, S, Y, AE, AK |
+| Cal-Intervals rounds | AL |
+| Notes, Notes topic | AM–AN |
+| Planned intensity, Effort rating | AO–AP |
 
 The same column positions apply to XLSX and ODS. Preserve group headings and
 subcolumn alignment when adding or moving fields.
@@ -404,6 +415,11 @@ and resources at **V1:Y3**. The example uses **workout_fixed_1** for Cal-Interva
 Keep that ID when replacing its four station definitions. In a plan, the ID can
 be used directly: `workout_fixed_1: 5 rounds`.
 
+In the example, every T session combines technique and Cal-Intervals. Both
+technique columns in Strategy end with `Cal-Intervals`; this means five rounds,
+including deload weeks. Daily takes the complete prescription from Strategy.
+Explicit round targets remain supported for previous plans or other workouts.
+
 Difficulty and weight factor are editable planning assumptions. They are not
 measurements of physiological demand. Units and per-side conventions come from
 Library. Do not assign numerical metadata to an exercise just to remove an
@@ -450,8 +466,9 @@ a popup automatically.
 
 ## ODS imports
 
-ODS retains the previous downloadable layout and calculation method. The new
-CLI and standalone variants are provided as XLSX. Sports imports saved values
-from either format; it does not evaluate formulas. If you convert an XLSX to ODS
-in LibreOffice, recalculate and verify the calculated scores before importing it.
-The existing ODS downloads still start next Monday.
+Both calculation modes are available as ODS. Their downloads retain the earlier
+layout, load defaults and technique prescriptions; the latest changes described
+above apply to XLSX. Plugin examples start next Monday. Sports imports saved
+values from either format; it does not evaluate formulas. Recalculate and save in
+LibreOffice Calc before syncing. For website/CLI preparation, use the XLSX file
+and convert the prepared result to ODS if needed.

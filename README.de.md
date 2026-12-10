@@ -78,7 +78,7 @@ spätere Änderungen nutzen dieselben Felder.
    [Arbeitsmappe.md](de/Arbeitsmappe.md), bevor du eine Datei anpasst; **Anleitung öffnen** zeigt sie auf
    [sports.trainvent.com/de/docs](https://sports.trainvent.com/de/docs/), **Herunterladen** speichert sie als Datei.
 2. Wähle unter **Einrichtung → Sprache und Berechnungsgrad** die Sprache und Berechnungsart.
-   Lade dann die **Leere Vorlage** oder die **Beispiel-Arbeitsmappe** als XLSX herunter.
+   Lade dann die **Leere Vorlage** oder die **Beispiel-Arbeitsmappe** als XLSX oder ODS herunter.
 3. Fülle die Datei mithilfe der Anleitung aus oder passe sie an deine Ziele, deine verfügbare Zeit, deine Ausrüstung
    und deine Sportarten an. Das kannst du selbst tun oder Datei und Anleitung
    deinem Chatbot geben. Lass künftige Ergebnisse leer.
@@ -125,12 +125,12 @@ Die Anleitungen stehen auch auf [sports.trainvent.com/de/docs](https://sports.tr
 Arbeitsmappen-Anleitung in den Einstellungen oder jede Anleitung über die Befehlspalette. Anleitungsnotizen aus früheren
 Versionen bleiben als deine eigenen Notizen im Vault; Sports aktualisiert sie nicht mehr.
 
-| Ausgangspunkt | XLSX |
-| --- | --- |
-| Vorlage für Webseite/CLI — empfohlen | [Training-Vorlage.xlsx](templates/Training-Vorlage.xlsx) |
-| Fertiges CLI-Beispiel | [Training-Beispiel.xlsx](templates/Training-Beispiel.xlsx) |
-| Vorlage mit direkter Berechnung in der Tabelle | [Training-Vorlage-Direkt.xlsx](templates/Training-Vorlage-Direkt.xlsx) |
-| Derselbe Beispielplan mit direkter Berechnung | [Training-Beispiel-Direkt.xlsx](templates/Training-Beispiel-Direkt.xlsx) |
+| Ausgangspunkt | XLSX | ODS |
+| --- | --- | --- |
+| Vorlage für Webseite/CLI — empfohlen | [XLSX](templates/Training-Vorlage.xlsx) | [ODS](templates/Training-Vorlage.ods) |
+| Fertiges CLI-Beispiel | [XLSX](templates/Training-Beispiel.xlsx) | [ODS](templates/Training-Beispiel.ods) |
+| Vorlage mit direkter Berechnung in der Tabelle | [XLSX](templates/Training-Vorlage-Direkt.xlsx) | [ODS](templates/Training-Vorlage-Direkt.ods) |
+| Derselbe Beispielplan mit direkter Berechnung | [XLSX](templates/Training-Beispiel-Direkt.xlsx) | [ODS](templates/Training-Beispiel-Direkt.ods) |
 
 Beide Wege nutzen dieselbe Bibliothek und dieselben Bewertungsregeln. Bereite die
 empfohlene Mappe nach Änderungen am Übungsplan erneut vor. Die Direkt-Variante
@@ -140,8 +140,9 @@ Bibliothek. Beide Vorlagen haben leere Trainingseingaben und die Katalogauswahl
 des Beispiels. Die Beispiele enthalten einen 12-Wochen-Plan mit leeren
 Ergebnisfeldern. Vor dem Synchronisieren neu berechnen und speichern.
 
-Die bisherige [ODS-Vorlage](templates/Training-Vorlage.ods) und das
-[ODS-Beispiel](templates/Training-Beispiel.ods) behalten ihr bisheriges Layout.
+Beide Berechnungsgrade gibt es als XLSX und ODS. Verwende ODS mit LibreOffice Calc.
+Das aktuelle Layout, vorbelegte Gewichtsnullen und die angepassten Technikeinheiten
+gelten vorerst nur für XLSX; ODS-Downloads behalten ihr bisheriges Layout und ihre Vorgaben.
 
 ## Optionale Verbindungen
 

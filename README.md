@@ -77,7 +77,7 @@ use the same controls.
 1. Open **Settings → Sports → Sources → Workbook → Setup → Open guide**. Read
    [Workbook.md](Workbook.md) before adapting a file; **Open guide** shows it on
    [sports.trainvent.com/docs](https://sports.trainvent.com/docs/), and **Download** saves it as a file.
-2. Under **Setup**, choose **Language and calculation mode**, then download the XLSX
+2. Under **Setup**, choose **Language and calculation mode**, then download the XLSX or ODS
    **Blank template** to build your own plan or **Example workbook** to learn from a filled plan.
 3. Use the guide to fill or adapt the file to your goals, availability, equipment,
    and preferred activities. You can do this yourself or give the file and guide
@@ -126,12 +126,12 @@ The guides are also on [sports.trainvent.com/docs](https://sports.trainvent.com/
 workbook guide in settings or any guide from the command palette. Guide notes from earlier versions
 stay in your vault as your own notes; Sports no longer updates them.
 
-| Starting point | XLSX |
-| --- | --- |
-| Template for website/CLI preparation — recommended | [Training-Template.xlsx](templates/Training-Template.xlsx) |
-| Ready-made CLI example | [Training-Example.xlsx](templates/Training-Example.xlsx) |
-| Template with live spreadsheet extraction | [Training-Template-Standalone.xlsx](templates/Training-Template-Standalone.xlsx) |
-| Same example with live spreadsheet extraction | [Training-Example-Standalone.xlsx](templates/Training-Example-Standalone.xlsx) |
+| Starting point | XLSX | ODS |
+| --- | --- | --- |
+| Template for website/CLI preparation — recommended | [XLSX](templates/Training-Template.xlsx) | [ODS](templates/Training-Template.ods) |
+| Ready-made CLI example | [XLSX](templates/Training-Example.xlsx) | [ODS](templates/Training-Example.ods) |
+| Template with live spreadsheet extraction | [XLSX](templates/Training-Template-Standalone.xlsx) | [ODS](templates/Training-Template-Standalone.ods) |
+| Same example with live spreadsheet extraction | [XLSX](templates/Training-Example-Standalone.xlsx) | [ODS](templates/Training-Example-Standalone.ods) |
 
 Both routes share Library data and scoring rules. Reprepare the preferred workbook
 after changing its exercise plan. The standalone workbook updates from the plan
@@ -140,8 +140,9 @@ sets each, and one fixed workout. Units come from Library. Both templates have
 empty training inputs and include the example's catalogue selection; examples
 contain a 12-week plan with empty result fields. Recalculate and save before syncing.
 
-The existing [ODS template](templates/Training-Template.ods) and
-[ODS example](templates/Training-Example.ods) retain their previous layout.
+Both calculation modes are available as XLSX and ODS. Use ODS with LibreOffice Calc.
+The latest layout, zero-weight defaults and technique-session updates are currently
+XLSX-only; ODS downloads retain their previous layout and defaults.
 
 ## Optional connections
 

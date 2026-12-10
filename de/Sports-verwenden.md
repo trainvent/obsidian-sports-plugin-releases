@@ -14,11 +14,11 @@ Abschließen, Wiederherstellen und die Anleitungen erreichst du über die Befehl
 **Quellen** enthält **Arbeitsmappe**, **Zeitplan**, **Armbanduhr** und **Synchronisieren**. Unter Armbanduhr wählst du zuerst
 dein **Gerät**; danach erscheinen nur dessen Einstellungen. Mehrere Geräte können gleichzeitig aktiv sein. Unter Arbeitsmappe
 liegen in **Einrichtung** die Anleitung und die Vorlagen, in **Blätter** die Blattnamen.
-**Anzeige** steuert Notizordner, Diagramme und Dashboard. **Erweitert → Standardwerte setzen** setzt Synchronisierungs- und Anzeigeeinstellungen zurück und stellt den Verlauf von Garmin und Google Health auf vor 90 Tagen. Notizordner, Quellen und Daten bleiben erhalten. **Erweitert** enthält außerdem die Wiederherstellungswerkzeuge.
+**Anzeige** steuert Notizordner, Diagramme und Dashboard. **Erweitert → Standardwerte setzen** stellt Synchronisierungs- und Anzeigeeinstellungen wieder her, wählt bei vorhandenem Plan **Trainingsplan** als Zeitraum und setzt den Verlauf von Garmin und Google Health auf vor 90 Tagen. Die Downloadsprache folgt danach wieder Obsidian; Eigenschaften geöffneter Sports-Notizen klappen ein. Notizordner, Quellen, Trainingsdaten und eigene Texte bleiben erhalten. **Erweitert** enthält außerdem die Wiederherstellungswerkzeuge.
 
 **Arbeitsmappe verbinden** öffnet direkt diese Einstellungen, klappt **Arbeitsmappe** auf und fokussiert das Cloud-Link-Feld. Eine zusätzliche Einrichtungsbox gibt es nicht.
 
-Sports speichert seine Sprache pro Vault. Ein Sprachwechsel in Obsidian benennt Notizen nicht automatisch um. **An … anpassen** unter **Quellen** übernimmt die neue Sprache ausdrücklich. Synchronisieren beendet unvollständige Verschiebungen zur gespeicherten Sprache und entfernt nur leere alte Ordner; eigene Speicherorte und persönliche Texte bleiben erhalten.
+Sports übernimmt anfangs die Obsidian-Sprache und speichert seine Sprache pro Vault. Ein Sprachwechsel in Obsidian benennt Notizen nicht automatisch um. **An … anpassen** unter **Quellen** übernimmt die neue Sprache ausdrücklich. Die Downloadsprache der Arbeitsmappen wählst du getrennt unter **Arbeitsmappe → Einrichtung**. Synchronisieren beendet unvollständige Verschiebungen zur gespeicherten Sprache und entfernt nur leere alte Ordner; eigene Speicherorte und persönliche Texte bleiben erhalten.
 
 ## In dieser Anleitung
 
@@ -33,11 +33,11 @@ Sports speichert seine Sprache pro Vault. Ein Sprachwechsel in Obsidian benennt 
 
 ## Deine Notizen
 
-Nutze die Einbettung auf deiner Startseite oder das Dashboard für aktuelle Fortschritte und anstehendes Training, das Protokoll für vergangene Trainingstage und die Auswertung für Trends. Die vier Auswertungsnotizen teilen sich Navigation und Zeitraumwahl. **Trainingsplan** verwendet das Startdatum aus Strategie bis heute, einschließlich der Uhrenaktivitäten in diesem Zeitraum. Synchronisiere die Arbeitsmappe nach einer Änderung des Startdatums. Pläne und Strategie liegen unter Struktur.
+Nutze die Einbettung auf deiner Startseite oder das Dashboard für aktuelle Fortschritte und anstehendes Training, das Protokoll für vergangene Trainingstage und die Auswertung für Trends. Die vier Auswertungsnotizen teilen sich Navigation und Zeitraumwahl. Standardmäßig verwendet **Trainingsplan** das Startdatum aus Strategie bis heute, einschließlich der Uhrenaktivitäten in diesem Zeitraum. Ohne datierten Plan gilt **Letzte 30 Tage**. Ein selbst gewählter anderer Zeitraum bleibt bis zur nächsten Änderung oder zum Zurücksetzen erhalten. Synchronisiere die Arbeitsmappe nach einer Änderung des Startdatums. Pläne und Strategie liegen unter Struktur.
 
 Trainingskacheln aus der Arbeitsmappe zeigen Trainingsblock und Status in einer kompakten Zeile. Öffne **Übungen**, **Ergebnisse** oder **Context**; dabei schließen sich die anderen Bereiche. Ergebnisse enthält weiterhin das Plan-/Ergebnisdiagramm, Context die verknüpften Routinen und Einheitsnotizen. Das Dashboard und beide Startseiten-Widgets verwenden dieselbe Darstellung.
 
-Der Standard-Notizordner ist `Sports/`. Dateien entstehen, sobald ihre Quelldaten vorliegen. Ordner- und Notiznamen folgen der Sprache von Obsidian. Wechselst du die Sprache, verschiebt Sports Notizen an ihrem Standardort an den neuen Standardort. Notizen, die du selbst verschoben hast, bleiben, wo sie sind.
+Der Standard-Notizordner ist `Sports/`. Dateien entstehen, sobald ihre Quelldaten vorliegen. Ordner- und Notiznamen folgen der gespeicherten Sports-Sprache. Ein Wechsel der Obsidian-Sprache allein verschiebt keine Notizen. Wähle unter **Quellen** ausdrücklich **An … anpassen**, um Sports umzustellen. Selbst verschobene Notizen bleiben an ihrem Ort.
 
 Nachdem du über eine Woche nachgedacht hast, hake **reviewed** in den Eigenschaften der Wochennotiz an. Der Sonntagsknopf im Dashboard und im vollständigen Widget wechselt dann zu **✓ Woche reflektiert**. Entferne den Haken, um die Erinnerung zurückzuholen. Die Synchronisierung behält deine Wahl bei.
 
@@ -220,7 +220,7 @@ liegen davor. Die gestrichelte Linie lässt den Platz zwischen den Marken frei.
 
 Aktiviere **Zeitplan anzeigen**, um den gewählten Zeitplan im Dashboard und in den
 Wochennotizen zu zeigen. Standardmäßig ist er aus; ein Wechsel der **Quelle des Zeitplans** schaltet ihn ein.
-Wähle **Wiederholungen aus der Arbeitsmappe** oder **ICS-Kalender**. Die nicht gewählte Quelle wird
+Wähle **Arbeitsmappe** oder **ICS-Kalender**. Die nicht gewählte Quelle wird
 weder synchronisiert noch angezeigt. Wiederkehrende Einträge beschreiben Pläne, keine erledigten Einheiten.
 
 ### ICS-Kalender verbinden

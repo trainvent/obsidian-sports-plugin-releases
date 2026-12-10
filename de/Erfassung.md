@@ -13,6 +13,7 @@ Inhalte wie Übungen, Titel, Vorgaben und Notizen schreibst du in jeder Sprache.
    durch das, was du gemacht hast, und leere nicht genutzte Sätze.
 2. Trage tatsächliche Minuten und Notizen ein. Unter **Gewicht** stehen positive kg für Zusatzlast,
    null für Körpergewicht ohne Unterstützung, negative kg für Unterstützung oder leer für unbekannte kg.
+   Die XLSX-Vorlagen enthalten 0 kg als Vorgabe. Prüfe den Wert vor dem Erledigen.
    Optionale Angaben zur Unterstützung gehören in Notizen.
 3. Wähle WAHR unter **Einheit erledigt**. FALSCH oder leer lässt die Satzeingaben
    unerfasst. Positive Runden bei Cal-Intervals werden mit Einheit erledigt erfasst;
@@ -28,6 +29,11 @@ vor dem Erledigen ist es das geplante Gewicht, danach das erfasste.
 Wiederkehrende Aktivitäten gehören in Wochenplan. Ein Kalendertermin oder eine Uhr-Aufzeichnung
 erledigt keine manuelle Einheit in Trainingstagebuch. Künftige Ergebnisse und unbekannte Messwerte bleiben
 leer; null ist ein erfasster Wert.
+
+Im aktuellen XLSX-Beispiel enthält jede T-Einheit Cal-Intervals. Die Zeile
+`Cal-Intervals` allein bedeutet fünf geplante Runden, auch in Entlastungswochen.
+Trage die tatsächlich absolvierten Runden in das Rundenfeld ein. Ein Planziel
+allein zählt noch nicht als Aufzeichnung.
 
 ### Notizen und Zeitangaben
 
@@ -60,7 +66,8 @@ beweist keinen Zielfortschritt.
 
 ## Andere Trainingstagebuch-Layouts
 
-Das ausgefüllte Beispiel verwendet die Übungsgruppen A–E, die leere Vorlage beginnt mit A/B/C.
+Die aktuellen Downloads verwenden in leerer Vorlage und Beispiel die
+Übungsgruppen A–E. Ältere Vorlagen können nur A/B/C enthalten.
 Gruppennamen, Cal-Intervals und fünf Satzspalten sind Beispiele, keine vorgeschriebenen Übungsnamen
 oder Grenzen. Das Plugin liest das Blatt, das unter **Erfassungsblatt** gewählt ist.
 Behalte beim Ausfüllen das mitgelieferte Layout bei. Beim Umbau bewahrst du Session-IDs

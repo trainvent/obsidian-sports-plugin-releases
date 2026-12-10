@@ -7,7 +7,7 @@ Erfassung siehe [Erfassung](Erfassung.md), für Notizen und Anbindungen
 Öffne in **Einstellungen → Sports** unter **Arbeitsmappen-Anleitung** die Schaltfläche **Anleitung öffnen** und wähle dann einen
 Ausgangspunkt. Wähle in den Einstellungen unter **Sprache und Berechnungsgrad** die Sprache und
 Berechnungsart. Darunter lädst du die passende leere Vorlage oder das Beispiel
-als XLSX herunter.
+als XLSX oder ODS herunter.
 
 | Option | Inhalt | Wähle sie, wenn |
 | --- | --- | --- |
@@ -16,8 +16,12 @@ als XLSX herunter.
 | **Direkt-Vorlage** (`Training-Vorlage-Direkt.xlsx`) | Leerer Plan mit direkter Formelextraktion | du vollständig in der Tabelle arbeiten willst |
 | **Direkt-Beispiel** (`Training-Beispiel-Direkt.xlsx`) | Derselbe Plan mit direkter Formelextraktion | du die Alternative ohne CLI-Vorbereitung ausprobieren willst |
 
-Die bisherigen ODS-Downloads behalten ihr bisheriges Layout. Die beiden Wege
-unten beziehen sich auf die neuen XLSX-Downloads.
+Alle vier Varianten gibt es als XLSX und ODS, auf Deutsch und Englisch.
+Wähle **Teilweise** für die Vorbereitung per Webseite/CLI oder **Maximal** für
+Berechnungen direkt in der Tabelle. Verwende ODS mit LibreOffice Calc.
+Die aktuellen XLSX-Dateien enthalten das neue Layout, vorbelegte Gewichtsnullen
+und den unten beschriebenen Technikplan. ODS-Downloads behalten ihr bisheriges
+Layout und ihre Vorgaben; vorhandene ODS-Arbeitsmappen bleiben unterstützt.
 
 Diese Anleitung gilt für beide Dateien. Passe Ziele, Übungen, Zeitplan, Ausrüstung und
 Trainingsumfang an, bevor du hochlädst und synchronisierst. Das Beispiel ist keine persönliche
@@ -25,7 +29,7 @@ Empfehlung. Sports liest Pläne und Ergebnisse. In eine bearbeitbare Nextcloud-F
 schreibt es Wochenrückblicke und den abschließenden Planrückblick zurück. Trainingsdaten
 und Formeln bleiben unverändert (siehe [Wochenrückblick](#wochenrückblick) und [Rückblick am Planende](#rückblick-am-planende)).
 
-**Sprache:** Die deutschen XLSX-Vorlagen verwenden deutsche Blattnamen, Abschnittstitel, Spaltenüberschriften und Auswahlwerte.
+**Sprache:** Die deutschen XLSX- und ODS-Vorlagen verwenden deutsche Blattnamen, Abschnittstitel, Spaltenüberschriften und Auswahlwerte.
 Sports erkennt die deutschen und die englischen Bezeichnungen unabhängig von der Sprache der Oberfläche.
 IDs und ihre Verknüpfungen, Garmin-Typschlüssel und interne Excel-Tabellennamen bleiben stabil.
 Alles, was du selbst schreibst – Ziele, Übungen, Titel, Vorgaben, Notizen –, kann in jeder Sprache sein.
@@ -60,10 +64,9 @@ Alles, was du selbst schreibst – Ziele, Übungen, Titel, Vorgaben, Notizen –
    Trainingstagebuch. Die leere Vorlage hat keine vorgegebenen Aktivitäten oder Ausrüstung.
 6. Neu berechnen, speichern und prüfen; anschließend hochladen und Jetzt synchronisieren wählen.
 
-Beide XLSX-Vorlagen behalten sechs Blätter, verknüpfte Eingabeplätze und eine
+Beide Formate behalten sechs Blätter, verknüpfte Eingabeplätze und eine
 kuratierte Bibliothek. Behalte Abschnittsnamen, Überschriften, native Tabellen
-und Formeln. Nicht genutzte Daten bleiben leer. ODS-Downloads behalten ihr
-bisheriges Layout und ihre bisherige Berechnung.
+und Formeln. Nicht genutzte Daten bleiben leer.
 
 ## Optionale Abschnitte und Blätter
 
@@ -80,7 +83,7 @@ Melde, welche Funktionen eingerichtet, ungenutzt oder offen sind. Wähle nicht s
 | Wochenplan | Wochentage und Überschriften behalten; Aktivität nur leer lassen, wenn kein Zeitplan vereinbart ist | Wiederkehrende Aktivitäten eintragen und angeben, wo Ergebnisse erfasst werden |
 | Bewertung | Titel, Überschriften, native Tabelle und vorhandenen Einstellungsbereich behalten | Vereinbarte Berechnungen und gespeicherte Ergebnisse ergänzen; keine erfundene tatsächliche Leistung |
 | Übungsbibliothek | Überschriften für Übungen, Ausrüstung und Intervalle behalten | Tatsächlich genutzte Referenzen ergänzen, Bewertungen nur, wenn die Bewertung sie braucht |
-| Trainingstagebuch Gewicht | Bei Abschnitten ohne Gewicht leer lassen | kg für den Abschnitt eintragen und vor dem Erledigen auf das verwendete Gewicht ändern |
+| Trainingstagebuch Gewicht | In XLSX ohne Zusatzlast die Vorgabe 0 kg beibehalten | kg für den Abschnitt eintragen und vor dem Erledigen auf das verwendete Gewicht ändern |
 
 Nicht genutzte Cal-Intervals- oder Satzeingaben können leer bleiben, ohne ihre Überschriften zu löschen.
 Ist ein Entfernen oder ein neues Erfassungslayout gewünscht, prüfe vor der Änderung Formeln, Tabellenbereiche,
@@ -110,7 +113,7 @@ gewünschte Funktionen fehlen.
 Vergleiche jedes mitgelieferte Blatt mit dem Original, einschließlich aller Abschnitte in Strategie,
 der Überschriften und Tabellen in Bewertung, der Abschnitte in Übungsbibliothek und der Weight-Felder in Trainingstagebuch. Behalte native Excel-Tabellen
 und ihre Überschriftenbereiche, nicht nur den sichtbaren Text. Schreibe unter die Überschriften;
-der erste Eintrag in Ausrüstung gehört zum Beispiel nach Übungsbibliothek!A62, nicht A61.
+Ausrüstung gehört unter die Spaltenüberschriften, nicht in die Titel- oder Überschriftenzeile.
 
 Prüfe Datumsangaben und stabile Verweise auf Einheiten und Teile, den vereinbarten wiederkehrenden Zeitplan,
 die Ausrüstung und die Abdeckung von geplanter Intensität und Bewertung. Prüfe, dass Aktivitäten aus Wochenplan
@@ -130,8 +133,10 @@ allein heißt nicht, dass die gewünschte Arbeitsmappe vollständig ist.
 ## Das ausgefüllte Beispiel lesen
 
 Das ausgefüllte Beispiel hat drei wöchentliche Kraft- und Bewegungseinheiten und optional
-leichtes Techniktraining. Freitags kommen Cal-Intervals dazu. Die Wochen 4 und 8 reduzieren
-den Umfang; in Woche 12 wird getestet. Die Felder für Zusatzgewicht beginnen leer.
+leichtes Techniktraining. Im XLSX-Beispiel verbindet jede T-Einheit Technik
+mit fünf Runden Cal-Intervals, auch in Entlastungswochen. Die Wochen 4 und 8 reduzieren
+den Umfang; in Woche 12 wird getestet. XLSX-Gewichtsfelder sind mit 0 kg vorbelegt.
+Ändere sie für Zusatzlast oder Unterstützung; unbekannte Last lässt du leer.
 
 Der Plan-Text für A/B in Trainingstagebuch verweist auf die Blöcke der jeweiligen Woche in **Strategie!H:I**.
 Ändere diese Blöcke, um den gemeinsamen Übungstext zu ändern. Aufwärm- und Pausenhinweise
@@ -241,9 +246,8 @@ Im ausgefüllten Beispiel verweisen die Start-Formeln auf `$E$3`; behalte oder p
 an, wenn du dieses Beispiel nutzt. In der formelfreien Vorlage trägst du ausdrückliche Startdaten ein.
 `Minuten` ist das Zeitbudget für manuelles Training;
 wiederkehrende Aktivitäten sind getrennt. `A` und `B` enthalten Kraftvorgaben,
-`T1` und `T2` die beiden Technikvarianten der Woche; beide gehören zu Baustein T.
-X bezeichnet die getrennten Cal-Intervals, deren fester Zirkel in Übungsbibliothek
-steht. Diese Spalten speisen die Plan-Formeln in Trainingstagebuch. Benennst du Blöcke um oder ergänzt
+`T1` und `T2` die beiden Technikvarianten der Woche; beide gehören zu Baustein T, im aktuellen XLSX-Beispiel einschließlich Cal-Intervals. X bezeichnet
+den festen Zirkel in Übungsbibliothek; eine zusätzliche Einheit ist dafür nicht nötig. Diese Spalten speisen die Plan-Formeln in Trainingstagebuch. Benennst du Blöcke um oder ergänzt
 weitere Blockspalten, musst du auch die Formeln in Trainingstagebuch anpassen. Das Plugin
 importiert A, B, T1 und T2 als Wochenvorgaben. Für andere Blöcke steht die vollständige Beschreibung
 in Bausteine und im Plan in Trainingstagebuch.
@@ -270,21 +274,28 @@ Führe den Wochenplan nur in Wochenplan. Bei älteren Arbeitsmappen mit einem Ab
 
 ## Trainingstagebuch
 
-Die mitgelieferten Arbeitsmappen verwenden eine Zeile pro manueller Einheit und zwei Überschriftenzeilen.
-Das ausgefüllte Beispiel hat die Gruppen A–E, die leere Vorlage beginnt mit A/B/C.
+Die aktuellen XLSX-Arbeitsmappen verwenden eine Zeile pro manueller Einheit und
+drei Überschriftenzeilen: Trainingstagebuch über die volle Breite, die
+Übungsgruppen und die Spaltenbeschriftungen. Bestehende Arbeitsmappen mit zwei
+Überschriftenzeilen werden weiterhin unterstützt.
+In XLSX reichen Titel über ihre Tabellenbreite; Zellen sind oben links
+ausgerichtet. Datenzeilen sind je Tabelle gleich hoch, Titel und
+Spaltenüberschriften bekommen die für ihren eigenen Text benötigte Höhe.
+Die aktuellen Downloads verwenden in leerer Vorlage und Beispiel die Gruppen A–E.
+Ältere Vorlagen können nur A/B/C enthalten.
 Diese Gruppennamen, Cal-Intervals und fünf nummerierte Satzfelder sind Beispiele, keine vorgeschriebenen
 Übungsnamen oder Grenzen. Behalte dieses Layout beim Ausfüllen der Vorlage; für einen Umbau siehe
 [Erfassung](Erfassung.md#andere-trainingstagebuch-layouts).
 
-| Feld | Spalten im ausgefüllten Beispiel | Spalten in der leeren Vorlage |
-| --- | --- | --- |
-| Datum, Baustein, Plan, Titel, Geplante Minuten, Tatsächliche Minuten | A–F | A–F |
-| Einheit erledigt | G | G |
-| Satzeingaben 1–5 für A/B/C | H–L, N–R, T–X | H–L, N–R, T–X |
-| Satzeingaben 1–5 für D/E | Z–AD, AF–AJ | Bei Bedarf Gruppen ergänzen |
-| Gewicht je Gruppe | M, S, Y, AE, AK | M, S, Y |
-| Runden Cal-Intervals | AL | Z |
-| Notizen, Notizthema | AM–AN | AA–AB |
+| Feld | Spalten der aktuellen Downloads |
+| --- | --- |
+| Datum, Baustein, Plan, Titel, Geplante Minuten, Tatsächliche Minuten | A–F |
+| Einheit erledigt | G |
+| Satzeingaben 1–5 für A/B/C | H–L, N–R, T–X |
+| Satzeingaben 1–5 für D/E | Z–AD, AF–AJ |
+| Gewicht je Gruppe | M, S, Y, AE, AK |
+| Runden Cal-Intervals | AL |
+| Notizen, Notizthema | AM–AN |
 | Geplante Intensität, Anstrengung | AO–AP | AC–AD |
 
 Für XLSX und ODS gelten dieselben Spaltenpositionen. Behalte Gruppenüberschriften und
@@ -416,6 +427,12 @@ Feste Workouts stehen in **L1:S3**, Stationen in **L6:T11**, Ausrüstung in
 **workout_fixed_1** für Cal-Intervals. Behalte diese ID beim Ersetzen der vier
 Stationen. Im Plan kannst du sie direkt verwenden: `workout_fixed_1: 5 Runden`.
 
+Im Beispiel verbindet jede T-Einheit Technik und Cal-Intervals. Beide
+Technikspalten in Strategie enden mit `Cal-Intervals`; das bedeutet fünf Runden,
+auch in Entlastungswochen. Das Trainingstagebuch übernimmt die gesamte Vorgabe
+aus Strategie. Ausdrückliche Rundenzahlen bleiben für bisherige Pläne und andere
+Workouts möglich.
+
 Schwierigkeit und Gewichtsfaktor sind bearbeitbare Planungsannahmen, keine
 Messungen der körperlichen Beanspruchung. Einheiten und Zählweisen je Seite
 kommen aus der Bibliothek. Ergänze keine erfundenen Zahlen, nur um einen
@@ -466,8 +483,10 @@ bleibt der Rückblick in den archivierten Notizen. Das letzte erledigte Training
 
 ## ODS-Importe
 
-ODS behält das bisherige Download-Layout und Berechnungsverfahren. Die neuen
-CLI- und Direkt-Varianten werden als XLSX angeboten. Sports importiert bei beiden
-Formaten gespeicherte Werte und wertet keine Formeln aus. Wenn du XLSX in
-LibreOffice in ODS umwandelst, berechne neu und prüfe die berechneten Bewertungen
-vor dem Import. Die bisherigen ODS-Downloads beginnen weiterhin am nächsten Montag.
+Beide Berechnungsgrade gibt es als ODS. Diese Downloads behalten ihr bisheriges
+Layout, ihre Lastvorgaben und Technikpläne; die oben beschriebenen aktuellen
+Änderungen gelten für XLSX. Beispiele im Plugin beginnen am nächsten Montag.
+Sports importiert gespeicherte Werte und wertet keine Formeln aus. Berechne die
+Datei in LibreOffice Calc neu und speichere sie vor dem Synchronisieren.
+Für die Vorbereitung per Webseite/CLI verwendest du XLSX und wandelst das
+fertige Ergebnis bei Bedarf in ODS um.

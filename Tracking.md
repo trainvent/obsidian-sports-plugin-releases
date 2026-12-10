@@ -10,6 +10,7 @@ training needs to change. For initial setup and sheet definitions, use the
    with what you did and clear unused sets.
 2. Enter actual minutes and notes. Update **Weight**: positive kg for added load,
    zero for unassisted bodyweight, negative kg for assistance, or blank if unknown.
+   XLSX templates default to 0 kg. Check the value before marking the session done.
    Optional assistance details belong in Notes.
 3. Select TRUE under **Session done**. FALSE or blank leaves the set inputs
    unrecorded. Positive Cal-Intervals rounds are recorded with Session done;
@@ -25,6 +26,11 @@ before completion it is planned weight, and after completion it is recorded weig
 Keep Recurring activities in Recurring. A calendar entry or watch recording does
 not complete a manual Daily session. Future results and unknown measurements stay
 blank; zero is a recorded value.
+
+In the current XLSX example, every T session includes Cal-Intervals. The bare
+`Cal-Intervals` line means a target of five rounds, including deload weeks; enter
+the rounds you actually completed in the Rounds cell. A plan target alone does
+not count as a recording.
 
 ### Notes and time entries
 
@@ -57,7 +63,8 @@ prove goal progress.
 
 ## Alternative Daily layouts
 
-The filled example uses A–E exercise groups; the blank template starts with A/B/C.
+Current downloads use A–E exercise groups in both the blank template and the
+filled example. Older templates may contain only A/B/C.
 Group names, Cal-Intervals, and five set columns are examples, not required exercise
 names or limits. The plugin reads the tab selected under **Tracking sheet**.
 Preserve the supplied layout while filling it. When redesigning, keep session IDs
