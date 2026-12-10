@@ -14,11 +14,11 @@ Finish, restore, and guide commands are available through the command palette.
 **Sources** contains **Workbook**, **Schedule**, **Smartwatch**, and **Sync**. Under Smartwatch, choose
 your **Device** first; only that device's settings are shown. Several devices can be active at once. Under Workbook,
 **Setup** holds the guide and templates; **Sheets** sets sheet names.
-**Display** controls the notes folder, charts and the dashboard. **Advanced → Set defaults** resets sync and display preferences and sets the Garmin and Google Health history to 90 days ago, keeping your notes folder, source setup, and data. **Advanced** also contains recovery tools.
+**Display** controls the notes folder, charts and the dashboard. **Advanced → Set defaults** restores sync and display preferences, selects **Training plan** when available, and sets the Garmin and Google Health history to 90 days ago. It also restores the Obsidian language for workbook downloads and collapses properties in open Sports notes. Your notes folder, source setup, training data and personal writing stay intact. **Advanced** also contains recovery tools.
 
 **Connect workbook** opens these settings directly, expands **Workbook**, and focuses the cloud-link field. Setup uses the same controls as later changes.
 
-Sports saves its language per vault. Changing Obsidian’s language does not rename notes automatically; use **Adapt to …** under **Sources** to adopt it explicitly. Sync finishes partial moves to the saved language and removes only empty old folders, preserving custom locations and personal writing.
+Sports starts with Obsidian's language and saves its language per vault. Changing Obsidian’s language does not rename notes automatically; use **Adapt to …** under **Sources** to adopt it explicitly. The workbook download language is a separate choice under **Workbook → Setup**. Sync finishes partial moves to the saved language and removes only empty old folders, preserving custom locations and personal writing.
 
 ## In this guide
 
@@ -33,7 +33,7 @@ Sports saves its language per vault. Changing Obsidian’s language does not ren
 
 ## Your notes
 
-Use your homepage embed or dashboard for recent progress and upcoming training, Log for past training days, and Analytics for trends. The four Analytics notes share navigation and a date-range selector. **Training plan** uses the start date from Strategy through today, including watch activities in that period. Sync the workbook after changing its start date. Plans and Strategy stay under Structure.
+Use your homepage embed or dashboard for recent progress and upcoming training, Log for past training days, and Analytics for trends. The four Analytics notes share navigation and a date-range selector. The default **Training plan** range uses the start date from Strategy through today, including watch activities in that period. Without a dated plan, the default is **Last 30 days**. A different range you select stays selected until you change it or reset preferences. Sync the workbook after changing its start date. Plans and Strategy stay under Structure.
 
 Workbook workout tiles show the training block and status in one compact header. Expand **Exercises**, **Results**, or **Context**; opening one closes the others. Results keeps the Plan/Result graph, while Context contains the related routine links and session notes. The dashboard and both homepage widgets share this layout.
 
@@ -216,7 +216,7 @@ points sit in front. The dashed line leaves the space between the ticks clear.
 
 Enable **Show schedule** to include the selected schedule in the dashboard and
 weekly notes. It is off by default; changing **Schedule source** enables it.
-Choose **Workbook recurrence** or **ICS calendar**. The inactive source is
+Choose **Workbook** or **ICS calendar**. The inactive source is
 not synchronized or displayed. Recurring entries describe plans, not completions.
 
 ### Connect an ICS calendar
