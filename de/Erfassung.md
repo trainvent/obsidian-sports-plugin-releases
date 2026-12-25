@@ -1,68 +1,23 @@
 # Training erfassen
 
-Nutze zuerst das mitgelieferte Trainingstagebuch-Layout. Passe es nur an, wenn sich die Art ändern soll,
-wie du Training erfasst. Für die Einrichtung und die Bedeutung der Blätter siehe die
-[Arbeitsmappen-Anleitung](Arbeitsmappe.md).
+Öffne das **Trainingstagebuch** im fertigen [Katalogplan](Trainingsplan-erstellen.md) oder in der [manuellen Arbeitsmappe](Arbeitsmappe.md). Jede Zeile steht für eine Einheit. Die vorausgefüllten Werte zeigen den Plan. Lass **Erledigt** bis zum Training frei.
 
-Die deutschen XLSX-Vorlagen verwenden deutsche Blatt-, Abschnitts- und Spaltennamen. Sports erkennt auch die englischen Entsprechungen.
-Inhalte wie Übungen, Titel, Vorgaben und Notizen schreibst du in jeder Sprache.
+## Eine Einheit erfassen
 
-## Eine Einheit in der mitgelieferten Arbeitsmappe erfassen
-
-1. Öffne die Zeile der Einheit in **Trainingstagebuch**. Ersetze nach dem Training die vorausgefüllten Satzwerte
-   durch das, was du gemacht hast, und leere nicht genutzte Sätze.
-2. Trage tatsächliche Minuten und Notizen ein. Unter **Gewicht** stehen positive kg für Zusatzlast,
-   null für Körpergewicht ohne Unterstützung, negative kg für Unterstützung oder leer für unbekannte kg.
-   Die XLSX-Vorlagen enthalten 0 kg als Vorgabe. Prüfe den Wert vor dem Erledigen.
-   Optionale Angaben zur Unterstützung gehören in Notizen.
-3. Wähle WAHR unter **Einheit erledigt**. FALSCH oder leer lässt die Satzeingaben
-   unerfasst. Positive Runden bei Cal-Intervals werden mit Einheit erledigt erfasst;
-   null oder leer bedeutet, dass der Zirkel nicht gemacht wurde.
-4. Trage optional **Anstrengung** ein, von 1 (leicht) bis 5 (sehr schwer).
-5. Berechne neu, falls deine Arbeitsmappe Formeln verwendet, speichere die Cloud-Datei und wähle dann
-   in Sports **Jetzt synchronisieren**.
-
-Einheit erledigt markiert in den mitgelieferten Dateien die ganze Einheit als erledigt. Eine eigene
-Status-Spalte gibt es dort nicht. Gewicht gilt für jeden Satz im Übungsabschnitt;
-vor dem Erledigen ist es das geplante Gewicht, danach das erfasste.
-
-Wiederkehrende Aktivitäten gehören in Wochenplan. Ein Kalendertermin oder eine Uhr-Aufzeichnung
-erledigt keine manuelle Einheit in Trainingstagebuch. Künftige Ergebnisse und unbekannte Messwerte bleiben
-leer; null ist ein erfasster Wert.
-
-Im aktuellen XLSX-Beispiel enthält jede T-Einheit Cal-Intervals. Die Zeile
-`Cal-Intervals` allein bedeutet fünf geplante Runden, auch in Entlastungswochen.
-Trage die tatsächlich absolvierten Runden in das Rundenfeld ein. Ein Planziel
-allein zählt noch nicht als Aufzeichnung.
-
-### Notizen und Zeitangaben
-
-Mit **Notizthema** ordnest du eine Reflexion zu. Allgemein bleibt bei der Einheit;
-Muscle-up, HSPU und Pistol erscheinen zusätzlich auf der gewählten Zielseite. Fertigkeiten A,
-Fertigkeiten B, T, Schwimmen, Laufen und Cal-Intervals führen zur passenden
-Routine. Wähle einen der vorgegebenen Werte; die englischen Entsprechungen werden ebenfalls erkannt. Notizen sind Kommentare, keine gemessenen Zielergebnisse.
-
-Für zeitbasierte Satzeingaben verwendest du eine Zahl in der Einheit der Vorgabe oder eine Dauer im Uhrzeitformat.
-Native Tabellenzeiten können als `mm:ss` erscheinen; gib `0:00:15` für
-fünfzehn Sekunden ein, damit die Tabelle es nicht als fünfzehn Minuten deutet.
+1. Prüfe Datum, Baustein und Plan. Passe **Tatsächliche Minuten** an und trage in jedes Satzfeld dein Ergebnis in der angegebenen Einheit ein. Für 20 Sekunden Haltedauer trägst du 20 ein.
+2. Trage für ausgelassene Sätze **0** ein. Lass zusätzliche Plätze frei. Im Katalogplan sind ungenutzte Felder grau. In der manuellen Mappe orientierst du dich an der Satzzahl im Plan.
+3. Prüfe die **Last** je Übung. 0 steht für Körpergewicht, eine positive Zahl für Zusatzgewicht und eine negative für Unterstützung. Ab Woche 9 sieht das Beispiel in A Barrendips mit 6 kg Gewichtsweste vor. Hast du ohne Weste trainiert, ändere die Last auf 0.
+4. Trage bei einem Zirkel die absolvierten Runden ein. Im Beispiel sind bei T1 und T2 jeweils fünf Runden Cal-Intervals geplant.
+5. Bewerte bei Bedarf die **Anstrengung** von 1 bis 5 und schreibe eine Notiz. Lass das Thema für die gesamte Einheit auf **Allgemein** oder wähle, falls angeboten, eine Übung, einen Zirkel oder eine Station. In der leeren Vorlage kannst du das Thema selbst eintragen.
+6. Wähle **Erledigt → Ja** oder trage `x` ein. Berechne die Mappe neu, speichere und schließe sie. Synchronisiere Sports. Termine und Uhraufzeichnungen bestätigen keine Tagebucheinträge.
 
 ## Ergebnis ansehen
 
-Wähle ein Datum im Dashboard oder öffne die datierte Tagesnotiz für Sätze, Notizen und die Abdeckung
-der Einheit. Für deinen Rückblick nutzt du die Wochennotiz, für Trends die **Statistik**.
-Die vollständige Übersicht der Notizen steht unter [Sports verwenden](Sports-verwenden.md#deine-notizen), die Skalen der Diagramme unter
-[Trainingsdiagramme](Sports-verwenden.md#trainingsdiagramme).
+Unter **Berechnungen** siehst du Soll und Ist je Übung. Fehlt ein Satzwert, kann das Ergebnis leer bleiben. Probiere den [Rechentest](Arbeitsmappe.md#das-beispiel-in-zwei-minuten-prüfen) aus.
 
-Nutzt du das Blatt Bewertung aus dem Beispiel, misst die Leistung, wie gut Zielwerte erreicht wurden;
-auch Teilergebnisse können eine Bewertung ergeben, prüfe daher **Erfasste Messwerte / Planned
-metrics**. Die gefühlte Anstrengung ändert die Leistung nicht. Formeln und Berechnungen
-sind unter [Bewertung und Übungsbibliothek](Arbeitsmappe.md#bewertung-und-übungsbibliothek) beschrieben.
+Öffne in Obsidian die Tagesnotiz für Sätze und Notizen. Unter **Auswertung → Überblick** findest du [Trainingstrends](Sports-verwenden.md#trainingsdiagramme). Prüfe im Blatt **Rückblick** die Wochenminuten, beantworte die vier Fragen und markiere **Reflektiert**. Du kannst auch in der Wochennotiz schreiben. Bei einer bearbeitbaren Nextcloud-Freigabe synchronisiert Sports Antworten und Häkchen in beide Richtungen.
 
-Für Übungstrends auf Zielseiten muss der Übungsname genau einer Bibliothekszeile
-mit eindeutiger **Übungs-ID** entsprechen. A), B), C) trennen Übungen auch dann,
-wenn eine Tabellenformel Zeilenumbrüche zusammenzieht. Nur ausdrücklich erledigte
-Übungen mit Zahlenwerten tragen zu Trends bei; ein erfasstes Workout allein
-beweist keinen Zielfortschritt.
+Zum [Planabschluss](Sports-verwenden.md#plan-abschließen-oder-wiederherstellen) siehst du alle Wochenrückblicke zusammen und schreibst den Planrückblick.
 
 ## Andere Trainingstagebuch-Layouts
 
@@ -171,7 +126,7 @@ Ergebnis in derselben Einheit. `Handstand-Gehen: 3 x 3 m` verwendet zum Beispiel
 in Metern, auch mit Dezimalwerten. Sports zeigt sie als Meter an.
 Das ausgefüllte Beispiel gewichtet die geplante Intensität nach Sätzen,
 ohne Zeit in Wiederholungen umzurechnen. Eine Laufaktivität,
-die nur in Wochenplan steht, verwendet ihr Feld Minuten und braucht keine Zeile in Bewertung.
+die nur in Wochenplan steht, verwendet ihr Feld Minuten und braucht keine Zeile in Berechnungen.
 
 Bei manueller gruppierter Erfassung liefert `A) Lockerer Lauf: 1 x 20 Minuten` ein Ziel in Minuten;
 ein reines Zahlenergebnis `22` bedeutet 22 Minuten. Auch die Uhrzeitform `22:00` bedeutet 22

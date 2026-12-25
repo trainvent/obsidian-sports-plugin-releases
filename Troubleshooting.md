@@ -28,6 +28,12 @@ has its own toggle. Automatic sync runs while Obsidian is open; closed apps and
 suspension stop or delay it. Garmin and Google Health refresh at most hourly.
 Failed downloads or invalid imports retain the previous dataset.
 
+## Workbook results or reviews are missing
+
+- **No diary yet** · The catalog starter needs [both processing steps](Create-training-plan.md). Save an ODS starter as XLSX first. The manual ODS template already includes Daily.
+- **Performance is empty** · Confirm **Done → Yes** and check every planned set. Enter 0 for a skipped set. Recalculate and save.
+- **A review stays in Obsidian** · Check the share allows editing in Nextcloud. Save and close the workbook, wait for the cloud copy to update and sync again. Look in **Review** for both tables. Older workbooks can have **Weekly** and a recap in **Strategy**.
+
 ## Check the import
 
 - Under **Sources → Workbook → Sheets**, check the exact tab names in **Strategy sheet**, **Tracking sheet**, and
@@ -87,8 +93,11 @@ custom locations stay intact. If two notes occupy a destination, both are kept;
 resolve that collision before retrying.
 
 **Finish plan** appears during the final plan week and opens the recap. Afterwards
-use **Archive plan** to move the notes. If recap upload fails, resolve the error
+select **Archive plan** at the bottom of the summary. If recap upload fails, resolve the error
 or unlock the workbook. Read-only shares keep the recap in the notes only.
+
+If the weekly table is missing from the summary, enable the **Bases** core plugin and check the **Weekly reviews** view in `Structure/Sports.base`.
+**Restore from folder** appears under **Sources → Workbook → Setup** when no plan or workbook is active. After restoration, look in the vault trash for `settings.md`.
 
 ## Connection problems
 

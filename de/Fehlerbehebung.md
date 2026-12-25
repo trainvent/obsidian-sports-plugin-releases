@@ -28,6 +28,12 @@ hat einen eigenen Schalter. Automatische Synchronisierung läuft, solange Obsidi
 Ruhezustand beenden oder verzögern sie. Garmin und Google Health werden höchstens stündlich automatisch aktualisiert.
 Fehlgeschlagene Downloads oder ungültige Importe behalten den bisherigen Datenstand.
 
+## Ergebnisse oder Rückblicke fehlen
+
+- **Tagebuch fehlt** · Die Startvorlage braucht [beide Katalogschritte](Trainingsplan-erstellen.md). Speichere eine ODS-Startvorlage vorher als XLSX. Die manuelle ODS-Vorlage enthält das Tagebuch bereits.
+- **Leistung bleibt leer** · Prüfe **Erledigt → Ja** und alle geplanten Satzfelder. Trage für ausgelassene Sätze 0 ein. Berechne die Datei neu und speichere sie.
+- **Rückblick bleibt nur in Obsidian** · Prüfe die Schreibrechte der Nextcloud-Freigabe. Speichere und schließe die Mappe, warte auf den Cloud-Abgleich und synchronisiere erneut. Beide Tabellen stehen unter **Rückblick**. Ältere Dateien können **Wochenrückblick** und den Planrückblick in **Strategie** enthalten.
+
 ## Import prüfen
 
 - Prüfe unter **Quellen → Arbeitsmappe → Blätter** und **Quellen → Zeitplan** die genauen Blattnamen in **Strategie-Blatt**, **Erfassungsblatt** und
@@ -87,9 +93,12 @@ zwei Notizen am Ziel zusammen, bleiben beide erhalten; kläre den Konflikt vor
 dem nächsten Versuch.
 
 **Plan abschließen** erscheint in der letzten Planwoche und öffnet den Rückblick.
-Danach führt **Plan archivieren** zur Ablage. Kann Sports den Planrückblick nicht
+Wähle unten in der Zusammenfassung **Plan archivieren**. Kann Sports den Planrückblick nicht
 übertragen, behebe den Fehler oder entsperre die Arbeitsmappe. Eine schreibgeschützte
 Freigabe behält den Rückblick nur in den Notizen.
+
+Fehlt die Wochentabelle in der Zusammenfassung, aktiviere das Obsidian-Kernmodul **Bases** und prüfe in `Struktur/Sports.base` die Ansicht **Wochenrückblicke**.
+**Aus Ordner wiederherstellen** erscheint unter **Quellen → Arbeitsmappe → Einrichtung**, wenn kein Plan und keine Arbeitsmappe aktiv sind. Nach der Wiederherstellung liegt `settings.md` im Papierkorb des Vaults.
 
 ## Verbindungsprobleme
 

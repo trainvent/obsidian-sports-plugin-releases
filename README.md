@@ -1,6 +1,10 @@
 <img align="right" src="assets/LeLogo_white.svg" alt="Trainvent logo" width="64" height="64">
 
+[Create your own training plan in the browser](Create-training-plan.md)
+
 ## Sports
+
+Workbook generation and integration, the Custom Workout Flow specification, related plugin features, tooling, tests and documentation were created or revised with AI assistance from OpenAI.
 
 <p><strong>Your training. Your progress. Your Obsidian vault.</strong></p>
 
@@ -40,8 +44,8 @@ calisthenics and street workout to running, swimming, and other sports.
 Sports keeps its selected language when Obsidian's language changes. Use the
 **Adapt to …** button in **Settings → Sports → Sources** to update the Sports
 interface and notes. Existing vaults choose their language there once after this update.
-Change the language of downloaded templates under
-**Settings → Sports → Sources → Workbook → Setup**.
+The catalog and workbook downloads follow Obsidian by default. Override this under
+**Settings → Sports → Advanced → Workbook language**.
 
 ## Install
 
@@ -64,7 +68,8 @@ Garmin integration is experimental and uses unofficial endpoints.
 
 Plans and results flow **workbook → Obsidian**: edit them in your spreadsheet and
 write reflections in Obsidian. Weekly reviews and the final plan recap sync both ways
-with **Weekly** and **Strategy → Plan recap** when the Nextcloud share allows editing.
+on editable Nextcloud shares. Catalog plans and both manual formats keep both tables in **Review**.
+Older workbooks can use **Weekly** and **Strategy → Plan recap**.
 Sports changes only the review and recap cells; plans and recorded results stay in the workbook.
 Charts render locally without another community plugin or chart service.
 
@@ -74,18 +79,23 @@ Select **Connect workbook** on an empty dashboard to open Sports settings with
 **Workbook** expanded and the cloud-link field focused. Setup and later changes
 use the same controls.
 
-1. Open **Settings → Sports → Sources → Workbook → Setup → Open guide**. Read
+For a guided plan, open **Settings → Sports → Sources → Workbook → Setup**.
+Select **Create a training plan → Open catalog**.
+The download button beside it saves the [short guide](Create-training-plan.md).
+The catalog processes your file locally in the browser. After generating the diary, continue at step 4 below.
+
+1. To adapt a spreadsheet directly, select **Setup → Create manually → Workbook guide → Open guide**. Read
    [Workbook.md](Workbook.md) before adapting a file; **Open guide** shows it on
    [sports.trainvent.com/docs](https://sports.trainvent.com/docs/), and **Download** saves it as a file.
-2. Under **Setup**, choose **Language and calculation mode**, then download the XLSX or ODS
+2. Under **Create manually**, download the XLSX or ODS
    **Blank template** to build your own plan or **Example workbook** to learn from a filled plan.
 3. Use the guide to fill or adapt the file to your goals, availability, equipment,
    and preferred activities. You can do this yourself or give the file and guide
-   to your chatbot. Keep future results blank.
+   to your chatbot. Leave **Done** empty for future sessions.
 4. Upload the completed file to Nextcloud or another service with an HTTPS
    download link. Paste it into **Cloud file**; add the **Share password** if the share has one.
    Keep the sheet mappings under **Sheets** and **Schedule** at **Strategy**, **Daily**,
-   **Weekly**, and **Recurring**.
+   **Weekly**, and **Recurring**. Sports recognizes **Review** automatically in current files. **Recurring** is optional.
 5. Select the sync icon at the top of **Sources**, then run **Sports: Open dashboard**
    from the command palette or the ribbon.
 6. Record training in the workbook, recalculate and save if it uses formulas,
@@ -95,7 +105,7 @@ use the same controls.
 
 ## Add training to your dashboard
 
-For today’s training, upcoming sessions, and links to This week, Stats, and Log:
+For today’s training, upcoming sessions, and links to This week, Overview, and Log:
 
 ````markdown
 ```sports-dashboard
@@ -128,21 +138,13 @@ stay in your vault as your own notes; Sports no longer updates them.
 
 | Starting point | XLSX | ODS |
 | --- | --- | --- |
-| Template for website/CLI preparation — recommended | [XLSX](templates/Training-Template.xlsx) | [ODS](templates/Training-Template.ods) |
-| Ready-made CLI example | [XLSX](templates/Training-Example.xlsx) | [ODS](templates/Training-Example.ods) |
-| Template with live spreadsheet extraction | [XLSX](templates/Training-Template-Standalone.xlsx) | [ODS](templates/Training-Template-Standalone.ods) |
-| Same example with live spreadsheet extraction | [XLSX](templates/Training-Example-Standalone.xlsx) | [ODS](templates/Training-Example-Standalone.ods) |
+| Blank template | [XLSX](templates/Training-Template.xlsx) | [ODS](templates/Training-Template.ods) |
+| Example plan | [XLSX](templates/Training-Example.xlsx) | [ODS](templates/Training-Example.ods) |
 
-Both routes share Library data and scoring rules. Reprepare the preferred workbook
-after changing its exercise plan. The standalone workbook updates from the plan
-inside the spreadsheet and supports 48 sessions, five exercise slots with five
-sets each, and one fixed workout. Units come from Library. Both templates have
-empty training inputs and include the example's catalogue selection; examples
-contain a 12-week plan with empty result fields. Recalculate and save before syncing.
+These are standalone files. They include **Daily**, **Calculations** and **Review**. The example has 48 sessions over 12 weeks, 30 exercises and no completed workouts. Try the [two-minute check](Workbook.md#test-the-example-in-two-minutes) on a copy. The gear beside **Blank template** in Sports lets you include **Recurring**. For a diary sized to your own plan, start with the [catalog starter](Create-training-plan.md).
 
-Both calculation modes are available as XLSX and ODS. Use ODS with LibreOffice Calc.
-The latest layout, zero-weight defaults and technique-session updates are currently
-XLSX-only; ODS downloads retain their previous layout and defaults.
+The files linked here use kilograms. To use pounds, create an XLSX in Sports
+and choose **Pounds (lb)**.
 
 ## Optional connections
 
@@ -158,15 +160,11 @@ XLSX-only; ODS downloads retain their previous layout and defaults.
 
 ## Finish a plan
 
-In the final plan week, select **Finish plan** in the dashboard calendar. Sports opens
-`Summary.md` with your plan totals and recap prompts. Write your reflections there;
-the answers sync with the **Plan recap** table in your Strategy sheet.
-
-Return to the calendar and select **Archive plan** to choose the finished plan's
-folder. The summary and detailed notes stay together. Editable Nextcloud shares
-support two-way recap sync; read-only shares keep your written summary in the notes.
-Sports syncs the recap again immediately before moving the notes. Conflicts, locks
-and failed transfers block archiving; read-only shares keep the summary in the notes.
+In the final week, select **Finish plan** in the dashboard calendar. In `Summary.md`,
+check the weekly reviews and **Reviewed** boxes, then answer the six recap questions.
+Select **Archive plan** at the bottom of the summary and choose a folder.
+Sports syncs the recap again before moving the notes together. A lock or failed
+transfer stops the move. With a read-only link your answers stay in the notes.
 If both copies changed, Sports asks which answers to keep before archiving.
 
 ## Current limits
@@ -187,7 +185,7 @@ External requests start after you add a cloud file, select an ICS
 calendar with a subscription link, add a cloud folder, or connect Garmin or Google Health. Google Health data is read from Google's
 Health API (`health.googleapis.com`) with read-only access to activity and fitness data. Cloud folder syncs download only the configured HTTPS source and never upload to or edit it.
 Cloud file sync downloads the workbook; when its Nextcloud share allows editing, Sports also uploads it
-with only weekly review cells or Strategy recap answers changed. A share password is kept in Obsidian's secret storage. Share URLs are saved in plugin settings and may grant access to
+with only weekly review cells or plan recap answers changed. A share password is kept in Obsidian's secret storage. Share URLs are saved in plugin settings and may grant access to
 anyone with the link. The generated template is offered as a browser download;
 the plugin does not read or write files outside the vault.
 
@@ -196,7 +194,7 @@ in vault-local plugin settings. These may travel with your vault sync provider.
 Generated notes and guides are written through Obsidian's vault API.
 To find Sports notes you moved while the plugin was off, Sports checks the file list and
 Obsidian's cached note properties for its own `sports_id` and `sports_uid`; it does not read
-other notes. It writes to the clipboard only when you select a copy button and never reads it.
+other notes. Sports does not read or write the system clipboard.
 Finished-plan `settings.md` files retain the workbook link, imported plan, and
 generated-section baselines in the archive folder. Recovery copies retain full
 note contents in hidden plugin storage. These files may travel with vault sync

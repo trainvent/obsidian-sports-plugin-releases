@@ -1,5 +1,7 @@
 <img align="right" src="assets/LeLogo_white.svg" alt="Trainvent-Logo" width="64" height="64">
 
+[Eigenen Trainingsplan im Browser erstellen](de/Trainingsplan-erstellen.md)
+
 ## Sports
 
 <p><strong>Dein Training. Dein Fortschritt. Dein Obsidian-Vault.</strong></p>
@@ -33,15 +35,15 @@ in einem Obsidian-Dashboard, mit verknüpften Notizen für Ziele, Fortschritt
 und wöchentliche Reflexion. Bring eine XLSX- oder ODS-Arbeitsmappe mit und mach sie zu deiner – von
 Calisthenics und Street Workout bis Laufen, Schwimmen und anderen Sportarten.
 
-Die Statistik ergänzt Wochenbalken um Sportanteile; die eigene Notiz Aktivität zeigt
-eine tägliche Heatmap. Auf Zielseiten lassen sich vergleichbare erledigte Übungswerte
+Unter **Auswertung → Überblick** siehst du Wochenumfang und Sportanteile. Die **Heatmap**
+zeigt pro Tag die Trainingsminuten als gestapelte Säule. Auf Zielseiten lassen sich vergleichbare erledigte Übungswerte
 über sprachunabhängige Übungs-IDs verfolgen.
 
 Sports behält seine gewählte Sprache, wenn sich die Sprache von Obsidian ändert.
 Mit **An … anpassen** unter **Einstellungen → Sports → Quellen** passt du die
 Sports-Oberfläche und Notizen bewusst an. Bestehende Vaults wählen dort nach diesem Update einmal ihre Sprache.
-Die Sprache heruntergeladener Vorlagen kannst du unter
-**Einstellungen → Sports → Quellen → Arbeitsmappe → Einrichtung** ändern.
+Katalog und Downloads folgen standardmäßig der Obsidian-Sprache. Unter
+**Einstellungen → Sports → Erweitert → Sprache der Arbeitsmappe** kannst du eine andere Sprache wählen.
 
 ## Installieren
 
@@ -64,8 +66,8 @@ Die Garmin-Anbindung ist experimentell und nutzt inoffizielle Schnittstellen.
 
 Pläne und Ergebnisse fließen **Arbeitsmappe → Obsidian**: Du bearbeitest sie in deiner Tabelle und
 schreibst Reflexionen in Obsidian. Wochenrückblicke und der abschließende Planrückblick synchronisieren sich
-in beide Richtungen mit **Wochenrückblick** und **Strategie → Planrückblick**, wenn die Nextcloud-Freigabe
-Bearbeiten erlaubt. Sports ändert nur die Rückblick-Zellen; Pläne und erfasste Ergebnisse bleiben in der Arbeitsmappe.
+bei bearbeitbaren Nextcloud-Freigaben in beide Richtungen. Katalogpläne und beide manuellen Dateiformate enthalten beide Tabellen
+im Blatt **Rückblick**. Ältere Dateien nutzen teilweise **Wochenrückblick** und **Strategie → Planrückblick**. Sports ändert nur die Rückblick-Zellen; Pläne und erfasste Ergebnisse bleiben in der Arbeitsmappe.
 Diagramme werden lokal gezeichnet, ohne weiteres Community-Plugin oder Diagrammdienst.
 
 ## Loslegen
@@ -74,18 +76,22 @@ Wähle auf dem leeren Dashboard **Arbeitsmappe verbinden**. Sports öffnet die E
 klappt **Arbeitsmappe** auf und setzt den Cursor ins Cloud-Link-Feld. Einrichtung und
 spätere Änderungen nutzen dieselben Felder.
 
-1. Öffne **Einstellungen → Sports → Quellen → Arbeitsmappe → Einrichtung → Anleitung öffnen**. Lies
+Für einen eigenen Plan öffne **Einstellungen → Sports → Quellen → Arbeitsmappe → Einrichtung**.
+Wähle **Trainingsplan erstellen → Katalog öffnen**.
+Der Katalog verarbeitet die Datei lokal im Browser. Folge der [Kurzanleitung](de/Trainingsplan-erstellen.md)
+und fahre nach dem Erstellen des Tagebuchs bei Schritt 4 fort.
+
+1. Wenn du direkt mit der vollständigen Vorlage arbeiten möchtest, wähle **Einrichtung → Manuell erstellen → Arbeitsmappen-Anleitung → Anleitung öffnen**. Lies
    [Arbeitsmappe.md](de/Arbeitsmappe.md), bevor du eine Datei anpasst; **Anleitung öffnen** zeigt sie auf
    [sports.trainvent.com/de/docs](https://sports.trainvent.com/de/docs/), **Herunterladen** speichert sie als Datei.
-2. Wähle unter **Einrichtung → Sprache und Berechnungsgrad** die Sprache und Berechnungsart.
-   Lade dann die **Leere Vorlage** oder die **Beispiel-Arbeitsmappe** als XLSX oder ODS herunter.
+2. Lade unter **Manuell erstellen** die **Leere Vorlage** oder die **Beispiel-Arbeitsmappe** als XLSX oder ODS herunter.
 3. Fülle die Datei mithilfe der Anleitung aus oder passe sie an deine Ziele, deine verfügbare Zeit, deine Ausrüstung
    und deine Sportarten an. Das kannst du selbst tun oder Datei und Anleitung
-   deinem Chatbot geben. Lass künftige Ergebnisse leer.
+   deinem Chatbot geben. Lass **Erledigt** für künftige Einheiten frei.
 4. Lade die fertige Datei zu Nextcloud oder einem anderen Dienst mit HTTPS-Download-Link hoch. Füge den Link unter
    **Cloud-Datei** ein; hat die Freigabe ein Passwort, trag es unter **Freigabe-Passwort** ein. Lass die
    Blattzuordnungen unter **Blätter** und **Zeitplan** auf **Strategie**, **Trainingstagebuch**,
-   **Wochenrückblick** und **Wochenplan**.
+   **Wochenrückblick** und **Wochenplan**. Sports erkennt **Rückblick** in aktuellen Dateien automatisch. **Wochenplan** ist optional.
 5. Wähle das Synchronisieren-Symbol oben unter **Quellen** und dann in der Befehlspalette oder der Seitenleiste
    **Sports: Dashboard öffnen**.
 6. Erfasse Training in der Arbeitsmappe, berechne neu und speichere, falls sie Formeln verwendet,
@@ -95,7 +101,7 @@ spätere Änderungen nutzen dieselben Felder.
 
 ## Training im Dashboard anzeigen
 
-Für das heutige Training, anstehende Einheiten und Links zu Diese Woche, Statistik und Protokoll:
+Für das heutige Training, anstehende Einheiten und Links zu Diese Woche, Überblick und Protokoll:
 
 ````markdown
 ```sports-dashboard
@@ -127,22 +133,13 @@ Versionen bleiben als deine eigenen Notizen im Vault; Sports aktualisiert sie ni
 
 | Ausgangspunkt | XLSX | ODS |
 | --- | --- | --- |
-| Vorlage für Webseite/CLI — empfohlen | [XLSX](templates/Training-Vorlage.xlsx) | [ODS](templates/Training-Vorlage.ods) |
-| Fertiges CLI-Beispiel | [XLSX](templates/Training-Beispiel.xlsx) | [ODS](templates/Training-Beispiel.ods) |
-| Vorlage mit direkter Berechnung in der Tabelle | [XLSX](templates/Training-Vorlage-Direkt.xlsx) | [ODS](templates/Training-Vorlage-Direkt.ods) |
-| Derselbe Beispielplan mit direkter Berechnung | [XLSX](templates/Training-Beispiel-Direkt.xlsx) | [ODS](templates/Training-Beispiel-Direkt.ods) |
+| Leere Vorlage | [XLSX](templates/Training-Vorlage.xlsx) | [ODS](templates/Training-Vorlage.ods) |
+| Beispielplan | [XLSX](templates/Training-Beispiel.xlsx) | [ODS](templates/Training-Beispiel.ods) |
 
-Beide Wege nutzen dieselbe Bibliothek und dieselben Bewertungsregeln. Bereite die
-empfohlene Mappe nach Änderungen am Übungsplan erneut vor. Die Direkt-Variante
-übernimmt Planänderungen in der Tabelle und unterstützt 48 Einheiten, fünf
-Übungsplätze mit je fünf Sätzen und ein festes Workout. Einheiten kommen aus der
-Bibliothek. Beide Vorlagen haben leere Trainingseingaben und die Katalogauswahl
-des Beispiels. Die Beispiele enthalten einen 12-Wochen-Plan mit leeren
-Ergebnisfeldern. Vor dem Synchronisieren neu berechnen und speichern.
+Diese Dateien enthalten **Trainingstagebuch**, **Berechnungen** und **Rückblick**. Das Beispiel umfasst 48 Einheiten in zwölf Wochen und 30 Übungen. Alle Einheiten sind offen. Probiere den [zweiminütigen Rechentest](de/Arbeitsmappe.md#das-beispiel-in-zwei-minuten-prüfen) an einer Kopie aus. Über das Zahnrad neben **Leere Vorlage** in Sports kannst du den **Wochenplan** hinzufügen. Für ein Tagebuch mit flexibler Größe starte mit der [Katalogvorlage](de/Trainingsplan-erstellen.md).
 
-Beide Berechnungsgrade gibt es als XLSX und ODS. Verwende ODS mit LibreOffice Calc.
-Das aktuelle Layout, vorbelegte Gewichtsnullen und die angepassten Technikeinheiten
-gelten vorerst nur für XLSX; ODS-Downloads behalten ihr bisheriges Layout und ihre Vorgaben.
+Die hier verlinkten Dateien verwenden Kilogramm. Für Pfund erstelle in Sports
+eine XLSX und wähle **Pfund (lb)**.
 
 ## Optionale Verbindungen
 
@@ -158,14 +155,12 @@ gelten vorerst nur für XLSX; ODS-Downloads behalten ihr bisheriges Layout und i
 
 ## Einen Plan abschließen
 
-Wähle in der letzten Planwoche **Plan abschließen** im Dashboard-Kalender. Sports öffnet
-`Summary.md` mit deinen Plankennzahlen und den Fragen zum Planrückblick. Schreibe dort
-deine Gedanken auf; die Antworten werden mit dem **Planrückblick** im Strategie-Blatt synchronisiert.
-
-Kehre zum Kalender zurück und wähle **Plan archivieren**, um den Zielordner auszuwählen.
-Zusammenfassung und detaillierte Notizen bleiben zusammen. Bearbeitbare Nextcloud-Freigaben
-unterstützen die Synchronisierung in beide Richtungen. Bei schreibgeschützten Freigaben bleibt
-deine Zusammenfassung in den Notizen. Wurden beide Fassungen geändert, fragt Sports vor dem
+Wähle in der letzten Planwoche **Plan abschließen** im Dashboard-Kalender. Prüfe in
+`Zusammenfassung.md` die Wochenrückblicke und die Häkchen unter **Reflektiert**.
+Beantworte die sechs Fragen und wähle unten **Plan archivieren** und den Zielordner.
+Sports synchronisiert den Planrückblick erneut, bevor es die Notizen gemeinsam verschiebt.
+Eine Sperre oder ein Übertragungsfehler stoppt den Vorgang. Bei schreibgeschützten
+Freigaben bleiben deine Antworten in den Notizen. Wurden beide Fassungen geändert, fragt Sports vor dem
 Archivieren, welche Antworten du behalten möchtest.
 
 ## Aktuelle Grenzen
@@ -193,8 +188,7 @@ in den Plugin-Einstellungen im Vault gespeichert. Sie können mit deinem Vault-S
 Erstellte Notizen und Anleitungen werden über die Vault-Schnittstelle von Obsidian geschrieben.
 Um Sports-Notizen wiederzufinden, die du bei ausgeschaltetem Plugin verschoben hast, prüft Sports die
 Dateiliste und die von Obsidian zwischengespeicherten Eigenschaften auf seine eigenen `sports_id` und
-`sports_uid`; andere Notizen liest es nicht. In die Zwischenablage schreibt es nur, wenn du eine
-Kopieren-Schaltfläche wählst, und liest sie nie.
+`sports_uid`; andere Notizen liest es nicht. Sports liest und beschreibt die Zwischenablage nicht.
 Die Dateien `settings.md` abgeschlossener Pläne behalten Link zur Arbeitsmappe, importierten Plan und
 Grundlagen der erstellten Abschnitte im Archivordner. Sicherungskopien behalten den vollständigen
 Notizinhalt im versteckten Plugin-Speicher. Diese Dateien können mit Vault-Synchronisierung
