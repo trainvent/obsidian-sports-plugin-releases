@@ -5,20 +5,30 @@ in die Arbeitsmappe ein und schreibe eigene Kommentare außerhalb der erstellten
 
 Das Dashboard zeigt Montag bis Sonntag. Mit den Pfeilen wechselst du wochenweise,
 **Heute** springt zurück zu heute, und ein Tag in der Leiste zeigt seine Einheiten.
-**Diese Woche**, **Überblick**, **Protokoll** und **Pläne**
+**Diese Woche**, **Auswertung**, **Protokoll** und **Pläne**
 öffnen die Wochennotiz, die Trends, das Trainingsprotokoll und die Pläne. Das Zahnrad öffnet die Sports-Einstellungen.
 Abschließen, Wiederherstellen und die Anleitungen erreichst du über die Befehlspalette.
+
+Arbeitsmappe, Kalender und Uhr funktionieren unabhängig voneinander. Du kannst eine Quelle allein oder mehrere gemeinsam nutzen:
+
+- Die Arbeitsmappe liefert Trainingsplan und manuell eingetragene Ergebnisse.
+- Der Kalender liefert geplante Aktivitäten und die Wochenplanung.
+- Die Uhr liefert aufgezeichnete Aktivitäten und deren verfügbare Messwerte.
+
+Navigation und neu erstellte Notizen richten sich nach den vorhandenen Daten. Kalenderpläne allein erzeugen keine Messwertdiagramme; fehlende Tempo-, Puls- oder Kraftwerte erzeugen keine leeren Diagrammabschnitte. Bestehende Notizen und eigene Texte bleiben erhalten. Ohne Quelle führt dich das Dashboard zu den Einstellungen.
 
 ## Einstellungen
 
 **Quellen** enthält **Arbeitsmappe**, **Zeitplan**, **Armbanduhr** und **Synchronisieren**. Unter Armbanduhr wählst du zuerst
-dein **Gerät**; danach erscheinen nur dessen Einstellungen. Mehrere Geräte können gleichzeitig aktiv sein. Unter Arbeitsmappe
-liegen in **Einrichtung** die Anleitung und die Vorlagen, in **Blätter** die Blattnamen.
+dein **Gerät**; danach erscheinen nur dessen Einstellungen. Mehrere Geräte können gleichzeitig aktiv sein. Öffne **Arbeitsmappe → Einrichtung → Katalog öffnen** für die geführte Planung.
+Wenn du die Tabelle selbst aufbauen möchtest, klappe **Manuell erstellen** auf. Dort findest du die Arbeitsmappen-Anleitung, die leere Vorlage und das Beispiel. Unter **Blätter** legst du die Blattnamen fest.
 **Anzeige** steuert Notizordner, Diagramme und Dashboard. **Erweitert → Standardwerte setzen** stellt Synchronisierungs- und Anzeigeeinstellungen wieder her, wählt bei vorhandenem Plan **Trainingsplan** als Zeitraum und setzt den Verlauf von Garmin und Google Health auf vor 90 Tagen. Die Downloadsprache folgt danach wieder Obsidian; Eigenschaften geöffneter Sports-Notizen klappen ein. Notizordner, Quellen, Trainingsdaten und eigene Texte bleiben erhalten. **Erweitert** enthält außerdem die Wiederherstellungswerkzeuge.
 
 **Arbeitsmappe verbinden** öffnet direkt diese Einstellungen, klappt **Arbeitsmappe** auf und fokussiert das Cloud-Link-Feld. Eine zusätzliche Einrichtungsbox gibt es nicht.
 
-Sports übernimmt anfangs die Obsidian-Sprache und speichert seine Sprache pro Vault. Ein Sprachwechsel in Obsidian benennt Notizen nicht automatisch um. **An … anpassen** unter **Quellen** übernimmt die neue Sprache ausdrücklich. Die Downloadsprache der Arbeitsmappen wählst du getrennt unter **Arbeitsmappe → Einrichtung**. Synchronisieren beendet unvollständige Verschiebungen zur gespeicherten Sprache und entfernt nur leere alte Ordner; eigene Speicherorte und persönliche Texte bleiben erhalten.
+Sports übernimmt anfangs die Obsidian-Sprache und speichert seine Sprache pro Vault. Ein Sprachwechsel in Obsidian benennt Notizen nicht automatisch um. **An … anpassen** unter **Quellen** übernimmt die neue Sprache ausdrücklich. Synchronisieren beendet unvollständige Verschiebungen zur gespeicherten Sprache und entfernt nur leere alte Ordner; eigene Speicherorte und persönliche Texte bleiben erhalten.
+
+Unter **Erweitert → Sprache der Arbeitsmappe** folgt **Wie Obsidian** der aktuellen Sprache von Obsidian. Du kannst auch Deutsch oder Englisch festlegen. Diese Auswahl gilt für den Katalog, beide Markdown-Downloads, Vorlagen und Beispiele. **Anleitung öffnen** verwendet die Sprache von Sports.
 
 ## In dieser Anleitung
 
@@ -43,20 +53,20 @@ Nachdem du über eine Woche nachgedacht hast, hake **reviewed** in den Eigenscha
 
 | Pfad | Inhalt |
 | --- | --- |
-| `Struktur/Sports.base` (vorhandene Übersicht) | Sortierbare Ansichten für Wochen und Routinen über Notizeigenschaften |
-| `Auswertung/Heatmap.md` | Kalender und tägliche Sportlinien mit Details zum gewählten Tag |
+| `Struktur/Sports.base` | Wochen, Routinen, Tage und Wochenrückblicke |
+| `Auswertung/Heatmap.md` | Kalender und gestapelte Tagessäulen mit Details zum gewählten Tag |
 | `Auswertung/Überblick.md` | Gemeinsamer Wochenumfang und Sportanteile |
 | `Journal/Wochen/JJJJ-MM-TT.md` | Wichtigste Notiz für Wochenplanung, Ergebnisse und Rückblick |
 | `Struktur/Pläne.md` | Ziele, wöchentliche Steigerung und anstehende Einheiten |
 | `Struktur/Strategie.md` | Programmaufbau und wiederkehrender Zeitplan |
 | `Protokoll.md` | Trainingseinträge: Wähle das Datum für die Tagesnotiz oder den Trainingsnamen für die Routine |
 | `Journal/Tage/JJJJ-MM-TT.md` | Details der Einheiten, Sätze, Aufzeichnungen und eigene Reflexion |
-| `Auswertung/Kraft.md` | Fortschrittskarten für Zug, Drücken und Statisch; Kraftumfang und Vorgabenvergleich |
+| `Auswertung/Kraft.md` | Fortschritt nach Bewegungsmuster und bei Isolationsübungen nach Muskelgruppe; Kraftumfang und Vorgabenvergleich |
 | `Auswertung/Ausdauer.md` | Erfasster Ausdauerumfang sowie Lauf- und Schwimmpace |
 | `Ziele/<goal_id>.md` | Zielwerte, zugeordnete Ergebnisse, passende Aktivitäten und Rückblicke |
 | `Routinen/` | Erklärungen, Übungen und Steigerungen je Routine; verlinkt aus Plänen und Protokoll |
 
-Wochennotizen gibt es für die aktuelle Woche, für importierte Einheiten und für Week plans.
+Wochennotizen gibt es für die aktuelle Woche, für importierte Einheiten und für die Wochen im Blatt **Rückblick**.
 Tagesnotizen unter Journal gibt es für heute und frühere Tage mit Einträgen aus Arbeitsmappe oder Uhr
 sowie für aktivierte Kalendertermine. Öffnest du im Dashboard einen künftigen Tag, entsteht auch dessen geplante Tagesnotiz. Plane in Journal/Wochen; im Protokoll findest du die erfassten Tage.
 Zielkategorien unterscheiden Entwicklung und Erhaltung; beide können Ergebnisse aus der Arbeitsmappe
@@ -64,13 +74,13 @@ und Uhr-Aktivitäten nutzen. Die Zuordnung der Quellen legst du in Strategie fes
 
 Das importierte Training verwaltet Sports. Schreibe eigene Beobachtungen in die Abschnitte für Reflexion oder Rückblick darunter. Erledigt-Status aus der Arbeitsmappe, Uhr-Aufzeichnungen und erreichte Ziele sind voneinander unabhängig.
 
-Du kannst verwaltete Notizen innerhalb des Vaults umbenennen oder verschieben. Lösche eine optionale erstellte Notiz, damit sie nicht mehr aktualisiert wird; **Einstellungen → Sports → Erweitert → Fehlende Notizen neu erstellen** stellt gelöschte Seiten wieder her. Routinen erscheinen nur, wenn sie in deinem Plan oder im importierten Training vorkommen. Ältere Notizen bleiben mit deinem Text erhalten, wenn ihre Routine den Plan verlässt.
+Du kannst verwaltete Notizen innerhalb des Vaults umbenennen oder verschieben. Lösche eine optionale erstellte Notiz, damit sie nicht mehr aktualisiert wird; **Einstellungen → Sports → Erweitert → Fehlende Notizen neu erstellen** stellt gelöschte Seiten wieder her. Routinen erscheinen nur, wenn sie in deinem Plan oder im importierten Training vorkommen. Entfällt eine Routine, verschiebt Sports ihre unveränderte Notiz in den lokalen Papierkorb. Notizen mit eigenen Ergänzungen bleiben unter `Archive/Previous routines/` erhalten. Ein Notizbezug auf eine Übung erzeugt keine zusätzliche Routine.
 
 Die frühere Übersicht im Wurzelordner, der Kalender, der Routinen-Index und der separate Tagesindex werden nicht mehr erstellt. Die aktuelle Übersichtsseite ist `Auswertung/Überblick.md`. Eine unveränderte Übersicht ohne eigenen Text wird entfernt; angepasste Kopien werden archiviert. Andere vorhandene Kopien bleiben in `Archive/Previous pages/` erhalten, einschließlich deines Textes. Strategie und die ausführlichen Diagrammseiten bleiben verfügbar.
 
 ## Eigenschaften und Tags
 
-Beim Laden klappt Sports den normalen Eigenschaftenbereich einmal in Sports-Notizen ein, die mit dem Arbeitsbereich wiederhergestellt werden. Du kannst ihn wie gewohnt öffnen; spätere Entscheidungen bleiben für die Sitzung unberührt.
+Beim Öffnen einer Sports-Notiz klappt Sports die Eigenschaften ein. Das gilt auch für wiederhergestellte Tabs. Wenn du die Eigenschaften aufklappst, bleiben sie offen, bis du die Notiz wechselst oder die Standardwerte zurücksetzt.
 
 Das Dashboard und die Einbettung auf deiner Startseite dienen der Navigation. Überblick und Anleitungen verweisen über die Eigenschaft **related** auf zugehörige Notizen; die Pläne verlinken Routinen und datierte Einheiten. Links stehen dort, wo sie eine Beziehung beschreiben: Ziel-Links in den Eigenschaften
 der Routinen, ein Link zur Wochennotiz an jedem Tag und datierte Links in Protokoll und Plänen.
@@ -81,11 +91,11 @@ der Routinen, ein Link zur Wochennotiz an jedem Tag und datierte Links in Protok
 | `Ziele/<goal_id>.md` | `goal_id`, `category`, `garmin_types` | Tabelle Goals und aufgelöste Quellenzuordnung |
 | `Routinen/<Name>.md` | `targets` (Liste von Ziel-Links) | Beziehungen zwischen Teilen und Zielen; Lauf- und Schwimmziele |
 | `Journal/Tage/JJJJ-MM-TT.md` | `date`, `week` (Link zur Wochennotiz) | Datum des Eintrags und seine Woche ab Montag |
-| `Journal/Wochen/JJJJ-MM-TT.md` | `week_start`, `week_end`, `program_week`, `phase` | Kalenderdaten und passende Zeile in Week plans |
+| `Journal/Wochen/JJJJ-MM-TT.md` | `week_start`, `week_end`, `program_week`, `phase` | Kalenderdaten und zugehörige Planwoche |
 
 Zielkategorien erscheinen als **Entwicklung** oder **Erhaltung**. Ausgangswert, Ziel und
 Teststandard stehen im Text der Zielnotiz. Leere optionale Eigenschaften entfallen;
-eine Woche ohne Zeile in Week plans hat zum Beispiel weder program_week noch phase.
+eine Woche außerhalb des Plans hat zum Beispiel weder program_week noch phase.
 
 Die Eigenschaften einer Routine können so aussehen:
 
@@ -120,8 +130,12 @@ Tags und behält deine eigenen. Für eigene Gruppen verwendest du eigene Tag-Nam
 
 ### Wochen und Routinen durchsuchen
 
-Wenn du die frühere Sports-Übersicht genutzt hast, liegt sie jetzt in `Struktur/Sports.base`. Ihre
-Ansicht **Weeks** zeigt Daten, Programmwoche und Phase; **Routines** zeigt verknüpfte Ziele.
+Beim ersten Planimport erstellt Sports `Struktur/Sports.base`, sofern noch keine Base vorhanden ist.
+Die Ansicht **Wochen** zeigt unter anderem geplante und tatsächliche Minuten. **Tage** verlinkt
+die zugehörige Woche und **Routinen** die Trainingsziele. **Wochenrückblicke** zeigt pro Planwoche das Häkchen **Reflektiert** und die vier
+Antworten. Bearbeite sie in der Wochennotiz. Sports übernimmt sie in die Eigenschaften
+und bettet diese Ansicht beim Planabschluss in die Zusammenfassung ein.
+Vorhandene Bases behalten ihre eigenen Ansichten.
 Aktiviere das Kern-Plugin **Bases**, um diese sortierbaren Tabellen zu nutzen. Nur Notizen
 in deinem aktuellen Sports-Ordner werden berücksichtigt; Sicherungen und der Routinen-Index sind ausgeschlossen.
 
@@ -166,16 +180,14 @@ zusätzlichen Minuten entfernt, wenn je ein Eintrag mit positiver Dauer anhand v
 Datum und erkannter Sportart eindeutig zusammenpasst. Mehrdeutige Zuordnungen
 bleiben getrennt. Quellen und Anstrengungs-/HF-Vergleiche sind eingeklappt verfügbar.
 
-**Heatmap** verbindet den Tageskalender mit Sportlinien und den Einheiten des
-gewählten Tages. Leere Felder bedeuten keine erfassten Minuten, nicht bestätigte Ruhe.
+**Heatmap** zeigt pro Tag eine Säule mit den gesamten Trainingsminuten. Die Sportart mit den meisten Minuten steht jeweils unten. Wähle einen Tag im Kalender oder im Diagramm, um seine Einheiten zu sehen. Leere Felder bedeuten, dass keine Minuten erfasst wurden.
 
-**Kraft** beginnt mit Karten für Zug, Drücken und Statisch. Die Katalogreferenz in
-der Bibliothek liefert die Zuordnung; lokale Übungen benötigen eine explizite
-Kraftrichtung. Unbekannte Zuordnungen sowie Dehn- und Ausdauerübungen aus dem
-Katalog liefern keine Kraftnachweise. Muskelangaben bleiben für eine spätere
-Aufteilung nach Körperregion erhalten.
+**Kraft** gruppiert Übungen nach dem primären Bewegungsmuster aus der Übungsbibliothek.
+Unter **Isolationsübungen** siehst du die Entwicklung je Hauptmuskel, etwa für den
+Beinbeuger. Fehlt die Muskelangabe, erscheint die Übung unter ihrem Namen.
+Bei älteren Plänen ohne Bewegungsmuster kann die Einteilung nach Zug, Drücken und Statisch erscheinen.
 
-Verglichen wird der beste erledigte Wiederholungssatz (bei Statisch die Haltezeit) je Trainingstag bei gleicher
+Sports vergleicht den besten Wert je Trainingstag in Wiederholungen, Sekunden oder Metern bei gleicher
 Übungsvariante, Einheit und erfasstem Zusatzgewicht. Fehlendes Gewicht unterscheidet
 sich von null. Der Median der letzten drei vergleichbaren Tage wird mit den drei
 vorherigen verglichen; bei nur vier oder fünf Datenpunkten werden zwei mit zwei
@@ -251,6 +263,12 @@ Verwende die genaue `goal_id` aus Strategie, nicht den angezeigten Titel. Mehrer
 
 Genaue Ziel-IDs aus Strategie funktionieren in der Beschreibung auch ohne Bezeichnung: `swimming` oder `Verein swimming`. IDs müssen für sich stehen, getrennt durch Leerzeichen, Kommas oder Semikolons; Wortteile werden nicht erkannt. Ein ausdrückliches `goal-id:` hat Vorrang. Nur diese IDs ordnen Kalendertermine Zielen und Routinen zu. Termintitel und angezeigte Zieltitel können in jeder Sprache sein; Beschreibungen ohne bekannte ID bleiben unzugeordnet. Im Hauptkalender bleiben alle Termine sichtbar. Die Zeile mit der ID wird in Workout-Kacheln ausgeblendet. Auf Routinen- und Zielseiten teilen passende Aufzeichnungen die datierte Tabellenzeile des Termins. Wochen- und Tagesnotizen zeigen sie innerhalb der Terminkachel.
 
+### Übungsverlauf auf Zielseiten
+
+Unter **Strategie → Ziele → Übungsgruppen** legst du fest, welche Übungen im Verlauf erscheinen. Trage dafür die passenden Gruppen aus der Übungsbibliothek ein. So kannst du Handstand-Gehen für dein Handstandziel verfolgen, auch wenn zur selben Routine Klimmzüge gehören.
+
+Der Verlauf zeigt zuerst die Leistung, etwa die Strecke in Metern. Zusatzgewicht und Unterstützung kannst du getrennt auswählen. Gewichtsreihen, die im gesamten Zeitraum nur Nullen enthalten, bleiben ausgeblendet.
+
 ### Kompakte Sportseiten
 
 Routinen- und Zielseiten verwenden kompakte Tabellen. **Wiederkehrender Zeitplan** führt jede Kalenderserie einmal mit Wochentagen, Uhrzeit und Wiederholung auf. Die datierten Tabellen enthalten einmalige Termine, verschobene Vorkommen und aufgezeichnete Einheiten; eine verknüpfte Garmin-Aufzeichnung bleibt in der Zeile ihres geplanten Termins. Nicht aufgezeichnete Vorkommen einer Serie werden nicht als eigene Zeilen wiederholt. Wochen- und Tagesnotizen behalten ihre Workout-Kacheln.
@@ -277,8 +295,7 @@ derzeit Garmin-Konten auf garmin.com, nicht auf garmin.cn.
 Lege mit **Beginn des Garmin-Verlaufs** das erste zu importierende Datum fest. Standard ist vor 90
 Tagen. Solange Obsidian läuft, prüft die automatische Synchronisierung Garmin höchstens einmal pro Stunde
 im eingestellten Intervall. **Jetzt synchronisieren** fordert sofort eine Aktualisierung an.
-Garmin wird auch aktualisiert, wenn der Import der Arbeitsmappe fehlschlägt. Sind alle drei Blattzuordnungen
-leer, funktioniert Garmin auch ganz ohne Arbeitsmappe.
+Garmin wird auch aktualisiert, wenn der Import der Arbeitsmappe fehlschlägt oder keine Arbeitsmappe gewählt ist.
 
 Aktivitäts-ID, lokales Datum und Uhrzeit, Name, Typ, Dauer, Distanz, durchschnittliche Herzfrequenz
 und die Zusammenfassung der Herzfrequenzzonen werden in den Plugin-Daten des Vaults zwischengespeichert und im **Protokoll**, in den Wochennotizen und im
@@ -347,12 +364,13 @@ Warnung übersprungen; andere Aktivitäten bleiben sichtbar.
 ## Plan abschließen oder wiederherstellen
 
 Wähle in der letzten Planwoche **Plan abschließen** im Dashboard oder führe den
-gleichnamigen Befehl aus. Sports erstellt und öffnet `Summary.md` mit Summen und
-sechs Rückblickfragen. Schreibe deine Antworten unter die Überschriften; sie
-synchronisieren sich mit **Strategie → Planrückblick**. Es erscheint kein
+gleichnamigen Befehl aus. Sports erstellt und öffnet `Zusammenfassung.md` mit der Tabelle **Wochenrückblicke**,
+den Plankennzahlen und sechs Rückblickfragen. Schreibe deine Antworten unter die Überschriften. Sports
+synchronisiert sie mit dem **Planrückblick** in der Arbeitsmappe. Je nach Vorlage
+steht er im Blatt **Rückblick** oder **Strategie**. Es erscheint kein
 automatisches Popup nach dem letzten Training.
 
-Kehre zu **Plan archivieren** im Kalender zurück. Vor der Ablage synchronisiert
+Wähle unten in der Zusammenfassung **Plan archivieren**. Vor der Ablage synchronisiert
 Sports den Planrückblick erneut. Unterschiede müssen geklärt werden; Sperren
 und Übertragungsfehler stoppen die Ablage. Bei einer schreibgeschützten Freigabe
 bleibt die Zusammenfassung in den Notizen. Das ist kein vollständiger Abruf
@@ -367,11 +385,13 @@ den Blattnamen, dem importierten Plan und den Grundlagen der erstellten Notizen.
 sind unabhängig von den 10 rotierenden Sicherungskopien und laufen nicht automatisch ab.
 Arbeitsmappe, Uhr-Verbindungen und Plugin-Einstellungen bleiben erhalten.
 
-Führe **Sports: Aus Ordner wiederherstellen** in der Befehlspalette aus, gib den abgeschlossenen Ordner ein
-und wähle **Gespeicherten Plan lesen**. Den Link zur Arbeitsmappe kannst du kopieren, ohne wiederherzustellen.
+Ohne aktive Arbeitsmappe findest du **Aus Ordner wiederherstellen** unter **Einstellungen → Sports → Quellen → Arbeitsmappe → Einrichtung**.
+Du kannst auch den Befehl **Sports: Aus Ordner wiederherstellen** verwenden. Gib den Archivordner ein
+und wähle **Gespeicherten Plan lesen**. Den Link zur Arbeitsmappe kannst du kopieren, ohne wiederherzustellen: Klicke ins Linkfeld und drücke Strg+C (auf macOS Cmd+C).
 **Plan wiederherstellen** verschiebt die Notizen zurück und stellt den gespeicherten Plan samt Link wieder her.
+Nach erfolgreicher Wiederherstellung verschiebt Sports `settings.md` in den lokalen Papierkorb des Vaults. Beim nächsten Archivieren erstellt Sports die Datei neu.
 Schließe vorher einen aktiven Plan ab; vorhandene Zielordner werden nie überschrieben.
 Die Synchronisierung der Arbeitsmappe bleibt pausiert, bis du **Jetzt synchronisieren** wählst. So kannst du
-den wiederhergestellten Link vorher prüfen oder ersetzen. Für einen neuen Plan wählst du stattdessen eine Arbeitsmappe.
+den wiederhergestellten Link vorher prüfen oder ersetzen. Kalender und Uhr werden während dieser Pause und nach dem Archivieren eines Plans weiter synchronisiert. Für einen neuen Plan wählst du stattdessen eine Arbeitsmappe.
 
 Zu Cloud-Downloads, Synchronisierungszeitpunkten und Wiederherstellung siehe [Fehlerbehebung](Fehlerbehebung.md).

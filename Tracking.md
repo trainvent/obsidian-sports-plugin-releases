@@ -1,65 +1,23 @@
 # Record your training
 
-Use the supplied Daily layout first. Customize it only when the way you record
-training needs to change. For initial setup and sheet definitions, use the
-[workbook guide](Workbook.md).
+Open **Daily** in your completed [catalog plan](Create-training-plan.md) or [manual workbook](Workbook.md). Each row represents one session. The planned values give you a starting point. Leave **Done** empty until you have trained.
 
-## Record a session in the supplied workbook
+## Record a session
 
-1. Open the session's row in **Daily**. After training, replace prefilled set values
-   with what you did and clear unused sets.
-2. Enter actual minutes and notes. Update **Weight**: positive kg for added load,
-   zero for unassisted bodyweight, negative kg for assistance, or blank if unknown.
-   XLSX templates default to 0 kg. Check the value before marking the session done.
-   Optional assistance details belong in Notes.
-3. Select TRUE under **Session done**. FALSE or blank leaves the set inputs
-   unrecorded. Positive Cal-Intervals rounds are recorded with Session done;
-   zero or blank means that circuit was not done.
-4. Optionally enter **Effort rating**, from 1 (easy) to 5 (very hard).
-5. Recalculate if your workbook uses formulas, save to the cloud file, then select
-   **Sync now** in Sports.
-
-Session done marks the whole session completed in the supplied files. They have
-no separate Status column. Weight applies to every set in its exercise section;
-before completion it is planned weight, and after completion it is recorded weight.
-
-Keep Recurring activities in Recurring. A calendar entry or watch recording does
-not complete a manual Daily session. Future results and unknown measurements stay
-blank; zero is a recorded value.
-
-In the current XLSX example, every T session includes Cal-Intervals. The bare
-`Cal-Intervals` line means a target of five rounds, including deload weeks; enter
-the rounds you actually completed in the Rounds cell. A plan target alone does
-not count as a recording.
-
-### Notes and time entries
-
-Use **Notes topic** to route a reflection. General stays with the session;
-Muscle-up, HSPU, and Pistol also appear on their selected goal page. Skills A,
-Skills B, T, Swimming, Running, and Cal-Intervals route to the corresponding
-routine. Notes are commentary, not measured goal results.
-
-For timed set inputs, use a number in the prescription's unit or a clock-style
-duration. Native spreadsheet times can display as `mm:ss`; enter `0:00:15` for
-fifteen seconds so the spreadsheet does not interpret it as fifteen minutes.
+1. Check the date, block and plan. Update **Actual minutes** and replace each planned set with your result in the unit shown. For a 20-second hold, enter 20.
+2. Enter **0** for a skipped set. Leave extra slots empty. Catalog plans shade unavailable fields grey. In manual files, follow the number of sets in the plan.
+3. Check **Load** for each exercise. Use 0 for bodyweight, a positive number for added weight or a negative number for assistance. In week 9 of the example, block A includes dips with a 6 kg vest. If you did them without the vest, change that load to 0.
+4. For a circuit, enter completed rounds. In the example, T1 and T2 include five planned rounds of Cal-Intervals.
+5. Optionally rate **Effort** from 1 to 5 and write a note. Leave the topic at **General** for the session or choose the exercise, circuit or station if offered. The blank template lets you type a topic.
+6. Select **Done → Yes** or enter `x`. Recalculate, save, close the file and sync Sports. A calendar entry or watch activity cannot confirm a workbook session.
 
 ## Review the result
 
-Select **History** in the dashboard or open the dated day note for sets, notes, and session
-coverage. Use the weekly note for your review and **Stats** for trends.
-See [Using Sports](Using-Sports.md#your-notes) for the full note map and
-[training charts](Using-Sports.md#training-charts) for chart scales.
+Check **Calculations** for individual targets and results. A missing set can leave the result empty. For a worked example, see [Test the example](Workbook.md#test-the-example-in-two-minutes).
 
-If you use the example's Scoring sheet, performance measures target attainment;
-partial results can still produce a score, so check **Scored metrics / Planned
-metrics**. Felt effort does not change performance. Formula inputs and calculations
-are documented in [Scoring and Library](Workbook.md#scoring-and-library).
+In Obsidian, open the dated note to check sets and notes. Use **Analytics → Overview** for [training trends](Using-Sports.md#training-charts). In **Review**, check the weekly minutes, answer the four questions and mark **Reviewed**. You can also write in the weekly note. An editable Nextcloud share lets Sports sync these answers and the checkbox both ways.
 
-For exercise trends on goal pages, the exercise name must resolve to one Library
-row with a unique **Exercise ID**. A), B), C) markers separate exercises even if
-a spreadsheet formula joins their line breaks. Only explicitly completed
-exercises with numeric results contribute; recording a workout alone does not
-prove goal progress.
+After the final week, [finish the plan](Using-Sports.md#finish-or-restore-a-plan) to see all weekly reviews together and write the plan recap.
 
 ## Alternative Daily layouts
 
@@ -168,7 +126,7 @@ result in the same unit. For example, `Handstand walk: 3 x 3 m` uses three set
 fields with metres, including decimal distances. Sports displays them as metres.
 The filled example weights planned intensity by sets,
 without converting time into reps. A running
-activity kept only in Recurring uses its Minutes field and needs no Scoring row.
+activity kept only in Recurring uses its Minutes field and needs no Calculations row.
 
 For manual grouped tracking, `A) Easy run: 1 x 20 minutes` supplies a minute target;
 a plain numeric result `22` means 22 minutes. Clock-style `22:00` also means 22

@@ -4,7 +4,7 @@ These notices are included in the distributed plugin bundle.
 
 ## garminconnect-js
 
-garminconnect-js 0.9.4: https://github.com/DynamicsNinja/garminconnect-js
+garminconnect-js 0.13.0: https://github.com/DynamicsNinja/garminconnect-js
 
 MIT License
 
@@ -46,7 +46,7 @@ Garmin and Garmin Connect are trademarks of Garmin Ltd. This project is not
 affiliated with, endorsed by, or supported by Garmin.
 
 
-## fflate 0.8.3
+## fflate 0.8.4
 
 https://github.com/101arrowz/fflate
 
@@ -73,7 +73,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-## read-excel-file 9.3.12
+## read-excel-file 9.3.32
 
 https://gitlab.com/catamphetamine/read-excel-file
 
@@ -100,11 +100,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-## saxen 11.2.0
+## saxen 12.1.0
 
 https://github.com/nikku/saxen
 
-Includes the saxen-derived XML parser copied into read-excel-file.
+Sports and read-excel-file share this XML parser.
 
 The MIT License (MIT)
 Copyright (c) 2012 Vopilovskii Konstantin   <flash.vkv@gmail.com>

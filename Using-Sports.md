@@ -5,20 +5,30 @@ in the workbook, and write personal commentary outside generated sections.
 
 The dashboard shows Monday through Sunday. Use the arrows to move by a week,
 **Today** to return to today, and a day in the strip to jump to its sessions.
-**This week**, **Overview**, **Log**, and **Plans**
+**This week**, **Analytics**, **Log**, and **Plans**
 open the weekly note, trends, training log, and plans. The gear opens Sports settings;
 Finish, restore, and guide commands are available through the command palette.
+
+Workbook, calendar and watch imports work independently. Use any one source or combine them:
+
+- A workbook supplies your training plan and manually recorded results.
+- A calendar supplies scheduled workouts and weekly planning.
+- A watch supplies recorded activities and the measurements available for each activity.
+
+Navigation and newly generated notes follow the available data. Calendar plans alone do not create measurement charts; missing pace, heart-rate or strength results do not create empty chart sections. Existing notes and personal writing are retained. Without a source, the dashboard offers settings to help you get started.
 
 ## Settings
 
 **Sources** contains **Workbook**, **Schedule**, **Smartwatch**, and **Sync**. Under Smartwatch, choose
-your **Device** first; only that device's settings are shown. Several devices can be active at once. Under Workbook,
-**Setup** holds the guide and templates; **Sheets** sets sheet names.
+your **Device** first; only that device's settings are shown. Several devices can be active at once. Select **Workbook → Setup → Open catalog** for guided planning.
+To build the spreadsheet yourself, expand **Create manually** for the workbook guide, blank template and example. Use **Sheets** to set sheet names.
 **Display** controls the notes folder, charts and the dashboard. **Advanced → Set defaults** restores sync and display preferences, selects **Training plan** when available, and sets the Garmin and Google Health history to 90 days ago. It also restores the Obsidian language for workbook downloads and collapses properties in open Sports notes. Your notes folder, source setup, training data and personal writing stay intact. **Advanced** also contains recovery tools.
 
 **Connect workbook** opens these settings directly, expands **Workbook**, and focuses the cloud-link field. Setup uses the same controls as later changes.
 
-Sports starts with Obsidian's language and saves its language per vault. Changing Obsidian’s language does not rename notes automatically; use **Adapt to …** under **Sources** to adopt it explicitly. The workbook download language is a separate choice under **Workbook → Setup**. Sync finishes partial moves to the saved language and removes only empty old folders, preserving custom locations and personal writing.
+Sports starts with Obsidian's language and saves its language per vault. Changing Obsidian’s language does not rename notes automatically; use **Adapt to …** under **Sources** to adopt it explicitly. Sync finishes partial moves to the saved language and removes only empty old folders, preserving custom locations and personal writing.
+
+Under **Advanced → Workbook language**, **Same as Obsidian** follows the current Obsidian language. You can also choose German or English. This setting applies to the catalog, both Markdown downloads, templates and examples. **Open guide** uses the Sports interface language.
 
 ## In this guide
 
@@ -43,20 +53,20 @@ After reflecting on a week, tick **reviewed** in the weekly note's properties. T
 
 | Path | Contents |
 | --- | --- |
-| `Structure/Sports.base` (existing browser) | Sortable Weeks and Routines views over note properties |
-| `Analytics/Heatmap.md` | Calendar and daily sport lines with selected-day workouts |
+| `Structure/Sports.base` | Weeks, routines, days and weekly reviews |
+| `Analytics/Heatmap.md` | Calendar and stacked daily columns with selected-day workouts |
 | `Analytics/Overview.md` | Combined weekly volume and sport composition |
 | `Journal/Weeks/YYYY-MM-DD.md` | Primary weekly planning, results, and review |
 | `Structure/Plans.md` | Goals, weekly progression, and upcoming sessions |
 | `Structure/Strategy.md` | Program structure and recurring schedule |
 | `Log.md` | Training entries: select the date for its day note, or the training name for its routine |
 | `Journal/Days/YYYY-MM-DD.md` | Session details, sets, recordings, and personal reflections |
-| `Analytics/Strength.md` | Pull, Push and Static progress cards; strength volume and prescription comparisons |
+| `Analytics/Strength.md` | Progress by movement pattern and isolated muscle; strength volume and prescription comparisons |
 | `Analytics/Endurance.md` | Recorded endurance volume, running pace and swimming pace |
 | `Goals/<goal_id>.md` | Goal targets, mapped results, matching activities, and reviews |
 | `Routines/` | Routine explanations, exercises, and progressions; linked from Plans and Log |
 
-Weekly notes cover the current week, imported sessions, and Week plans.
+Weekly notes cover the current week, imported sessions, and the weeks listed in **Review**.
 Day notes under Journal cover today and earlier dates with workbook or watch
 entries, plus enabled calendar events. Opening a future day in the dashboard also creates its planned day note. Start in Journal/Weeks for planning; use Log to find recorded days.
 Goal categories distinguish aspiration and maintenance; either can use workbook
@@ -64,13 +74,13 @@ results and watch activities. Configure their source mappings in Strategy.
 
 Imported training is managed by Sports. Write personal observations in the reflection or review sections below it. Workbook completion, watch recordings, and goal achievement are independent.
 
-You can rename or move managed notes within this vault. Delete an optional generated note to stop updating it; **Settings → Sports → Advanced → Recreate missing notes** restores deleted pages. Routines appear only when represented in your plan or imported training. Older notes are retained with your writing when their routine leaves the plan.
+You can rename or move managed notes within this vault. Delete an optional generated note to stop updating it; **Settings → Sports → Advanced → Recreate missing notes** restores deleted pages. Routines appear only when represented in your plan or imported training. When a routine disappears, Sports moves its unchanged note to the local trash. Notes with personal edits are kept in `Archive/Previous routines/`. Selecting an exercise as a note topic does not create another routine.
 
 The earlier root-level `Overview.md`, Calendar, routines index and separate days index are no longer generated. The current overview is `Analytics/Overview.md`. An unchanged Overview with no personal writing is removed; customized copies are archived. Other existing managed copies are preserved in `Archive/Previous pages/`, including personal writing. Strategy and detailed chart pages remain available.
 
 ## Properties and tags
 
-When Sports loads, it folds the native Properties section once in Sports notes restored with the workspace. You can expand it normally; Sports leaves subsequent choices alone for the session.
+Sports collapses Properties when you open a Sports note, including in restored tabs. If you expand Properties, they stay open until you switch notes or reset preferences.
 
 The dashboard and your homepage embed provide navigation. Overview and guides use **related** properties for connected notes; Plans links to routines and dated sessions. Keep links where they describe a relationship: goal links in routine
 properties, a weekly-note link on each day, and dated links in logs and plans.
@@ -81,11 +91,11 @@ properties, a weekly-note link on each day, and dated links in logs and plans.
 | `Goals/<goal_id>.md` | `goal_id`, `category`, `garmin_types` | Goals table and resolved source mappings |
 | `Routines/<name>.md` | `targets` (list of goal links) | Part/goal relationships; running and swimming goal mappings |
 | `Journal/Days/YYYY-MM-DD.md` | `date`, `week` (weekly-note link) | Entry date and its Monday-start week |
-| `Journal/Weeks/YYYY-MM-DD.md` | `week_start`, `week_end`, `program_week`, `phase` | Calendar dates and matching Week plans row |
+| `Journal/Weeks/YYYY-MM-DD.md` | `week_start`, `week_end`, `program_week`, `phase` | Calendar dates and matching plan week |
 
 Goal categories appear as **Aspiration** or **Maintenance**. Baseline, target, and
 test standard remain in the goal body. Empty optional properties are omitted;
-for example, a week without a Week plans row has no program_week or phase.
+for example, a week outside the plan has no program_week or phase.
 
 A routine's properties can look like this:
 
@@ -120,8 +130,11 @@ tags and keeping your custom tags. Use your own tag names for personal grouping.
 
 ### Browse weeks and routines
 
-If you used the previous Sports browser, it now lives at `Structure/Sports.base`. Its
-**Weeks** view shows dates, program week and phase; **Routines** shows linked goals.
+On the first plan import, Sports creates `Structure/Sports.base` if no Base exists.
+**Weeks** includes planned and actual minutes. **Days** links to each corresponding week
+and **Routines** links to training goals. **Weekly reviews** shows the **Reviewed** checkbox and four answers for each
+program week. Edit these in the week note. Sports copies the answers to note properties and embeds
+this view in the plan summary. Existing Bases keep their own views.
 Enable Obsidian's **Bases** core plugin to use these sortable tables. Only notes
 in your current Sports folder are included; backups and the routine index are excluded.
 
@@ -166,15 +179,14 @@ workbook entry and one recording clearly match on date and recognized sport.
 Ambiguous matches stay separate. Source accounting and effort/HR comparisons are
 available in collapsed sections.
 
-**Heatmap** links a daily calendar to sport lines and a selected-day workout
-breakdown. Empty calendar cells mean no recorded minutes, not confirmed rest.
+**Heatmap** shows one column per day. Its height gives the total training minutes, with the longest sport at the bottom. Select a day in the calendar or chart to see its workouts. Empty cells mean no minutes were recorded.
 
-**Strength** starts with Pull, Push and Static cards. The Library's catalogue
-reference supplies force; local exercises need an explicit force. Unknown forces
-and catalogue stretching/cardio exercises do not contribute strength evidence.
-Muscle references are available for later body-region breakdowns.
+**Strength** groups exercises by their primary movement pattern in the Library.
+**Isolation exercises** shows progress for each primary muscle, such as the hamstrings.
+If the muscle is missing, the card uses the exercise name. Older plans without
+movement patterns may show Pull, Push and Static instead.
 
-Each exercise compares its best completed rep set (or Static hold time) per training day at the same
+Sports compares the best daily value in reps, seconds or metres for the same
 variation, unit and recorded added load. Missing load differs from zero. The
 median of the latest three comparable days is compared with the preceding three;
 with only four or five dates, two days are compared with two. A 5% tolerance is a
@@ -247,6 +259,12 @@ Use the exact `goal_id` from Strategy, rather than its display title. Multiple g
 
 Exact Strategy goal IDs in descriptions also work without a label: `swimming` or `Tsve swimming`. IDs must stand alone, separated by whitespace, commas or semicolons; partial words are not matched. A labelled `goal-id:` takes priority. Only these IDs route calendar events to goals and routines. Event titles and goal display titles can use any language; descriptions without a known ID stay unassigned. Events remain visible in the main calendar regardless. The key line is hidden in workout tiles. On routine and goal pages, matching recordings share the event’s dated table row. Weekly and daily notes keep them inside the event tile.
 
+### Exercise progress on goal pages
+
+In **Strategy → Goals → Exercise groups**, list the relevant groups from Library to choose the exercises shown on a goal page. For example, you can track handstand walks for your handstand goal even when the routine also includes pull-ups.
+
+The chart shows the exercise result first, such as distance in metres. Added weight and assistance are separate choices. Weight series that stay at zero throughout the selected period are hidden.
+
 ### Compact sport pages
 
 Routine and goal pages use compact tables. **Recurring schedule** lists each calendar series once with its weekdays, time and recurrence. **Dated sessions** contains one-off events, moved occurrences, and recorded sessions; a linked Garmin recording stays on its planned event’s row. Unrecorded recurring occurrences are not repeated as dated rows. Weekly and daily notes retain their workout tiles.
@@ -273,8 +291,7 @@ currently supports Garmin accounts on garmin.com, not garmin.cn.
 Set **Garmin history start** to the first date to import. The initial default is 90
 days ago. While Obsidian runs, automatic sync checks Garmin at most once an hour,
 using the configured sync timer. **Sync now** requests an immediate refresh.
-Garmin refreshes independently when workbook import fails. With all three workbook sheet
-mappings blank, it can also run without a workbook.
+Garmin refreshes independently when workbook import fails or no workbook is selected.
 
 Activity ID, local date/time, name, type, duration, distance, average heart
 rate and heart-rate zone summaries are cached in the vault's plugin data and shown in **Log**, weekly notes and the
@@ -341,11 +358,12 @@ Files that can't be read are skipped with a warning; other activities stay visib
 ## Finish or restore a plan
 
 In the final plan week, select **Finish plan** in the dashboard calendar or run
-the command. Sports creates and opens `Summary.md` with totals and six recap
-prompts. Write below the headings; answers sync with **Strategy → Plan recap**.
+the command. Sports creates and opens `Summary.md` with the **Weekly reviews** table, totals and six recap
+prompts. Write your answers below the headings. Sports syncs them with **Plan recap**
+on the **Review** or **Strategy** sheet, depending on your workbook template.
 Completing the last workout does not open a popup.
 
-Return to **Archive plan** in the calendar. Sports syncs the recap once more
+Select **Archive plan** at the bottom of the summary. Sports syncs the recap once more
 before moving the notes. Resolve conflicting answers first; locks and transfer
 errors stop the move. Read-only shares keep the summary in the notes. This is
 not a full refresh of every source: sync new training data before archiving.
@@ -359,11 +377,13 @@ link, sheet names, imported plan, and generated-note baselines. These saved plan
 are separate from the 10 rotating recovery copies and do not expire automatically.
 The workbook itself, watch connections, and plugin preferences are retained.
 
-Run **Sports: Restore from folder** from the command palette, enter the finished folder,
-and select **Read saved plan**. You can copy its workbook link without restoring.
+When no workbook is active, select **Settings → Sports → Sources → Workbook → Setup → Restore from folder**.
+You can also run **Sports: Restore from folder** from the command palette. Enter the archived folder
+and select **Read saved plan**. You can copy its workbook link without restoring: click the link field to select it, then use Ctrl+C (Cmd+C on macOS).
 **Restore plan** moves the notes back and restores the saved plan and link.
+After a successful restore, Sports moves `settings.md` to the vault trash. Archiving the plan again creates a fresh copy.
 Finish any active plan first; existing destination folders are never overwritten.
 Workbook sync stays paused until you select **Sync now**, so you can inspect or
-replace the recovered link first. To start a new plan instead, select a workbook.
+replace the recovered link first. Calendar and watch sync continue during this pause and after archiving a plan. To start a new plan instead, select a workbook.
 
 For cloud downloads, sync timing, and recovery, see [Troubleshooting](Troubleshooting.md).
