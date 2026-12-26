@@ -74,7 +74,7 @@ results and watch activities. Configure their source mappings in Strategy.
 
 Imported training is managed by Sports. Write personal observations in the reflection or review sections below it. Workbook completion, watch recordings, and goal achievement are independent.
 
-You can rename or move managed notes within this vault. Delete an optional generated note to stop updating it; **Settings → Sports → Advanced → Recreate missing notes** restores deleted pages. Routines appear only when represented in your plan or imported training. When a routine disappears, Sports moves its unchanged note to the local trash. Notes with personal edits are kept in `Archive/Previous routines/`. Selecting an exercise as a note topic does not create another routine.
+You can rename or move managed notes within this vault. Delete an optional generated note to stop updating it; **Settings → Sports → Advanced → Recreate missing notes** restores deleted pages. Routines appear only when represented in your plan or imported training. When a routine disappears, Sports removes its unchanged note using your Obsidian deletion preferences. Notes with personal edits are kept in `Archive/Previous routines/`. Selecting an exercise as a note topic does not create another routine.
 
 The earlier root-level `Overview.md`, Calendar, routines index and separate days index are no longer generated. The current overview is `Analytics/Overview.md`. An unchanged Overview with no personal writing is removed; customized copies are archived. Other existing managed copies are preserved in `Archive/Previous pages/`, including personal writing. Strategy and detailed chart pages remain available.
 
@@ -381,7 +381,7 @@ When no workbook is active, select **Settings → Sports → Sources → Workboo
 You can also run **Sports: Restore from folder** from the command palette. Enter the archived folder
 and select **Read saved plan**. You can copy its workbook link without restoring: click the link field to select it, then use Ctrl+C (Cmd+C on macOS).
 **Restore plan** moves the notes back and restores the saved plan and link.
-After a successful restore, Sports moves `settings.md` to the vault trash. Archiving the plan again creates a fresh copy.
+After a successful restore, Sports removes `settings.md` using your Obsidian deletion preferences. Archiving the plan again creates a fresh copy.
 Finish any active plan first; existing destination folders are never overwritten.
 Workbook sync stays paused until you select **Sync now**, so you can inspect or
 replace the recovered link first. Calendar and watch sync continue during this pause and after archiving a plan. To start a new plan instead, select a workbook.
