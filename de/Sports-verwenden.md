@@ -74,7 +74,7 @@ und Uhr-Aktivitäten nutzen. Die Zuordnung der Quellen legst du in Strategie fes
 
 Das importierte Training verwaltet Sports. Schreibe eigene Beobachtungen in die Abschnitte für Reflexion oder Rückblick darunter. Erledigt-Status aus der Arbeitsmappe, Uhr-Aufzeichnungen und erreichte Ziele sind voneinander unabhängig.
 
-Du kannst verwaltete Notizen innerhalb des Vaults umbenennen oder verschieben. Lösche eine optionale erstellte Notiz, damit sie nicht mehr aktualisiert wird; **Einstellungen → Sports → Erweitert → Fehlende Notizen neu erstellen** stellt gelöschte Seiten wieder her. Routinen erscheinen nur, wenn sie in deinem Plan oder im importierten Training vorkommen. Entfällt eine Routine, verschiebt Sports ihre unveränderte Notiz in den lokalen Papierkorb. Notizen mit eigenen Ergänzungen bleiben unter `Archive/Previous routines/` erhalten. Ein Notizbezug auf eine Übung erzeugt keine zusätzliche Routine.
+Du kannst verwaltete Notizen innerhalb des Vaults umbenennen oder verschieben. Lösche eine optionale erstellte Notiz, damit sie nicht mehr aktualisiert wird; **Einstellungen → Sports → Erweitert → Fehlende Notizen neu erstellen** stellt gelöschte Seiten wieder her. Routinen erscheinen nur, wenn sie in deinem Plan oder im importierten Training vorkommen. Entfällt eine Routine, entfernt Sports ihre unveränderte Notiz gemäß deinen Obsidian-Löscheinstellungen. Notizen mit eigenen Ergänzungen bleiben unter `Archive/Previous routines/` erhalten. Ein Notizbezug auf eine Übung erzeugt keine zusätzliche Routine.
 
 Die frühere Übersicht im Wurzelordner, der Kalender, der Routinen-Index und der separate Tagesindex werden nicht mehr erstellt. Die aktuelle Übersichtsseite ist `Auswertung/Überblick.md`. Eine unveränderte Übersicht ohne eigenen Text wird entfernt; angepasste Kopien werden archiviert. Andere vorhandene Kopien bleiben in `Archive/Previous pages/` erhalten, einschließlich deines Textes. Strategie und die ausführlichen Diagrammseiten bleiben verfügbar.
 
@@ -389,7 +389,7 @@ Ohne aktive Arbeitsmappe findest du **Aus Ordner wiederherstellen** unter **Eins
 Du kannst auch den Befehl **Sports: Aus Ordner wiederherstellen** verwenden. Gib den Archivordner ein
 und wähle **Gespeicherten Plan lesen**. Den Link zur Arbeitsmappe kannst du kopieren, ohne wiederherzustellen: Klicke ins Linkfeld und drücke Strg+C (auf macOS Cmd+C).
 **Plan wiederherstellen** verschiebt die Notizen zurück und stellt den gespeicherten Plan samt Link wieder her.
-Nach erfolgreicher Wiederherstellung verschiebt Sports `settings.md` in den lokalen Papierkorb des Vaults. Beim nächsten Archivieren erstellt Sports die Datei neu.
+Nach erfolgreicher Wiederherstellung entfernt Sports `settings.md` gemäß deinen Obsidian-Löscheinstellungen. Beim nächsten Archivieren erstellt Sports die Datei neu.
 Schließe vorher einen aktiven Plan ab; vorhandene Zielordner werden nie überschrieben.
 Die Synchronisierung der Arbeitsmappe bleibt pausiert, bis du **Jetzt synchronisieren** wählst. So kannst du
 den wiederhergestellten Link vorher prüfen oder ersetzen. Kalender und Uhr werden während dieser Pause und nach dem Archivieren eines Plans weiter synchronisiert. Für einen neuen Plan wählst du stattdessen eine Arbeitsmappe.

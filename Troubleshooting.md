@@ -97,7 +97,7 @@ select **Archive plan** at the bottom of the summary. If recap upload fails, res
 or unlock the workbook. Read-only shares keep the recap in the notes only.
 
 If the weekly table is missing from the summary, enable the **Bases** core plugin and check the **Weekly reviews** view in `Structure/Sports.base`.
-**Restore from folder** appears under **Sources → Workbook → Setup** when no plan or workbook is active. After restoration, look in the vault trash for `settings.md`.
+**Restore from folder** appears under **Sources → Workbook → Setup** when no plan or workbook is active. After restoration, the location of `settings.md` depends on your Obsidian deletion preferences.
 
 ## Connection problems
 

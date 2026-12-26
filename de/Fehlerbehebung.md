@@ -98,7 +98,7 @@ Wähle unten in der Zusammenfassung **Plan archivieren**. Kann Sports den Planr�
 Freigabe behält den Rückblick nur in den Notizen.
 
 Fehlt die Wochentabelle in der Zusammenfassung, aktiviere das Obsidian-Kernmodul **Bases** und prüfe in `Struktur/Sports.base` die Ansicht **Wochenrückblicke**.
-**Aus Ordner wiederherstellen** erscheint unter **Quellen → Arbeitsmappe → Einrichtung**, wenn kein Plan und keine Arbeitsmappe aktiv sind. Nach der Wiederherstellung liegt `settings.md` im Papierkorb des Vaults.
+**Aus Ordner wiederherstellen** erscheint unter **Quellen → Arbeitsmappe → Einrichtung**, wenn kein Plan und keine Arbeitsmappe aktiv sind. Ob du `settings.md` danach im Papierkorb findest, hängt von deinen Löscheinstellungen in Obsidian ab.
 
 ## Verbindungsprobleme
 
