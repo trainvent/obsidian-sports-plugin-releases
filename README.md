@@ -192,9 +192,11 @@ the plugin does not read or write files outside the vault.
 Imported training data, sync preferences, and generated-block baselines are stored
 in vault-local plugin settings. These may travel with your vault sync provider.
 Generated notes and guides are written through Obsidian's vault API.
-To find Sports notes you moved while the plugin was off, Sports checks the file list and
-Obsidian's cached note properties for its own `sports_id` and `sports_uid`; it does not read
-other notes. Sports does not read or write the system clipboard.
+If a note is missing, Sports checks cached properties in the configured notes folder
+and its standard Sports subfolders. It also checks the active note and notes you open
+while a match is missing. Recovery requires matching `sports_folder`, `sports_id` and
+`sports_uid`. It never lists the whole vault or reads note contents to find a match.
+Sports does not read or write the system clipboard.
 Finished-plan `settings.md` files retain the workbook link, imported plan, and
 generated-section baselines in the archive folder. Recovery copies retain full
 note contents in hidden plugin storage. These files may travel with vault sync
@@ -217,5 +219,5 @@ saxen-derived parser, worker-f, garminconnect-js, and ical.js.
 [Report an issue](https://github.com/trainvent/obsidian-sports-plugin-releases/issues) with
 your Obsidian and Sports versions, the error, and steps to reproduce it. Remove
 private share links, credentials, and personal training data from attachments.
-You can also use [Trainvent support](https://next.trainvent.com/de/software-support/)
+You can also use [Trainvent support](https://next.trainvent.com/en/software-support/?app=obsidian-sports)
 or [sponsor development](https://github.com/sponsors/leonmarq).

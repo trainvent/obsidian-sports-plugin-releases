@@ -79,10 +79,15 @@ the workbook and watch sources cannot be restored by syncing.
 Backups are recovery copies, not active notes or sync inputs. Normal sync does
 not create them. At most 10 recovery copies are retained; each new copy replaces
 the oldest when storage is full.
-You can move managed notes; Sports follows their identity and preserves custom locations.
 Each recovery copy records the original note path, timestamp, and full content
 in the plugin's hidden `recovery-backups.json`. Finished-plan archives are separate
 and do not expire automatically; see [Finish or restore a plan](Using-Sports.md#finish-or-restore-a-plan).
+
+## A moved note stopped updating
+
+Sports follows moves and renames while enabled. If you moved a note elsewhere while
+Sports was off, enable Sports and open the original note once before syncing.
+Keep its Sports properties intact so Sports can recognize it at the new location.
 
 ## Mixed languages and finishing a plan
 

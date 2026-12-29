@@ -186,9 +186,12 @@ das Plugin liest und schreibt keine Dateien außerhalb des Vaults.
 Importierte Trainingsdaten, Synchronisierungseinstellungen und die Grundlagen der erstellten Abschnitte werden
 in den Plugin-Einstellungen im Vault gespeichert. Sie können mit deinem Vault-Synchronisierungsdienst übertragen werden.
 Erstellte Notizen und Anleitungen werden über die Vault-Schnittstelle von Obsidian geschrieben.
-Um Sports-Notizen wiederzufinden, die du bei ausgeschaltetem Plugin verschoben hast, prüft Sports die
-Dateiliste und die von Obsidian zwischengespeicherten Eigenschaften auf seine eigenen `sports_id` und
-`sports_uid`; andere Notizen liest es nicht. Sports liest und beschreibt die Zwischenablage nicht.
+Fehlt eine Notiz, prüft Sports die zwischengespeicherten Eigenschaften im eingestellten
+Notizordner und in den üblichen Sports-Unterordnern. Solange eine Notiz fehlt, prüft Sports
+auch die aktive Notiz und Notizen, die du öffnest. Nur wenn `sports_folder`, `sports_id`
+und `sports_uid` übereinstimmen, ordnet Sports die Notiz wieder zu. Für diese Suche
+liest Sports keine Notizinhalte und listet den Vault nicht vollständig auf.
+Sports liest und beschreibt die Zwischenablage nicht.
 Die Dateien `settings.md` abgeschlossener Pläne behalten Link zur Arbeitsmappe, importierten Plan und
 Grundlagen der erstellten Abschnitte im Archivordner. Sicherungskopien behalten den vollständigen
 Notizinhalt im versteckten Plugin-Speicher. Diese Dateien können mit Vault-Synchronisierung
@@ -210,5 +213,5 @@ Parser, worker-f, garminconnect-js und ical.js.
 [Melde ein Problem](https://github.com/trainvent/obsidian-sports-plugin-releases/issues) mit
 deiner Obsidian- und Sports-Version, der Fehlermeldung und den Schritten zum Nachstellen. Entferne
 private Freigabelinks, Zugangsdaten und persönliche Trainingsdaten aus Anhängen.
-Du kannst dich auch an den [Trainvent-Support](https://next.trainvent.com/de/software-support/) wenden
+Du kannst dich auch an den [Trainvent-Support](https://next.trainvent.com/de/software-support/?app=obsidian-sports) wenden
 oder die [Entwicklung unterstützen](https://github.com/sponsors/leonmarq).
