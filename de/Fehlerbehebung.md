@@ -78,10 +78,17 @@ der Arbeitsmappe noch in den Uhr-Quellen stehen, lassen sich durch Synchronisier
 
 Sicherungen sind Wiederherstellungskopien, keine aktiven Notizen und keine Synchronisierungsquelle. Die normale Synchronisierung
 erstellt keine. Es werden höchstens 10 Kopien behalten; ist der Speicher voll, ersetzt jede neue Kopie
-die älteste. Du kannst verwaltete Notizen verschieben; Sports folgt ihrer Identität und behält eigene Speicherorte bei.
+die älteste.
 Jede Kopie speichert den ursprünglichen Notizpfad, den Zeitpunkt und den vollständigen Inhalt
 in der versteckten Plugin-Datei `recovery-backups.json`. Archive abgeschlossener Pläne sind davon getrennt
 und laufen nicht ab; siehe [Plan abschließen oder wiederherstellen](Sports-verwenden.md#plan-abschließen-oder-wiederherstellen).
+
+## Eine verschobene Notiz wird nicht mehr aktualisiert
+
+Solange Sports aktiv ist, erkennt es verschobene und umbenannte Notizen. Hast du
+eine Notiz bei deaktiviertem Plugin an einen anderen Ort verschoben, aktiviere Sports
+und öffne die Originalnotiz einmal vor der nächsten Synchronisierung. Lass ihre
+Sports-Eigenschaften unverändert, damit Sports sie am neuen Ort erkennt.
 
 ## Gemischte Sprachen und Planabschluss
 
