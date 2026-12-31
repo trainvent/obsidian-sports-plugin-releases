@@ -63,6 +63,7 @@ Die Garmin-Anbindung ist experimentell und nutzt inoffizielle Schnittstellen.
 - **Auswerten:** Pläne und Ergebnisse vergleichen, Trainingstrends verfolgen und Wochenrückblicke schreiben.
 - **Quellen zusammenführen:** Einheiten aus der Arbeitsmappe, wiederkehrende Aktivitäten, Kalendertermine und Uhr-Aufzeichnungen (Garmin, Google Health, Trainingsdateien) gemeinsam sehen.
 - **Notizen behalten:** normale Markdown-Dateien mit Platz für eigene Kommentare.
+- In einer neuen [Sports-Base](de/Sports-verwenden.md#wochen-und-routinen-durchsuchen) kannst du die Wochen und Tage deines Programms oder das gesamte Journal ansehen.
 
 Pläne und Ergebnisse fließen **Arbeitsmappe → Obsidian**: Du bearbeitest sie in deiner Tabelle und
 schreibst Reflexionen in Obsidian. Wochenrückblicke und der abschließende Planrückblick synchronisieren sich
