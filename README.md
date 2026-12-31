@@ -4,7 +4,7 @@
 
 ## Sports
 
-Workbook generation and integration, the Custom Workout Flow specification, related plugin features, tooling, tests and documentation were created or revised with AI assistance from OpenAI.
+Workbook generation and integration, the Custom Workout Flow specification, Sports Base views, related plugin features, tooling, the English CLI sandbox simulation, tests and documentation were created or revised with AI assistance from OpenAI.
 
 <p><strong>Your training. Your progress. Your Obsidian vault.</strong></p>
 
@@ -65,6 +65,7 @@ Garmin integration is experimental and uses unofficial endpoints.
 - **Review:** compare plans and results, follow training trends, and write weekly reflections.
 - **Combine sources:** see workbook sessions, recurring activities, calendar events, and watch recordings (Garmin, Google Health, workout files) together.
 - **Keep your notes:** browse ordinary Markdown files with space for your own commentary.
+- Open a new [Sports Base](Using-Sports.md#browse-weeks-and-routines) to browse program weeks and days or switch to the full journal.
 
 Plans and results flow **workbook → Obsidian**: edit them in your spreadsheet and
 write reflections in Obsidian. Weekly reviews and the final plan recap sync both ways

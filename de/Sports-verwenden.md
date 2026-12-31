@@ -131,11 +131,20 @@ Tags und behält deine eigenen. Für eigene Gruppen verwendest du eigene Tag-Nam
 ### Wochen und Routinen durchsuchen
 
 Beim ersten Planimport erstellt Sports `Struktur/Sports.base`, sofern noch keine Base vorhanden ist.
-Die Ansicht **Wochen** zeigt unter anderem geplante und tatsächliche Minuten. **Tage** verlinkt
-die zugehörige Woche und **Routinen** die Trainingsziele. **Wochenrückblicke** zeigt pro Planwoche das Häkchen **Reflektiert** und die vier
+Bei einem Plan mit nummerierten Wochen öffnet sich die neue Base mit **Programmwochen**.
+Dort siehst du die Wochen vom Planbeginn bis zum Planende mit geplanten und tatsächlichen Minuten.
+**Programmtage** zeigt die vorhandenen Tagesnotizen dieser Wochen bis heute, die neueste zuerst.
+Jeder Tag verlinkt seine Woche. Über **Alle Wochen** und **Alle Tage** erreichst du das gesamte Journal.
+Ohne nummerierte Planwochen zeigen **Wochen** und **Tage** direkt das gesamte Journal.
+
+**Routinen** verlinkt die Trainingsziele. **Wochenrückblicke** zeigt pro Planwoche das Häkchen **Reflektiert** und die vier
 Antworten. Bearbeite sie in der Wochennotiz. Sports übernimmt sie in die Eigenschaften
 und bettet diese Ansicht beim Planabschluss in die Zusammenfassung ein.
 Vorhandene Bases behalten ihre eigenen Ansichten.
+Um die neuen Ansichten auszuprobieren, benenne `Struktur/Sports.base` im selben
+Ordner in `Sports-previous.base` um und synchronisiere deinen Plan. So kannst du
+beide Versionen vergleichen. Prüfe anschließend, welche Links noch zur alten Base führen.
+
 Aktiviere das Kern-Plugin **Bases**, um diese sortierbaren Tabellen zu nutzen. Nur Notizen
 in deinem aktuellen Sports-Ordner werden berücksichtigt; Sicherungen und der Routinen-Index sind ausgeschlossen.
 

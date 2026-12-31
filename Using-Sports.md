@@ -131,10 +131,19 @@ tags and keeping your custom tags. Use your own tag names for personal grouping.
 ### Browse weeks and routines
 
 On the first plan import, Sports creates `Structure/Sports.base` if no Base exists.
-**Weeks** includes planned and actual minutes. **Days** links to each corresponding week
-and **Routines** links to training goals. **Weekly reviews** shows the **Reviewed** checkbox and four answers for each
+If your plan has numbered weeks, the new Base opens with **Program weeks**.
+It shows planned and actual minutes for each week in order from the start of the plan.
+**Program days** lists existing day notes for those weeks through today, newest first.
+Each day links to its week. Use **All weeks** and **All days** to browse the full journal.
+Without numbered weeks, **Weeks** and **Days** show the full journal directly.
+
+**Routines** links to training goals. **Weekly reviews** shows the **Reviewed** checkbox and four answers for each
 program week. Edit these in the week note. Sports copies the answers to note properties and embeds
 this view in the plan summary. Existing Bases keep their own views.
+To try the new layout, rename `Structure/Sports.base` to `Sports-previous.base`
+in the same folder and sync your plan. You can compare the new Base with your
+saved views. Check any links that still point to the previous Base.
+
 Enable Obsidian's **Bases** core plugin to use these sortable tables. Only notes
 in your current Sports folder are included; backups and the routine index are excluded.
 
